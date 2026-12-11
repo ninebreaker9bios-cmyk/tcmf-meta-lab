@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "vehicles": [
+    {
+      "id": "fiat-500-f",
+      "name": "Fiat 500 F",
+      "category": "Street 1",
+      "classification": "META",
+      "use": "グランドレース中心",
+      "season": "Season 11",
+      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "ratedAt": "2026-11",
+      "checkedAt": "2026-12-11",
+      "provisional": true
+    },
+    {
+      "id": "alpine-a110-r-ultime",
+      "name": "Alpine A110 R Ultime",
+      "category": "Street 2",
+      "classification": "META",
+      "use": "グランドレース中心",
+      "season": "Season 11",
+      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "ratedAt": "2026-11",
+      "checkedAt": "2026-12-11",
+      "provisional": true
+    },
+    {
+      "id": "imola",
+      "name": "Pagani Imola",
+      "category": "Hypercar",
+      "classification": "META",
+      "use": "グランドレース中心",
+      "season": "Season 11",
+      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "ratedAt": "2026-11",
+      "checkedAt": "2026-12-11",
+      "provisional": true
+    },
+    {
+      "id": "chevrolet-camaro-ss",
+      "name": "Chevrolet Camaro SS",
+      "category": "Racing",
+      "classification": "META",
+      "use": "グランドレース中心",
+      "season": "Season 11",
+      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "ratedAt": "2026-11",
+      "checkedAt": "2026-12-11",
+      "provisional": true
+    },
+    {
+      "id": "red-bull-rb14",
+      "name": "Red Bull RB14",
+      "category": "Alpha GP",
+      "classification": "META",
+      "use": "グランドレース中心",
+      "season": "Season 11",
+      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "ratedAt": "2026-11",
+      "checkedAt": "2026-12-11",
+      "provisional": true
+    },
+    {
+      "id": "ivory-tower-ogmios-rally-spec",
+      "name": "Ivory Tower Ogmios Rally Spec",
+      "category": "Rally",
+      "classification": "META",
+      "use": "グランドレース中心",
+      "season": "Season 11",
+      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "ratedAt": "2026-11",
+      "checkedAt": "2026-12-11",
+      "provisional": true
+    },
+    {
+      "id": "bmw-z4-sdrive35is",
+      "name": "BMW Z4 sDrive35is",
+      "category": "Rally Raid",
+      "classification": "META",
+      "use": "グランドレース中心",
+      "season": "Season 11",
+      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "ratedAt": "2026-11",
+      "checkedAt": "2026-12-11",
+      "provisional": true
+    },
+    {
+      "id": "ford-mustang-hoonicorn",
+      "name": "Ford Mustang Hoonicorn",
+      "category": "Drift",
+      "classification": "META",
+      "use": "グランドレース中心",
+      "season": "Season 11",
+      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "ratedAt": "2026-11",
+      "checkedAt": "2026-12-11",
+      "provisional": true
+    },
+    {
+      "id": "yamaha-yz450f",
+      "name": "Yamaha YZ450F",
+      "category": "Motocross",
+      "classification": "META",
+      "use": "グランドレース中心",
+      "season": "Season 11",
+      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "ratedAt": "2026-11",
+      "checkedAt": "2026-12-11",
+      "provisional": true
+    },
+    {
+      "id": "chevrolet-silverado-1500-monster-truck",
+      "name": "Chevrolet Silverado 1500",
+      "category": "Monster Truck",
+      "classification": "META",
+      "use": "グランドレース中心",
+      "season": "Season 11",
+      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "ratedAt": "2026-11",
+      "checkedAt": "2026-12-11",
+      "provisional": true
+    },
+    {
+      "id": "exorcist",
+      "name": "Hennessey The Exorcist",
+      "category": "Hypercar",
+      "classification": "UNVERIFIED",
+      "use": null,
+      "season": null,
+      "sourceUrl": null,
+      "ratedAt": null,
+      "checkedAt": null,
+      "provisional": false
+    }
+  ]
+}
