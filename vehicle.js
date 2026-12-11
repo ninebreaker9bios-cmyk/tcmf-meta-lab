@@ -158,7 +158,7 @@ function renderVehicle() {
         ${choice ? `<button type="button" data-act="addrun" data-id="${esc(choice)}" id="vehicle-add-run">＋ 走行記録</button>` : ''}
       </div>
       <div class="vehicle-media">
-        ${vehiclePhoto(car?.id, shared, true)}
+        ${vehiclePhoto(car?.id, shared, 'detail')}
         <small id="photo-credit" class="muted" hidden></small>
         <div class="row photo-actions">
           <label class="file-label" for="vehicle-image">画像を登録・変更</label>

@@ -24,7 +24,14 @@ const registry = JSON.parse(registryBytes);
 if (registry.schemaVersion !== 1 || !registry.images || Array.isArray(registry.images)) throw new Error('Invalid car image registry');
 const vehicleIds = new Set(JSON.parse(catalogBytes).vehicles.map(vehicle => vehicle.id));
 const carImagePaths = Object.entries(registry.images).flatMap(([id, entry]) => {
-  if (!vehicleIds.has(id) || entry.thumbnail !== `assets/cars/${id}-thumb.webp` || entry.detail !== `assets/cars/${id}.webp`) {
+  const fileId = entry.representativeOf ?? id;
+  const representative = fileId === id || (entry.representative && entry.note && registry.images[fileId]
+    && !registry.images[fileId].representativeOf && ['source', 'author', 'license', 'licenseUrl'].every(
+      key => entry[key] === registry.images[fileId][key]
+    ));
+  if (!vehicleIds.has(id) || !/^[a-z0-9-]+$/.test(fileId) || !representative
+      || entry.thumbnail !== `assets/cars/${fileId}-thumb.webp` || entry.detail !== `assets/cars/${fileId}.webp`
+      || !Array.isArray(entry.edits) || !entry.edits.length) {
     throw new Error(`Invalid image mapping for ${id}`);
   }
   return [entry.thumbnail, entry.detail];

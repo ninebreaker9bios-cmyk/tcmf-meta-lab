@@ -117,7 +117,7 @@ function compareSummary(vehicle, index) {
   const tone = index === 0 ? 'compare-a' : 'compare-b';
   const total = vehicle.car ? data.runs.filter(run => run.car === vehicle.car.id && run.cat === compareCategory).length : 0;
   return `<article class="card compare-summary">
-    ${vehiclePhoto(vehicle.car?.id, vehicle.shared)}
+    ${vehiclePhoto(vehicle.car?.id, vehicle.shared, 'compare')}
     <h3><span class="${tone}">${index === 0 ? 'A' : 'B'}</span> ${esc(vehicle.name)}</h3>
     <dl class="meta-details">
       <dt>共通メタ評価</dt><dd>${badge(vehicle.shared?.classification ?? 'UNVERIFIED')}</dd>

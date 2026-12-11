@@ -9,7 +9,11 @@
       "author": "aguswiss1",
       "source": "https://commons.wikimedia.org/wiki/File:Pagani_Huayra_Imola_(cropped).jpg",
       "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "exorcist": {
       "thumbnail": "assets/cars/exorcist-thumb.webp",
@@ -19,7 +23,11 @@
       "author": "Just a Man",
       "source": "https://commons.wikimedia.org/wiki/File:Hennessey_Exorcist_2026_en_AutoCl%C3%A1sica_2026_-_(2).jpg",
       "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "fiat-500-f": {
       "thumbnail": "assets/cars/fiat-500-f-thumb.webp",
@@ -29,7 +37,11 @@
       "author": "Eckhard Henkel",
       "source": "https://commons.wikimedia.org/wiki/File:2007-07-15_Fiat_500_F_IMG_3000.jpg",
       "license": "CC BY-SA 3.0 de",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "alpine-a110-r-ultime": {
       "thumbnail": "assets/cars/alpine-a110-r-ultime-thumb.webp",
@@ -39,7 +51,11 @@
       "author": "Rolf Kranz",
       "source": "https://commons.wikimedia.org/wiki/File:Alpine_A110_R_Ultime.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "red-bull-rb14": {
       "thumbnail": "assets/cars/red-bull-rb14-thumb.webp",
@@ -49,7 +65,11 @@
       "author": "Lukas Raich",
       "source": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2018_Nr._33_Verstappen.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "red-bull-rb20-alpha-gp": {
       "thumbnail": "assets/cars/red-bull-rb20-alpha-gp-thumb.webp",
@@ -59,7 +79,11 @@
       "author": "BWard 1997",
       "source": "https://commons.wikimedia.org/wiki/File:Max_Verstappen_2024_F1_Red_Bull_RB20_Honda_RACING_Gallery_Suzuka.jpg",
       "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "bmw-z4-sdrive35is": {
       "thumbnail": "assets/cars/bmw-z4-sdrive35is-thumb.webp",
@@ -71,7 +95,11 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "note": "市販ロードスターの実車写真です。ゲーム内の Rally Raid 仕様とは異なります。",
-      "representative": true
+      "representative": true,
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "ford-mustang-hoonicorn": {
       "thumbnail": "assets/cars/ford-mustang-hoonicorn-thumb.webp",
@@ -82,7 +110,11 @@
       "source": "https://commons.wikimedia.org/wiki/File:The_Hoonigan_(19382791173).jpg",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "cropped": true
+      "edits": [
+        "縮小",
+        "WebP化",
+        "トリミング"
+      ]
     },
     "audi-s1-hoonitron-drift": {
       "thumbnail": "assets/cars/audi-s1-hoonitron-drift-thumb.webp",
@@ -92,7 +124,11 @@
       "author": "Neil",
       "source": "https://commons.wikimedia.org/wiki/File:Audi_S1_Hoonitron_(53256824072).jpg",
       "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "yamaha-yz450f": {
       "thumbnail": "assets/cars/yamaha-yz450f-thumb.webp",
@@ -102,7 +138,11 @@
       "author": "PekePON",
       "source": "https://commons.wikimedia.org/wiki/File:YAMAHA_YZ450F_2010-1_Yamaha_Communication_Plaza.jpg",
       "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "chevrolet-silverado-1500-monster-truck": {
       "thumbnail": "assets/cars/chevrolet-silverado-1500-monster-truck-thumb.webp",
@@ -114,7 +154,11 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "note": "1999年型 Silverado のボディを使用した実車モンスタートラックです。ゲーム内車両とは仕様が異なります。",
-      "representative": true
+      "representative": true,
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "gordon-murray-t-50-hypercar": {
       "thumbnail": "assets/cars/gordon-murray-t-50-hypercar-thumb.webp",
@@ -124,7 +168,11 @@
       "author": "Calreyn88",
       "source": "https://commons.wikimedia.org/wiki/File:2023_GMA_T50_5.jpg",
       "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "gordon-murray-t-33-hypercar": {
       "thumbnail": "assets/cars/gordon-murray-t-33-hypercar-thumb.webp",
@@ -136,7 +184,11 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "note": "実車の T.33 開発車です。量産仕様とは外観が異なります。",
-      "representative": true
+      "representative": true,
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "gordon-murray-t-33-spider-hypercar": {
       "thumbnail": "assets/cars/gordon-murray-t-33-spider-hypercar-thumb.webp",
@@ -146,7 +198,11 @@
       "author": "Prova MO",
       "source": "https://commons.wikimedia.org/wiki/File:GMA_T.33_Spider_at_Quail_2023.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "mercedes-amg-one-hypercar": {
       "thumbnail": "assets/cars/mercedes-amg-one-hypercar-thumb.webp",
@@ -156,7 +212,11 @@
       "author": "Alexander-93",
       "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_One_IAA_2023_1X7A0454.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "ferrari-488-pista-hypercar": {
       "thumbnail": "assets/cars/ferrari-488-pista-hypercar-thumb.webp",
@@ -166,7 +226,11 @@
       "author": "Calreyn88",
       "source": "https://commons.wikimedia.org/wiki/File:2019_Ferrari_488_Pista_6.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "ferrari-f8-spider-hypercar": {
       "thumbnail": "assets/cars/ferrari-f8-spider-hypercar-thumb.webp",
@@ -176,7 +240,11 @@
       "author": "Calreyn88",
       "source": "https://commons.wikimedia.org/wiki/File:2021Ferrari_F8_Spider_2.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "ferrari-laferrari-hypercar": {
       "thumbnail": "assets/cars/ferrari-laferrari-hypercar-thumb.webp",
@@ -186,7 +254,11 @@
       "author": "Yanko Malinov",
       "source": "https://commons.wikimedia.org/wiki/File:LaFerrari_front.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "porsche-918-spyder-hypercar": {
       "thumbnail": "assets/cars/porsche-918-spyder-hypercar-thumb.webp",
@@ -196,7 +268,11 @@
       "author": "Ethan Llamas",
       "source": "https://commons.wikimedia.org/wiki/File:2015_Porsche_918_Spyder,_front_left,_06-08-2024.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "bugatti-eb110-hypercar": {
       "thumbnail": "assets/cars/bugatti-eb110-hypercar-thumb.webp",
@@ -206,7 +282,11 @@
       "author": "Mr.choppers",
       "source": "https://commons.wikimedia.org/wiki/File:1993_Bugatti_EB110_GT_in_Grigio_Scuro,_front_left_(Miller).jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "bugatti-centodieci-hypercar": {
       "thumbnail": "assets/cars/bugatti-centodieci-hypercar-thumb.webp",
@@ -216,7 +296,11 @@
       "author": "MrWalkr",
       "source": "https://commons.wikimedia.org/wiki/File:2022_Bugatti_Centodieci_White_Low.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "koenigsegg-jesko-hypercar": {
       "thumbnail": "assets/cars/koenigsegg-jesko-hypercar-thumb.webp",
@@ -226,7 +310,11 @@
       "author": "Matti Blume",
       "source": "https://commons.wikimedia.org/wiki/File:Koenigsegg_Jesko,_GIMS_2019,_Le_Grand-Saconnex_(GIMS1048).jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "hennessey-venom-f5-hypercar": {
       "thumbnail": "assets/cars/hennessey-venom-f5-hypercar-thumb.webp",
@@ -238,7 +326,11 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "note": "2018年ジュネーブで公開された実車展示仕様です。市販型とは外観が異なります。",
-      "representative": true
+      "representative": true,
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "bugatti-bolide-racing": {
       "thumbnail": "assets/cars/bugatti-bolide-racing-thumb.webp",
@@ -248,7 +340,11 @@
       "author": "Calreyn88",
       "source": "https://commons.wikimedia.org/wiki/File:2024_Bugatti_Bolide_4.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "ferrari-f40-street-2": {
       "thumbnail": "assets/cars/ferrari-f40-street-2-thumb.webp",
@@ -258,7 +354,11 @@
       "author": "TTTNIS",
       "source": "https://commons.wikimedia.org/wiki/File:1990_Ferrari_F40_front.jpg",
       "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "ferrari-f50-street-2": {
       "thumbnail": "assets/cars/ferrari-f50-street-2-thumb.webp",
@@ -268,7 +368,11 @@
       "author": "TTTNIS",
       "source": "https://commons.wikimedia.org/wiki/File:1997_Ferrari_F50_front.jpg",
       "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "ferrari-250-gto-street-1": {
       "thumbnail": "assets/cars/ferrari-250-gto-street-1-thumb.webp",
@@ -278,7 +382,11 @@
       "author": "Prova MO",
       "source": "https://commons.wikimedia.org/wiki/File:250_GTO_4757GT_front_at_Quail_2023.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "bmw-507-street-1": {
       "thumbnail": "assets/cars/bmw-507-street-1-thumb.webp",
@@ -288,7 +396,11 @@
       "author": "Chelsea Jay",
       "source": "https://commons.wikimedia.org/wiki/File:1958_BMW_507_3.3_Front.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "bmw-m3-2000-street-1": {
       "thumbnail": "assets/cars/bmw-m3-2000-street-1-thumb.webp",
@@ -300,7 +412,11 @@
       "license": "CC0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "note": "同世代の E46 クーペです。撮影車の年式は確認できていません。",
-      "representative": true
+      "representative": true,
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "mazda-mx-5-miata-na-street-1": {
       "thumbnail": "assets/cars/mazda-mx-5-miata-na-street-1-thumb.webp",
@@ -310,7 +426,11 @@
       "author": "MercurySable99",
       "source": "https://commons.wikimedia.org/wiki/File:1990_Mazda_MX-5_Miata,_front_left,_06-08-2024.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "audi-rs-2-avant-street-1": {
       "thumbnail": "assets/cars/audi-rs-2-avant-street-1-thumb.webp",
@@ -320,7 +440,11 @@
       "author": "Mr.choppers",
       "source": "https://commons.wikimedia.org/wiki/File:1994_Audi_RS2_Avant_in_Silver,_front_left.jpg",
       "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "chevrolet-corvette-1953-street-1": {
       "thumbnail": "assets/cars/chevrolet-corvette-1953-street-1-thumb.webp",
@@ -330,7 +454,11 @@
       "author": "TTTNIS",
       "source": "https://commons.wikimedia.org/wiki/File:1953_Chevrolet_Corvette_front.jpg",
       "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "suzuki-jimny-street-1": {
       "thumbnail": "assets/cars/suzuki-jimny-street-1-thumb.webp",
@@ -340,7 +468,11 @@
       "author": "Maxi-Napo-99",
       "source": "https://commons.wikimedia.org/wiki/File:1998_Suzuki_Jimny_in_Buenos_Aires,_Argentina_(front).jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "lamborghini-huracan-sterrato-rally": {
       "thumbnail": "assets/cars/lamborghini-huracan-sterrato-rally-thumb.webp",
@@ -350,7 +482,11 @@
       "author": "Alexander-93",
       "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Sterrato_IMG_9631.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "audi-rs-q-e-tron-rally-raid": {
       "thumbnail": "assets/cars/audi-rs-q-e-tron-rally-raid-thumb.webp",
@@ -360,7 +496,11 @@
       "author": "Andrew Basterfield",
       "source": "https://commons.wikimedia.org/wiki/File:Audi_RS_Q_e-tron_Dakar_(53048651978).jpg",
       "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "porsche-959-raid-rally-raid": {
       "thumbnail": "assets/cars/porsche-959-raid-rally-raid-thumb.webp",
@@ -370,7 +510,11 @@
       "author": "User:edvvc",
       "source": "https://commons.wikimedia.org/wiki/File:Porsche_959_Dakar.jpg",
       "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "lancia-delta-s4-rally": {
       "thumbnail": "assets/cars/lancia-delta-s4-rally-thumb.webp",
@@ -380,7 +524,11 @@
       "author": "Calreyn88",
       "source": "https://commons.wikimedia.org/wiki/File:1985_Lancia_Delta_S4_Group_B.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "peugeot-205-t16-evo2-rally": {
       "thumbnail": "assets/cars/peugeot-205-t16-evo2-rally-thumb.webp",
@@ -390,7 +538,11 @@
       "author": "Neil",
       "source": "https://commons.wikimedia.org/wiki/File:Peugeot_205_T16_Evo2_(54667093158).jpg",
       "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "porsche-taycan-turbo-s-street-2": {
       "thumbnail": "assets/cars/porsche-taycan-turbo-s-street-2-thumb.webp",
@@ -400,7 +552,11 @@
       "author": "Charles from Port Chester, New York",
       "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_(2020)_(53332259163).jpg",
       "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "toyota-supra-a80-street-2": {
       "thumbnail": "assets/cars/toyota-supra-a80-street-2-thumb.webp",
@@ -410,7 +566,11 @@
       "author": "User3204",
       "source": "https://commons.wikimedia.org/wiki/File:1996_Toyota_Supra_A80_(front).jpg",
       "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "nissan-skyline-gt-r-r32-street-2": {
       "thumbnail": "assets/cars/nissan-skyline-gt-r-r32-street-2-thumb.webp",
@@ -420,7 +580,11 @@
       "author": "Ethan Llamas",
       "source": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_GT-R_R32_Gun_Grey_Metallic_front_left.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "bmw-m-hybrid-v8-no-20-racing": {
       "thumbnail": "assets/cars/bmw-m-hybrid-v8-no-20-racing-thumb.webp",
@@ -432,7 +596,11 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "note": "実車 No.20 の2024年ル・マン仕様です。ゲーム内のカラーリングと異なる場合があります。",
-      "representative": true
+      "representative": true,
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "bmw-m-hybrid-v8-no-15-racing": {
       "thumbnail": "assets/cars/bmw-m-hybrid-v8-no-15-racing-thumb.webp",
@@ -444,7 +612,11 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "note": "実車 No.15 のル・マン仕様です。ゲーム内のカラーリングと異なる場合があります。",
-      "representative": true
+      "representative": true,
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "porsche-935-racing": {
       "thumbnail": "assets/cars/porsche-935-racing-thumb.webp",
@@ -454,7 +626,11 @@
       "author": "Mokolaren F1 ZTR",
       "source": "https://commons.wikimedia.org/wiki/File:2018_Porsche_935_@_Suzuka_Sound_of_Engine_2019.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "volkswagen-electric-r-racing": {
       "thumbnail": "assets/cars/volkswagen-electric-r-racing-thumb.webp",
@@ -464,7 +640,11 @@
       "author": "Rutger van der Maar from Leiden, The Netherlands",
       "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID_R_Pikes_Peak_Racecar_(48768831662).jpg",
       "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "alfa-romeo-giulia-gtam-street-2": {
       "thumbnail": "assets/cars/alfa-romeo-giulia-gtam-street-2-thumb.webp",
@@ -474,7 +654,11 @@
       "author": "MrWalkr",
       "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_GTAm_HH.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "cadillac-ct5-v-blackwing-street-2": {
       "thumbnail": "assets/cars/cadillac-ct5-v-blackwing-street-2-thumb.webp",
@@ -484,7 +668,11 @@
       "author": "Mr.choppers",
       "source": "https://commons.wikimedia.org/wiki/File:2022_Cadillac_CT5-V_Blackwing_in_Dark_Emerald_Frost,_front_left.jpg",
       "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "porsche-911-carrera-rs-2-7-street-1": {
       "thumbnail": "assets/cars/porsche-911-carrera-rs-2-7-street-1-thumb.webp",
@@ -494,7 +682,11 @@
       "author": "Alexander Migl",
       "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_RS_2.7_(1972)_Solitude_Revival_2022_1X7A0355.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
     },
     "honda-integra-type-r-street-1": {
       "thumbnail": "assets/cars/honda-integra-type-r-street-1-thumb.webp",
@@ -504,7 +696,1599 @@
       "author": "Mr.choppers",
       "source": "https://commons.wikimedia.org/wiki/File:1996_Honda_Integra_Type_R_in_White,_front_left.jpg",
       "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "red-bull-rb18-alpha-gp": {
+      "thumbnail": "assets/cars/red-bull-rb18-alpha-gp-thumb.webp",
+      "detail": "assets/cars/red-bull-rb18-alpha-gp.webp",
+      "subject": "Red Bull RB18（実車）",
+      "title": "RB18 JapaneseGP FP2 (cropped).jpg",
+      "author": "ごひょううべこ",
+      "source": "https://commons.wikimedia.org/wiki/File:RB18_JapaneseGP_FP2_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "nascar-next-gen-toyota-camry-cup-car": {
+      "thumbnail": "assets/cars/nascar-next-gen-toyota-camry-cup-car-thumb.webp",
+      "detail": "assets/cars/nascar-next-gen-toyota-camry-cup-car.webp",
+      "subject": "Toyota Camry Next Gen NASCAR 75周年展示車",
+      "title": "NASCAR 75th Anniversary Toyota Next Gen Car.jpg",
+      "author": "TaurusEmerald",
+      "source": "https://commons.wikimedia.org/wiki/File:NASCAR_75th_Anniversary_Toyota_Next_Gen_Car.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "実車の Toyota Camry Next Gen。写真は NASCAR 75周年展示カラーです。",
+      "representative": true
+    },
+    "dodge-charger-r-t-hemi-demolition": {
+      "thumbnail": "assets/cars/dodge-charger-r-t-hemi-demolition-thumb.webp",
+      "detail": "assets/cars/dodge-charger-r-t-hemi-demolition.webp",
+      "subject": "1969 Dodge Charger R/T 440",
+      "title": "1969 Dodge Charger RT (16237119975).jpg",
+      "author": "Sicnag",
+      "source": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_RT_(16237119975).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "実車の Charger R/T 440。HEMI エンジンやゲーム内の Demolition 改装とは異なります。",
+      "representative": true
+    },
+    "dodge-viper-srt-10-gts-dragster": {
+      "thumbnail": "assets/cars/dodge-viper-srt-10-gts-dragster-thumb.webp",
+      "detail": "assets/cars/dodge-viper-srt-10-gts-dragster.webp",
+      "subject": "2013 SRT Viper GTS",
+      "title": "CIAS 2013 - 2013 Dodge Viper SRT GTS (8478780069).jpg",
+      "author": "Michael Gil from Toronto, ON, Canada",
+      "source": "https://commons.wikimedia.org/wiki/File:CIAS_2013_-_2013_Dodge_Viper_SRT_GTS_(8478780069).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースとなる市販 SRT Viper GTS の写真です。ゲーム内の Dragster 仕様とは異なります。",
+      "representative": true
+    },
+    "noble-m600-hypercar": {
+      "thumbnail": "assets/cars/noble-m600-hypercar-thumb.webp",
+      "detail": "assets/cars/noble-m600-hypercar.webp",
+      "subject": "Noble M600（実車）",
+      "title": "Noble M600 front.jpg",
+      "author": "Rutger van der Maar",
+      "source": "https://commons.wikimedia.org/wiki/File:Noble_M600_front.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "dassault-aviation-alpha-jet-jet": {
+      "thumbnail": "assets/cars/dassault-aviation-alpha-jet-jet-thumb.webp",
+      "detail": "assets/cars/dassault-aviation-alpha-jet-jet.webp",
+      "subject": "Dassault Aviation Alpha Jet（実車）",
+      "title": "Portugal Dassault-Breguet-Dornier Alpha Jet A JP8236794.jpg",
+      "author": "Pedro Aragão",
+      "source": "https://commons.wikimedia.org/wiki/File:Portugal_Dassault-Breguet-Dornier_Alpha_Jet_A_JP8236794.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "dassault-aviation-alpha-jet-red-bull-ed-jet": {
+      "thumbnail": "assets/cars/dassault-aviation-alpha-jet-red-bull-ed-jet-thumb.webp",
+      "detail": "assets/cars/dassault-aviation-alpha-jet-red-bull-ed-jet.webp",
+      "subject": "Dassault Aviation Alpha Jet Red Bull Ed.（実車）",
+      "title": "Alpha Jet OE-FAS and OE-FRB Red Bull at Radom-2023.JPG",
+      "author": "Boevaya mashina",
+      "source": "https://commons.wikimedia.org/wiki/File:Alpha_Jet_OE-FAS_and_OE-FRB_Red_Bull_at_Radom-2023.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "north-american-p-51-mustang-plane": {
+      "thumbnail": "assets/cars/north-american-p-51-mustang-plane-thumb.webp",
+      "detail": "assets/cars/north-american-p-51-mustang-plane.webp",
+      "subject": "North American P-51 Mustang（実車）",
+      "title": "P-51 Mustang edit1.jpg",
+      "author": "U.S. Air Force photo by Tech. Sgt. Ben Bloker",
+      "source": "https://commons.wikimedia.org/wiki/File:P-51_Mustang_edit1.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "chevrolet-camaro-ss": {
+      "thumbnail": "assets/cars/chevrolet-camaro-ss-thumb.webp",
+      "detail": "assets/cars/chevrolet-camaro-ss.webp",
+      "subject": "2010 Chevrolet Camaro SS（市販車）",
+      "title": "Chevrolet Camaro 2010 SS LSideFront Lake Mirror Cassic 16Oct2010 (14878393919).jpg",
+      "author": "Valder137",
+      "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Camaro_2010_SS_LSideFront_Lake_Mirror_Cassic_16Oct2010_(14878393919).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "市販 Camaro SS の実車写真です。ゲーム内の Racing 仕様とは異なります。",
+      "representative": true
+    },
+    "ariel-nomad-rally-raid": {
+      "thumbnail": "assets/cars/ariel-nomad-rally-raid-thumb.webp",
+      "detail": "assets/cars/ariel-nomad-rally-raid.webp",
+      "subject": "Ariel Nomad（実車）",
+      "title": "2016 Ariel Nomad 3.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:2016_Ariel_Nomad_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "nissan-skyline-gt-r-r34-rally-raid": {
+      "thumbnail": "assets/cars/nissan-skyline-gt-r-r34-rally-raid-thumb.webp",
+      "detail": "assets/cars/nissan-skyline-gt-r-r34-rally-raid.webp",
+      "subject": "Nissan Skyline GT-R R34 V-Spec（市販車）",
+      "title": "1999 Nissan Skyline R34 GT-R V-Spec front.jpg",
+      "author": "DestinationFearFan",
+      "source": "https://commons.wikimedia.org/wiki/File:1999_Nissan_Skyline_R34_GT-R_V-Spec_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "市販 R34 GT-R の代表写真です。ゲーム内の Rally Raid 改装とは異なります。",
+      "representative": true
+    },
+    "suzuki-jimny-winch-edition-rally-raid": {
+      "thumbnail": "assets/cars/suzuki-jimny-winch-edition-rally-raid-thumb.webp",
+      "detail": "assets/cars/suzuki-jimny-winch-edition-rally-raid.webp",
+      "subject": "Suzuki Jimny のオフロード走行車",
+      "title": "Suzuki Jimny Off-road.jpg",
+      "author": "ATC97",
+      "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_Off-road.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "実車 Jimny の代表写真です。ゲーム内の Winch Edition 専用装備とは異なります。",
+      "representative": true
+    },
+    "apollo-sport-hypercar": {
+      "thumbnail": "assets/cars/apollo-sport-hypercar-thumb.webp",
+      "detail": "assets/cars/apollo-sport-hypercar.webp",
+      "subject": "Apollo Sport（実車）",
+      "title": "Gumpert Apollo Sport 2015.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:Gumpert_Apollo_Sport_2015.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "delage-d12-hypercar": {
+      "thumbnail": "assets/cars/delage-d12-hypercar-thumb.webp",
+      "detail": "assets/cars/delage-d12-hypercar.webp",
+      "subject": "Delage D12（実車）",
+      "title": "Delage D12.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:Delage_D12.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "mclaren-765lt-hypercar": {
+      "thumbnail": "assets/cars/mclaren-765lt-hypercar-thumb.webp",
+      "detail": "assets/cars/mclaren-765lt-hypercar.webp",
+      "subject": "McLaren 765LT（実車）",
+      "title": "2021 McLaren 765LT Coupe.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_McLaren_765LT_Coupe.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "porsche-911-gt1-strassenversion-hypercar": {
+      "thumbnail": "assets/cars/porsche-911-gt1-strassenversion-hypercar-thumb.webp",
+      "detail": "assets/cars/porsche-911-gt1-strassenversion-hypercar.webp",
+      "subject": "Porsche 911 GT1 Straßenversion（実車）",
+      "title": "Porsche 911 GT1 Straßenversion.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_Stra%C3%9Fenversion.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "touring-superleggera-arese-rh95-hypercar": {
+      "thumbnail": "assets/cars/touring-superleggera-arese-rh95-hypercar-thumb.webp",
+      "detail": "assets/cars/touring-superleggera-arese-rh95-hypercar.webp",
+      "subject": "Touring Superleggera Arese RH95（実車）",
+      "title": "Touring Superleggera Arese RH95.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:Touring_Superleggera_Arese_RH95.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "alfa-romeo-8c-racing": {
+      "thumbnail": "assets/cars/alfa-romeo-8c-racing-thumb.webp",
+      "detail": "assets/cars/alfa-romeo-8c-racing.webp",
+      "subject": "Alfa Romeo 8C Competizione（市販車）",
+      "title": "Alfa Romeo 8C Competizione front.jpg",
+      "author": "Rutger van der Maar",
+      "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_8C_Competizione_front.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースの市販 8C Competizione。ゲーム内の Racing 仕様とは異なります。",
+      "representative": true
+    },
+    "bmw-m6-gt3-racing": {
+      "thumbnail": "assets/cars/bmw-m6-gt3-racing-thumb.webp",
+      "detail": "assets/cars/bmw-m6-gt3-racing.webp",
+      "subject": "BMW M6 GT3（実車）",
+      "title": "BMW M6 GT3 IAA 2015.jpg",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_M6_GT3_IAA_2015.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "bmw-z4-gt3-racing": {
+      "thumbnail": "assets/cars/bmw-z4-gt3-racing-thumb.webp",
+      "detail": "assets/cars/bmw-z4-gt3-racing.webp",
+      "subject": "BMW Z4 GT3（実車）",
+      "title": "Martin Öhlin BMW Z4 GT3 Swedish GT Anderstorp 2012.jpg",
+      "author": "Green Yoshi",
+      "source": "https://commons.wikimedia.org/wiki/File:Martin_%C3%96hlin_BMW_Z4_GT3_Swedish_GT_Anderstorp_2012.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ferrari-f40-lm-racing": {
+      "thumbnail": "assets/cars/ferrari-f40-lm-racing-thumb.webp",
+      "detail": "assets/cars/ferrari-f40-lm-racing.webp",
+      "subject": "Ferrari F40 LM（実車）",
+      "title": "Ferrari F40 LM (53280376599).jpg",
+      "author": "Alexandre Prevot from Nancy, France",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferrari_F40_LM_(53280376599).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ferrari-fxx-racing": {
+      "thumbnail": "assets/cars/ferrari-fxx-racing-thumb.webp",
+      "detail": "assets/cars/ferrari-fxx-racing.webp",
+      "subject": "Ferrari FXX（実車）",
+      "title": "FXX-Programm5.jpg",
+      "author": "Uwe Rehbein, Leipzig at de.wikipedia",
+      "source": "https://commons.wikimedia.org/wiki/File:FXX-Programm5.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "mini-cooper-s-countryman-all4-rally": {
+      "thumbnail": "assets/cars/mini-cooper-s-countryman-all4-rally-thumb.webp",
+      "detail": "assets/cars/mini-cooper-s-countryman-all4-rally.webp",
+      "subject": "Mini Cooper S Countryman ALL4 (R60)",
+      "title": "Mini Cooper S ALL4 Countryman (R60) – Frontansicht, 17. März 2012, Düsseldorf.jpg",
+      "author": "M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_Cooper_S_ALL4_Countryman_(R60)_%E2%80%93_Frontansicht,_17._M%C3%A4rz_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースの市販車。ゲーム内の Rally 改装とは異なります。",
+      "representative": true
+    },
+    "toyota-tacoma-rally-raid": {
+      "thumbnail": "assets/cars/toyota-tacoma-rally-raid-thumb.webp",
+      "detail": "assets/cars/toyota-tacoma-rally-raid.webp",
+      "subject": "Toyota Tacoma Double Cab TRD Pro",
+      "title": "Toyota Tacoma Double Cab TRD Pro 1 (32329358630).jpg",
+      "author": "Zytonits",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_Tacoma_Double_Cab_TRD_Pro_1_(32329358630).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベース車系の市販 Tacoma。ゲーム内の Rally Raid 改装とは異なります。",
+      "representative": true
+    },
+    "honda-civic-type-r-red-panther-ed-street-1": {
+      "thumbnail": "assets/cars/honda-civic-type-r-red-panther-ed-street-1-thumb.webp",
+      "detail": "assets/cars/honda-civic-type-r-red-panther-ed-street-1.webp",
+      "subject": "2000 Honda Civic Type R EK9（市販車）",
+      "title": "2000 Honda Civic Type R EK9 White HCC23.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:2000_Honda_Civic_Type_R_EK9_White_HCC23.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースとなる Civic Type R EK9。Red Panther Edition の外装とは異なります。",
+      "representative": true
+    },
+    "aston-martin-vantage-street-2": {
+      "thumbnail": "assets/cars/aston-martin-vantage-street-2-thumb.webp",
+      "detail": "assets/cars/aston-martin-vantage-street-2.webp",
+      "subject": "Aston Martin Vantage（実車）",
+      "title": "2019 Aston Martin Vantage coupe, front right (Wings-n-Wheels 2023).jpg",
+      "author": "MercurySable99",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_Vantage_coupe,_front_right_(Wings-n-Wheels_2023).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ford-shelby-gr-1-concept-street-2": {
+      "thumbnail": "assets/cars/ford-shelby-gr-1-concept-street-2-thumb.webp",
+      "detail": "assets/cars/ford-shelby-gr-1-concept-street-2.webp",
+      "subject": "Ford Shelby GR-1 Concept（実車）",
+      "title": "Ford Shelby GR-1 Concept front.jpg",
+      "author": "Ian Muttoo",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Shelby_GR-1_Concept_front.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "apollo-project-evo-hypercar": {
+      "thumbnail": "assets/cars/apollo-project-evo-hypercar-thumb.webp",
+      "detail": "assets/cars/apollo-project-evo-hypercar.webp",
+      "subject": "Apollo Project EVO（実車）",
+      "title": "Apollo Project EVO 1.jpeg",
+      "author": "Zhu2005125",
+      "source": "https://commons.wikimedia.org/wiki/File:Apollo_Project_EVO_1.jpeg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "bugatti-chiron-super-sport-300-hypercar": {
+      "thumbnail": "assets/cars/bugatti-chiron-super-sport-300-hypercar-thumb.webp",
+      "detail": "assets/cars/bugatti-chiron-super-sport-300-hypercar.webp",
+      "subject": "Bugatti Chiron Super Sport 300+（実車）",
+      "title": "2022 Bugatti Chiron Super Sport 300+.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Bugatti_Chiron_Super_Sport_300%2B.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "chevrolet-corvette-c7-zr1-hypercar": {
+      "thumbnail": "assets/cars/chevrolet-corvette-c7-zr1-hypercar-thumb.webp",
+      "detail": "assets/cars/chevrolet-corvette-c7-zr1-hypercar.webp",
+      "subject": "Chevrolet Corvette C7 ZR1（実車）",
+      "title": "2019 Chevrolet Corvette C7 ZR1 LC24.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Corvette_C7_ZR1_LC24.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ferrari-12cilindri-hypercar": {
+      "thumbnail": "assets/cars/ferrari-12cilindri-hypercar-thumb.webp",
+      "detail": "assets/cars/ferrari-12cilindri-hypercar.webp",
+      "subject": "Ferrari 12Cilindri（実車）",
+      "title": "Ferrari 12Cilindri at the 2025 Shannons Adelaide Rally (028A4546).jpg",
+      "author": "Yu Chu Chin",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferrari_12Cilindri_at_the_2025_Shannons_Adelaide_Rally_(028A4546).jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ferrari-f80-hypercar": {
+      "thumbnail": "assets/cars/ferrari-f80-hypercar-thumb.webp",
+      "detail": "assets/cars/ferrari-f80-hypercar.webp",
+      "subject": "Ferrari F80（実車）",
+      "title": "2025 Ferrari F80.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_F80.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "koenigsegg-one-1-hypercar": {
+      "thumbnail": "assets/cars/koenigsegg-one-1-hypercar-thumb.webp",
+      "detail": "assets/cars/koenigsegg-one-1-hypercar.webp",
+      "subject": "Koenigsegg One:1（実車）",
+      "title": "Koenigsegg One-1 - Genève 2014 - 01.jpg",
+      "author": "Eduardo Parise / eduparise",
+      "source": "https://commons.wikimedia.org/wiki/File:Koenigsegg_One-1_-_Gen%C3%A8ve_2014_-_01.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "koenigsegg-regera-hypercar": {
+      "thumbnail": "assets/cars/koenigsegg-regera-hypercar-thumb.webp",
+      "detail": "assets/cars/koenigsegg-regera-hypercar.webp",
+      "subject": "Koenigsegg Regera（実車）",
+      "title": "2019 Koenigsegg Regera HCC23.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_Koenigsegg_Regera_HCC23.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "lamborghini-centenario-roadster-hypercar": {
+      "thumbnail": "assets/cars/lamborghini-centenario-roadster-hypercar-thumb.webp",
+      "detail": "assets/cars/lamborghini-centenario-roadster-hypercar.webp",
+      "subject": "Lamborghini Centenario Roadster（実車）",
+      "title": "Lamborghini Centenario Roadster Retro Classics 2020 IMG 0077.jpg",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Centenario_Roadster_Retro_Classics_2020_IMG_0077.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "lamborghini-temerario-hypercar": {
+      "thumbnail": "assets/cars/lamborghini-temerario-hypercar-thumb.webp",
+      "detail": "assets/cars/lamborghini-temerario-hypercar.webp",
+      "subject": "Lamborghini Temerario（実車）",
+      "title": "Lamborghini Temerario 2025.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Temerario_2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "maserati-alfieri-concept-hypercar": {
+      "thumbnail": "assets/cars/maserati-alfieri-concept-hypercar-thumb.webp",
+      "detail": "assets/cars/maserati-alfieri-concept-hypercar.webp",
+      "subject": "Maserati Alfieri Concept（実車）",
+      "title": "Maserati Alfieri - 2015 NAIAS (16087661039) (cropped).jpg",
+      "author": "Autoweek USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Maserati_Alfieri_-_2015_NAIAS_(16087661039)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "mclaren-12c-hypercar": {
+      "thumbnail": "assets/cars/mclaren-12c-hypercar-thumb.webp",
+      "detail": "assets/cars/mclaren-12c-hypercar.webp",
+      "subject": "McLaren 12C（実車）",
+      "title": "McLaren MP4-12C – Frontansicht (1), 30. August 2012, Düsseldorf.jpg",
+      "author": "M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:McLaren_MP4-12C_%E2%80%93_Frontansicht_(1),_30._August_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "porsche-919-street-hypercar": {
+      "thumbnail": "assets/cars/porsche-919-street-hypercar-thumb.webp",
+      "detail": "assets/cars/porsche-919-street-hypercar.webp",
+      "subject": "Porsche 919 Street（実車）",
+      "title": "Porsche 919 Street IAA 2021 1X7A0119.jpg",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_919_Street_IAA_2021_1X7A0119.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "w-motors-fenyr-supersport-hypercar": {
+      "thumbnail": "assets/cars/w-motors-fenyr-supersport-hypercar-thumb.webp",
+      "detail": "assets/cars/w-motors-fenyr-supersport-hypercar.webp",
+      "subject": "W Motors Fenyr Supersport（実車）",
+      "title": "Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A1582).jpg",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1582).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "zenvo-aurora-agil-hypercar": {
+      "thumbnail": "assets/cars/zenvo-aurora-agil-hypercar-thumb.webp",
+      "detail": "assets/cars/zenvo-aurora-agil-hypercar.webp",
+      "subject": "Zenvo Aurora Agil（実車）",
+      "title": "2024 Zenvo Aurora Agil.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Zenvo_Aurora_Agil.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "alpine-alpenglow-hy6-racing": {
+      "thumbnail": "assets/cars/alpine-alpenglow-hy6-racing-thumb.webp",
+      "detail": "assets/cars/alpine-alpenglow-hy6-racing.webp",
+      "subject": "Alpine Alpenglow Hy6（実車）",
+      "title": "MAP 2024 Alpine Alpenglow Hy6 5.jpg",
+      "author": "WikiGenesis",
+      "source": "https://commons.wikimedia.org/wiki/File:MAP_2024_Alpine_Alpenglow_Hy6_5.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "audi-s1-e-tron-quattro-hoonigan-racing": {
+      "thumbnail": "assets/cars/audi-s1-e-tron-quattro-hoonigan-racing-thumb.webp",
+      "detail": "assets/cars/audi-s1-e-tron-quattro-hoonigan-racing.webp",
+      "subject": "Audi S1 e-tron Quattro Hoonigan（実車）",
+      "title": "Audi S1 e-tron Hoonigan DSC 8295.jpg",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Audi_S1_e-tron_Hoonigan_DSC_8295.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "bentley-continental-supersports-racing": {
+      "thumbnail": "assets/cars/bentley-continental-supersports-racing-thumb.webp",
+      "detail": "assets/cars/bentley-continental-supersports-racing.webp",
+      "subject": "Bentley Continental GT Supersports（市販車）",
+      "title": "Bentley Continental GT Supersports 000 since 2009 front 2010-03-27 U.jpg",
+      "author": "Detectandpreserve",
+      "source": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_Supersports_000_since_2009_front_2010-03-27_U.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースの Continental Supersports。ゲーム内の Racing 仕様とは異なります。",
+      "representative": true
+    },
+    "bmw-3-0-csl-racing": {
+      "thumbnail": "assets/cars/bmw-3-0-csl-racing-thumb.webp",
+      "detail": "assets/cars/bmw-3-0-csl-racing.webp",
+      "subject": "BMW 3.0 CSL（実車）",
+      "title": "One Very Special BMW... (6194093313).jpg",
+      "author": "Riley from Christchurch, New Zealand",
+      "source": "https://commons.wikimedia.org/wiki/File:One_Very_Special_BMW..._(6194093313).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "bmw-m-performance-m4-racing-racing": {
+      "thumbnail": "assets/cars/bmw-m-performance-m4-racing-racing-thumb.webp",
+      "detail": "assets/cars/bmw-m-performance-m4-racing-racing.webp",
+      "subject": "BMW M4 GT4 (F82)",
+      "title": "BMW M4 GT4 RN Vision STS.jpg",
+      "author": "Poppo154",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_M4_GT4_RN_Vision_STS.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "同系統の実車 M4 レースカー。ゲーム内の M Performance M4 Racing と仕様・カラーは異なります。",
+      "representative": true
+    },
+    "bugatti-vision-gt-racing": {
+      "thumbnail": "assets/cars/bugatti-vision-gt-racing-thumb.webp",
+      "detail": "assets/cars/bugatti-vision-gt-racing.webp",
+      "subject": "Bugatti Vision GT（実車）",
+      "title": "Bugatti Vision Gran Turismo Concept front.jpg",
+      "author": "Rutger van der Maar",
+      "source": "https://commons.wikimedia.org/wiki/File:Bugatti_Vision_Gran_Turismo_Concept_front.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ferrari-599xx-evo-racing": {
+      "thumbnail": "assets/cars/ferrari-599xx-evo-racing-thumb.webp",
+      "detail": "assets/cars/ferrari-599xx-evo-racing.webp",
+      "subject": "Ferrari 599XX EVO（実車）",
+      "title": "Ferrari 599XX Evo (21125892872).jpg",
+      "author": "Alexandre Prévot from Nancy, France",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_Evo_(21125892872).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ford-gt-le-mans-racing": {
+      "thumbnail": "assets/cars/ford-gt-le-mans-racing-thumb.webp",
+      "detail": "assets/cars/ford-gt-le-mans-racing.webp",
+      "subject": "Ford GT (Le Mans)（実車）",
+      "title": "2016 Ford GT LM GTE Pro FOS19.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:2016_Ford_GT_LM_GTE_Pro_FOS19.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "gordon-murray-t-50s-racing": {
+      "thumbnail": "assets/cars/gordon-murray-t-50s-racing-thumb.webp",
+      "detail": "assets/cars/gordon-murray-t-50s-racing.webp",
+      "subject": "Gordon Murray T.50s（実車）",
+      "title": "2024 Gordon Murray T50S Niki Lauda.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Gordon_Murray_T50S_Niki_Lauda.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ktm-x-bow-gt2-racing": {
+      "thumbnail": "assets/cars/ktm-x-bow-gt2-racing-thumb.webp",
+      "detail": "assets/cars/ktm-x-bow-gt2-racing.webp",
+      "subject": "KTM X-Bow GT2（実車）",
+      "title": "KTM \"X-Bow\" GT2 - 2022.jpg",
+      "author": "Loudumo",
+      "source": "https://commons.wikimedia.org/wiki/File:KTM_%22X-Bow%22_GT2_-_2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "saleen-s7r-racing": {
+      "thumbnail": "assets/cars/saleen-s7r-racing-thumb.webp",
+      "detail": "assets/cars/saleen-s7r-racing.webp",
+      "subject": "Saleen S7R（実車）",
+      "title": "2004 Saleen S7R - 50517814797.jpg",
+      "author": "el.guy08_11",
+      "source": "https://commons.wikimedia.org/wiki/File:2004_Saleen_S7R_-_50517814797.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "citroen-c3-racing-rally": {
+      "thumbnail": "assets/cars/citroen-c3-racing-rally-thumb.webp",
+      "detail": "assets/cars/citroen-c3-racing-rally.webp",
+      "subject": "Citroen C3 Racing（実車）",
+      "title": "Citroën C3 WRC of Citroën World Rally Team front.jpg",
+      "author": "Zwickel Nicolas",
+      "source": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_WRC_of_Citro%C3%ABn_World_Rally_Team_front.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ford-focus-rs-street-1": {
+      "thumbnail": "assets/cars/ford-focus-rs-street-1-thumb.webp",
+      "detail": "assets/cars/ford-focus-rs-street-1.webp",
+      "subject": "Ford Focus RS（実車）",
+      "title": "2009 Ford Focus RS 2.5 Front.jpg",
+      "author": "Vauxford",
+      "source": "https://commons.wikimedia.org/wiki/File:2009_Ford_Focus_RS_2.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "volkswagen-golf-gti-1800-street-1": {
+      "thumbnail": "assets/cars/volkswagen-golf-gti-1800-street-1-thumb.webp",
+      "detail": "assets/cars/volkswagen-golf-gti-1800-street-1.webp",
+      "subject": "Volkswagen Golf GTI Mk1",
+      "title": "Golf GTI Mk1.JPG",
+      "author": "JulianFranco",
+      "source": "https://commons.wikimedia.org/wiki/File:Golf_GTI_Mk1.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "実車 Golf GTI Mk1。撮影車の排気量は確認できていません。",
+      "representative": true
+    },
+    "bmw-m2-cs-street-2": {
+      "thumbnail": "assets/cars/bmw-m2-cs-street-2-thumb.webp",
+      "detail": "assets/cars/bmw-m2-cs-street-2.webp",
+      "subject": "BMW M2 CS（実車）",
+      "title": "2020 BMW M2 CS Auto.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_BMW_M2_CS_Auto.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "bmw-m3-cs-street-2": {
+      "thumbnail": "assets/cars/bmw-m3-cs-street-2-thumb.webp",
+      "detail": "assets/cars/bmw-m3-cs-street-2.webp",
+      "subject": "BMW M3 CS（実車）",
+      "title": "BMW M3 CS 1X7A6394.jpg",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_M3_CS_1X7A6394.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "bmw-m4-csl-street-2": {
+      "thumbnail": "assets/cars/bmw-m4-csl-street-2-thumb.webp",
+      "detail": "assets/cars/bmw-m4-csl-street-2.webp",
+      "subject": "BMW M4 CSL（実車）",
+      "title": "2022 BMW M4 CSL FOS22.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_BMW_M4_CSL_FOS22.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "bmw-m8-street-2": {
+      "thumbnail": "assets/cars/bmw-m8-street-2-thumb.webp",
+      "detail": "assets/cars/bmw-m8-street-2.webp",
+      "subject": "BMW M8（実車）",
+      "title": "BMW M8 3.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_M8_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "bmw-z4-m40i-street-2": {
+      "thumbnail": "assets/cars/bmw-z4-m40i-street-2-thumb.webp",
+      "detail": "assets/cars/bmw-z4-m40i-street-2.webp",
+      "subject": "BMW Z4 M40i（実車）",
+      "title": "BMW Z4 M40i.jpg",
+      "author": "多多123",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_Z4_M40i.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "chevrolet-corvette-zr1-street-2": {
+      "thumbnail": "assets/cars/chevrolet-corvette-zr1-street-2-thumb.webp",
+      "detail": "assets/cars/chevrolet-corvette-zr1-street-2.webp",
+      "subject": "Chevrolet Corvette ZR1（実車）",
+      "title": "Chevrolet Corvette ZR1 (C6) front.jpg",
+      "author": "Rutger van der Maar",
+      "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_ZR1_(C6)_front.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "pontiac-gto-the-judge-lapmaster-se-street-2": {
+      "thumbnail": "assets/cars/pontiac-gto-the-judge-lapmaster-se-street-2-thumb.webp",
+      "detail": "assets/cars/pontiac-gto-the-judge-lapmaster-se-street-2.webp",
+      "subject": "1969 Pontiac GTO The Judge",
+      "title": "1969 Pontiac GTO The Judge, Car No.29, front left side, 15th Annual All Pontiac Car Show 2026-09-20.jpg",
+      "author": "Xnatedawgx",
+      "source": "https://commons.wikimedia.org/wiki/File:1969_Pontiac_GTO_The_Judge,_Car_No.29,_front_left_side,_15th_Annual_All_Pontiac_Car_Show_2026-09-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "同系統の実車 GTO The Judge。ゲーム内の LapMaster SE の改装とは異なります。",
+      "representative": true
+    },
+    "porsche-911-gt-993-street-2": {
+      "thumbnail": "assets/cars/porsche-911-gt-993-street-2-thumb.webp",
+      "detail": "assets/cars/porsche-911-gt-993-street-2.webp",
+      "subject": "Porsche 911 GT (993)（実車）",
+      "title": "Porsche 911 993 GT2.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_993_GT2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "porsche-911-gt3-rs-street-2": {
+      "thumbnail": "assets/cars/porsche-911-gt3-rs-street-2-thumb.webp",
+      "detail": "assets/cars/porsche-911-gt3-rs-street-2.webp",
+      "subject": "Porsche 911 GT3 RS（992型・2023年）",
+      "title": "Porsche 911 GT3 RS (992, 2023) (53619874645).jpg",
+      "author": "Charles from Port Chester, New York",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS_(992,_2023)_(53619874645).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "同名の実車 992型の写真です。ゲーム内の年式・外装とは異なる場合があります。",
+      "representative": true
+    },
+    "porsche-928-s4-street-2": {
+      "thumbnail": "assets/cars/porsche-928-s4-street-2-thumb.webp",
+      "detail": "assets/cars/porsche-928-s4-street-2.webp",
+      "subject": "Porsche 928 S4（実車）",
+      "title": "1991 Porsche 928 S4 LC24.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:1991_Porsche_928_S4_LC24.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "noble-m500-hypercar": {
+      "thumbnail": "assets/cars/noble-m500-hypercar-thumb.webp",
+      "detail": "assets/cars/noble-m500-hypercar.webp",
+      "subject": "Noble M500（実車）",
+      "title": "Noble M500.jpg",
+      "author": "Lyon84",
+      "source": "https://commons.wikimedia.org/wiki/File:Noble_M500.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "lamborghini-gallardo-lp-570-4-super-trofeo-racing": {
+      "thumbnail": "assets/cars/lamborghini-gallardo-lp-570-4-super-trofeo-racing-thumb.webp",
+      "detail": "assets/cars/lamborghini-gallardo-lp-570-4-super-trofeo-racing.webp",
+      "subject": "Lamborghini Gallardo LP 570-4 Super Trofeo Stradale",
+      "title": "Lamborghini Gallardo LP 570-4 Super Trofeo Stradale (6147246552) (cropped).jpg",
+      "author": "Autoviva",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_LP_570-4_Super_Trofeo_Stradale_(6147246552)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "実車の公道仕様 Super Trofeo Stradale。ゲーム内車両の競技仕様とは異なります。",
+      "representative": true
+    },
+    "ford-mustang-mach-e-gt-street-1": {
+      "thumbnail": "assets/cars/ford-mustang-mach-e-gt-street-1-thumb.webp",
+      "detail": "assets/cars/ford-mustang-mach-e-gt-street-1.webp",
+      "subject": "Ford Mustang Mach-E GT（実車）",
+      "title": "Ford Mustang Mach-E GT IAA 2021 1X7A0176.jpg",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Mach-E_GT_IAA_2021_1X7A0176.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ferrari-gto-street-2": {
+      "thumbnail": "assets/cars/ferrari-gto-street-2-thumb.webp",
+      "detail": "assets/cars/ferrari-gto-street-2.webp",
+      "subject": "Ferrari GTO（実車）",
+      "title": "1984 Ferrari 288 GTO front.jpg",
+      "author": "TTTNIS",
+      "source": "https://commons.wikimedia.org/wiki/File:1984_Ferrari_288_GTO_front.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "lamborghini-huracan-lp610-4-street-2": {
+      "thumbnail": "assets/cars/lamborghini-huracan-lp610-4-street-2-thumb.webp",
+      "detail": "assets/cars/lamborghini-huracan-lp610-4-street-2.webp",
+      "subject": "Lamborghini Huracan LP610-4（実車）",
+      "title": "2014 Lamborghini Huracan LP610-4.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:2014_Lamborghini_Huracan_LP610-4.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "bugatti-tourbillon-hypercar": {
+      "thumbnail": "assets/cars/bugatti-tourbillon-hypercar-thumb.webp",
+      "detail": "assets/cars/bugatti-tourbillon-hypercar.webp",
+      "subject": "Bugatti Tourbillon（実車）",
+      "title": "Bugatti Tourbillon.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:Bugatti_Tourbillon.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "lamborghini-fenomeno-hypercar": {
+      "thumbnail": "assets/cars/lamborghini-fenomeno-hypercar-thumb.webp",
+      "detail": "assets/cars/lamborghini-fenomeno-hypercar.webp",
+      "subject": "Lamborghini Fenomeno（実車）",
+      "title": "Lamborghini Fenomeno (2026) (55082081146) (cropped).jpg",
+      "author": "Charles from Port Chester, New York",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Fenomeno_(2026)_(55082081146)_(cropped).jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "abarth-500-monster-truck": {
+      "thumbnail": "assets/cars/abarth-500-monster-truck-thumb.webp",
+      "detail": "assets/cars/abarth-500-monster-truck.webp",
+      "subject": "Abarth 500（市販車）",
+      "title": "Abarth 500 front.jpg",
+      "author": "Black92",
+      "source": "https://commons.wikimedia.org/wiki/File:Abarth_500_front.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースの実車。ゲーム内の Monster Truck 改装とは異なります。",
+      "representative": true
+    },
+    "delorean-dmc-12-monster-truck": {
+      "thumbnail": "assets/cars/delorean-dmc-12-monster-truck-thumb.webp",
+      "detail": "assets/cars/delorean-dmc-12-monster-truck.webp",
+      "subject": "DeLorean DMC-12（市販車）",
+      "title": "1983 DeLorean DMC-12, front right, 05-18-2024.jpg",
+      "author": "Ethan Llamas",
+      "source": "https://commons.wikimedia.org/wiki/File:1983_DeLorean_DMC-12,_front_right,_05-18-2024.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースの実車。ゲーム内の Monster Truck 改装とは異なります。",
+      "representative": true
+    },
+    "dodge-challenger-srt-8-392-monster-truck": {
+      "thumbnail": "assets/cars/dodge-challenger-srt-8-392-monster-truck-thumb.webp",
+      "detail": "assets/cars/dodge-challenger-srt-8-392-monster-truck.webp",
+      "subject": "Dodge Challenger SRT8 392（市販車）",
+      "title": "2014 Dodge Challenger SRT8 392 in Super Black, Front Left, 06-10-2022.jpg",
+      "author": "Elise240SX",
+      "source": "https://commons.wikimedia.org/wiki/File:2014_Dodge_Challenger_SRT8_392_in_Super_Black,_Front_Left,_06-10-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースの実車。ゲーム内の Monster Truck 改装とは異なります。",
+      "representative": true
+    },
+    "ford-f-150-raptor-race-truck-red-bull-ed-monster-truck": {
+      "thumbnail": "assets/cars/ford-f-150-raptor-race-truck-red-bull-ed-monster-truck-thumb.webp",
+      "detail": "assets/cars/ford-f-150-raptor-race-truck-red-bull-ed-monster-truck.webp",
+      "subject": "Ford F-150 Raptor（実車レーストラック）",
+      "title": "Raceraptor (cropped).jpg",
+      "author": "Harrysituations",
+      "source": "https://commons.wikimedia.org/wiki/File:Raceraptor_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "実車の Raptor レーストラック。ゲーム内の Red Bull Edition の Monster Truck と仕様は異なります。",
+      "representative": true
+    },
+    "ford-f-150-svt-raptor-monster-truck": {
+      "thumbnail": "assets/cars/ford-f-150-svt-raptor-monster-truck-thumb.webp",
+      "detail": "assets/cars/ford-f-150-svt-raptor-monster-truck.webp",
+      "subject": "Ford F-150 SVT Raptor（市販車）",
+      "title": "2010 Ford F-150 SVT Raptor SuperCab, front left, 04-04-2023.jpg",
+      "author": "MercurySable99",
+      "source": "https://commons.wikimedia.org/wiki/File:2010_Ford_F-150_SVT_Raptor_SuperCab,_front_left,_04-04-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースの実車。ゲーム内の Monster Truck 改装とは異なります。",
+      "representative": true
+    },
+    "ford-mustang-gt-monster-truck": {
+      "thumbnail": "assets/cars/ford-mustang-gt-monster-truck-thumb.webp",
+      "detail": "assets/cars/ford-mustang-gt-monster-truck.webp",
+      "subject": "Ford Mustang GT（市販車）",
+      "title": "2015 Ford Mustang GT (12762978295).jpg",
+      "author": "qJake",
+      "source": "https://commons.wikimedia.org/wiki/File:2015_Ford_Mustang_GT_(12762978295).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースの実車。ゲーム内の Monster Truck 改装とは異なります。",
+      "representative": true
+    },
+    "hummer-h1-alpha-monster-truck": {
+      "thumbnail": "assets/cars/hummer-h1-alpha-monster-truck-thumb.webp",
+      "detail": "assets/cars/hummer-h1-alpha-monster-truck.webp",
+      "subject": "Hummer H1 Alpha（市販車）",
+      "title": "Hummer H1 Alpha Wagon.jpg",
+      "author": "Motoring Weapon R",
+      "source": "https://commons.wikimedia.org/wiki/File:Hummer_H1_Alpha_Wagon.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースの実車。ゲーム内の Monster Truck 改装とは異なります。",
+      "representative": true
+    },
+    "volkswagen-kombi-high-school-edition-monster-truck": {
+      "thumbnail": "assets/cars/volkswagen-kombi-high-school-edition-monster-truck-thumb.webp",
+      "detail": "assets/cars/volkswagen-kombi-high-school-edition-monster-truck.webp",
+      "subject": "Volkswagen Type 2 T1 Kombi",
+      "title": "1956 Volkswagen Type 2 T1 Kombi (21273219124).jpg",
+      "author": "Sicnag",
+      "source": "https://commons.wikimedia.org/wiki/File:1956_Volkswagen_Type_2_T1_Kombi_(21273219124).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベース車系の実車です。High School Edition の外装と Monster Truck の改装は異なります。",
+      "representative": true
+    },
+    "pilatus-pc-21-plane": {
+      "thumbnail": "assets/cars/pilatus-pc-21-plane-thumb.webp",
+      "detail": "assets/cars/pilatus-pc-21-plane.webp",
+      "subject": "Pilatus PC-21（実車）",
+      "title": "Pilatus PC-21, Paris Air Show 2019, Le Bourget (SIAE1133).jpg",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-21,_Paris_Air_Show_2019,_Le_Bourget_(SIAE1133).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "koenigsegg-ccgt-racing": {
+      "thumbnail": "assets/cars/koenigsegg-ccgt-racing-thumb.webp",
+      "detail": "assets/cars/koenigsegg-ccgt-racing.webp",
+      "subject": "Koenigsegg CCGT（実車）",
+      "title": "White Koenigsegg CCGT Goodwood 2007.jpg",
+      "author": "δ²(Talk)",
+      "source": "https://commons.wikimedia.org/wiki/File:White_Koenigsegg_CCGT_Goodwood_2007.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "audi-sport-quattro-s1-pikes-peak-rally": {
+      "thumbnail": "assets/cars/audi-sport-quattro-s1-pikes-peak-rally-thumb.webp",
+      "detail": "assets/cars/audi-sport-quattro-s1-pikes-peak-rally.webp",
+      "subject": "Audi Sport Quattro S1 Pikes Peak（実車）",
+      "title": "Audi Sport Quattro S1 Pikes Peak.jpg",
+      "author": "JaayJay",
+      "source": "https://commons.wikimedia.org/wiki/File:Audi_Sport_Quattro_S1_Pikes_Peak.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "lancia-delta-hf-integrale-street-1": {
+      "thumbnail": "assets/cars/lancia-delta-hf-integrale-street-1-thumb.webp",
+      "detail": "assets/cars/lancia-delta-hf-integrale-street-1.webp",
+      "subject": "Lancia Delta HF Integrale（実車）",
+      "title": "Lancia Delta, Motortreff Bella Italia 2024, Munich (P1190463).jpg",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Lancia_Delta,_Motortreff_Bella_Italia_2024,_Munich_(P1190463).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "mazda-rx-7-turbo-10th-anniversary-street-1": {
+      "thumbnail": "assets/cars/mazda-rx-7-turbo-10th-anniversary-street-1-thumb.webp",
+      "detail": "assets/cars/mazda-rx-7-turbo-10th-anniversary-street-1.webp",
+      "subject": "Mazda RX-7 Turbo 10th Anniversary（実車）",
+      "title": "1988 Mazda RX-7 Turbo 10th Anniversary, Mecum Auctions Kissimmee 2024.jpg",
+      "author": "Pokemonprime",
+      "source": "https://commons.wikimedia.org/wiki/File:1988_Mazda_RX-7_Turbo_10th_Anniversary,_Mecum_Auctions_Kissimmee_2024.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "mini-john-cooper-works-gp-street-1": {
+      "thumbnail": "assets/cars/mini-john-cooper-works-gp-street-1-thumb.webp",
+      "detail": "assets/cars/mini-john-cooper-works-gp-street-1.webp",
+      "subject": "Mini John Cooper Works GP（実車）",
+      "title": "2020 Mini John Cooper Works GP II Automatic 2.0 Front.jpg",
+      "author": "Vauxford",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_Mini_John_Cooper_Works_GP_II_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "bmw-m2-street-2": {
+      "thumbnail": "assets/cars/bmw-m2-street-2-thumb.webp",
+      "detail": "assets/cars/bmw-m2-street-2.webp",
+      "subject": "BMW M2（実車）",
+      "title": "BMW M2, IAA 2017, Frankfurt (1Y7A3531).jpg",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_M2,_IAA_2017,_Frankfurt_(1Y7A3531).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "ktm-450-exc-robbie-maddison-ed-motocross": {
+      "thumbnail": "assets/cars/ktm-450-exc-robbie-maddison-ed-motocross-thumb.webp",
+      "detail": "assets/cars/ktm-450-exc-robbie-maddison-ed-motocross.webp",
+      "subject": "KTM 450 EXC",
+      "title": "Wüstenfahrt.jpg",
+      "author": "Hiro1981",
+      "source": "https://commons.wikimedia.org/wiki/File:W%C3%BCstenfahrt.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化",
+        "トリミング"
+      ],
+      "note": "実車の KTM 450 EXC。ゲーム内の Robbie Maddison Edition の装備・外装とは異なります。",
+      "representative": true
+    },
+    "zivko-edge-540-v3-plane": {
+      "thumbnail": "assets/cars/zivko-edge-540-v3-plane-thumb.webp",
+      "detail": "assets/cars/zivko-edge-540-v3-plane.webp",
+      "subject": "Zivko Edge 540",
+      "title": "Paul Bennet Airshows (VH-PVU) Zivko Edge 540 taxiing at Canberra Airport (1).jpg",
+      "author": "Bidgee",
+      "source": "https://commons.wikimedia.org/wiki/File:Paul_Bennet_Airshows_(VH-PVU)_Zivko_Edge_540_taxiing_at_Canberra_Airport_(1).jpg",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "実機 Edge 540 の代表写真です。写真の V3 仕様は確認できていません。",
+      "representative": true
+    },
+    "peugeot-205-t16-rally": {
+      "thumbnail": "assets/cars/peugeot-205-t16-rally-thumb.webp",
+      "detail": "assets/cars/peugeot-205-t16-rally.webp",
+      "subject": "Peugeot 205 T16（実車）",
+      "title": "Peugeot 205 Turbo 16 Rallye Evo1 01.jpg",
+      "author": "Arnaud 25",
+      "source": "https://commons.wikimedia.org/wiki/File:Peugeot_205_Turbo_16_Rallye_Evo1_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "genty-automobile-akylone-hypercar": {
+      "thumbnail": "assets/cars/genty-automobile-akylone-hypercar-thumb.webp",
+      "detail": "assets/cars/genty-automobile-akylone-hypercar.webp",
+      "subject": "Genty Automobile Akylone（実車）",
+      "title": "Genty Akylone.jpg",
+      "author": "Buttonfreak",
+      "source": "https://commons.wikimedia.org/wiki/File:Genty_Akylone.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "koenigsegg-agera-r-hypercar": {
+      "thumbnail": "assets/cars/koenigsegg-agera-r-hypercar-thumb.webp",
+      "detail": "assets/cars/koenigsegg-agera-r-hypercar.webp",
+      "subject": "Koenigsegg Agera R（実車）",
+      "title": "2012 Koenigsegg Agera R.jpg",
+      "author": "MrWalkr",
+      "source": "https://commons.wikimedia.org/wiki/File:2012_Koenigsegg_Agera_R.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "jeep-grand-cherokee-srt-8-monster-truck": {
+      "thumbnail": "assets/cars/jeep-grand-cherokee-srt-8-monster-truck-thumb.webp",
+      "detail": "assets/cars/jeep-grand-cherokee-srt-8-monster-truck.webp",
+      "subject": "Jeep Grand Cherokee SRT8（市販車）",
+      "title": "2015 Jeep Grand Cherokee SRT8 (36097187682).jpg",
+      "author": "GPS 56 from New Zealand",
+      "source": "https://commons.wikimedia.org/wiki/File:2015_Jeep_Grand_Cherokee_SRT8_(36097187682).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "ベースの実車。ゲーム内の Monster Truck 改装とは異なります。",
+      "representative": true
+    },
+    "ferrari-roma-street-2": {
+      "thumbnail": "assets/cars/ferrari-roma-street-2-thumb.webp",
+      "detail": "assets/cars/ferrari-roma-street-2.webp",
+      "subject": "Ferrari Roma（実車）",
+      "title": "2021 Ferrari Roma in Rosso Fiorano, front right.jpg",
+      "author": "Mr.choppers",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_Ferrari_Roma_in_Rosso_Fiorano,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "honda-nsx-liberty-walk-street-2": {
+      "thumbnail": "assets/cars/honda-nsx-liberty-walk-street-2-thumb.webp",
+      "detail": "assets/cars/honda-nsx-liberty-walk-street-2.webp",
+      "subject": "Honda NSX Type R（NA1）",
+      "title": "Honda NSX Type R in the Honda collection.jpg",
+      "author": "韋駄天狗",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_NSX_Type_R_in_the_Honda_collection.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "同世代の実車 NSX。ゲーム内の Liberty Walk ボディキットとは異なります。",
+      "representative": true
+    },
+    "triumph-rocket-3-r-street-2": {
+      "thumbnail": "assets/cars/triumph-rocket-3-r-street-2-thumb.webp",
+      "detail": "assets/cars/triumph-rocket-3-r-street-2.webp",
+      "subject": "Triumph Rocket 3 R（実車）",
+      "title": "2023 Triumph Rocket 3 R in Matte Silver Ice, front right.jpg",
+      "author": "Mr.choppers",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Triumph_Rocket_3_R_in_Matte_Silver_Ice,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ]
+    },
+    "red-bull-rb14-disruption-ed-alpha-gp": {
+      "thumbnail": "assets/cars/red-bull-rb14-thumb.webp",
+      "detail": "assets/cars/red-bull-rb14.webp",
+      "subject": "Red Bull RB14（実車）",
+      "title": "FIA F1 Austria 2018 Nr. 33 Verstappen.jpg",
+      "author": "Lukas Raich",
+      "source": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2018_Nr._33_Verstappen.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "representativeOf": "red-bull-rb14",
+      "representative": true,
+      "note": "実車 RB14 の通常カラー。ゲーム内の Disruption Edition のカラーリングとは異なります。"
+    },
+    "noble-m600-lunar-edition-hypercar": {
+      "thumbnail": "assets/cars/noble-m600-hypercar-thumb.webp",
+      "detail": "assets/cars/noble-m600-hypercar.webp",
+      "subject": "Noble M600（実車）",
+      "title": "Noble M600 front.jpg",
+      "author": "Rutger van der Maar",
+      "source": "https://commons.wikimedia.org/wiki/File:Noble_M600_front.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "representativeOf": "noble-m600-hypercar",
+      "representative": true,
+      "note": "ベースの実車 Noble M600。Lunar Edition の外装とは異なります。"
+    },
+    "ford-focus-rs-rally-raid": {
+      "thumbnail": "assets/cars/ford-focus-rs-street-1-thumb.webp",
+      "detail": "assets/cars/ford-focus-rs-street-1.webp",
+      "subject": "Ford Focus RS（実車）",
+      "title": "2009 Ford Focus RS 2.5 Front.jpg",
+      "author": "Vauxford",
+      "source": "https://commons.wikimedia.org/wiki/File:2009_Ford_Focus_RS_2.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "representativeOf": "ford-focus-rs-street-1",
+      "representative": true,
+      "note": "市販 Ford Focus RS の実車写真です。ゲーム内の Rally Raid 改装とは異なります。"
+    },
+    "lamborghini-temerario-alleggerita-package-hypercar": {
+      "thumbnail": "assets/cars/lamborghini-temerario-hypercar-thumb.webp",
+      "detail": "assets/cars/lamborghini-temerario-hypercar.webp",
+      "subject": "Lamborghini Temerario（実車）",
+      "title": "Lamborghini Temerario 2025.jpg",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Temerario_2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "representativeOf": "lamborghini-temerario-hypercar",
+      "representative": true,
+      "note": "ベースの実車 Temerario。Alleggerita Package の外装とは異なります。"
+    },
+    "mercedes-amg-one-motorsport-styling-package-hypercar": {
+      "thumbnail": "assets/cars/mercedes-amg-one-hypercar-thumb.webp",
+      "detail": "assets/cars/mercedes-amg-one-hypercar.webp",
+      "subject": "Mercedes-AMG One（実車）",
+      "title": "Mercedes-AMG One IAA 2023 1X7A0454.jpg",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_One_IAA_2023_1X7A0454.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "representativeOf": "mercedes-amg-one-hypercar",
+      "representative": true,
+      "note": "ベースの実車 Mercedes-AMG One。パッケージ専用の外装は異なります。"
+    },
+    "w-motors-fenyr-supersport-radient-edition-hypercar": {
+      "thumbnail": "assets/cars/w-motors-fenyr-supersport-hypercar-thumb.webp",
+      "detail": "assets/cars/w-motors-fenyr-supersport-hypercar.webp",
+      "subject": "W Motors Fenyr Supersport（実車）",
+      "title": "Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A1582).jpg",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1582).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "representativeOf": "w-motors-fenyr-supersport-hypercar",
+      "representative": true,
+      "note": "ベースの実車 Fenyr Supersport。Radient Edition の外装とは異なります。"
+    },
+    "chevrolet-camaro-ss-monster-truck": {
+      "thumbnail": "assets/cars/chevrolet-camaro-ss-thumb.webp",
+      "detail": "assets/cars/chevrolet-camaro-ss.webp",
+      "subject": "2010 Chevrolet Camaro SS（市販車）",
+      "title": "Chevrolet Camaro 2010 SS LSideFront Lake Mirror Cassic 16Oct2010 (14878393919).jpg",
+      "author": "Valder137",
+      "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Camaro_2010_SS_LSideFront_Lake_Mirror_Cassic_16Oct2010_(14878393919).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "市販 Camaro SS の実車写真です。ゲーム内の Monster Truck 改装とは異なります。",
+      "representative": true,
+      "representativeOf": "chevrolet-camaro-ss"
+    },
+    "nissan-skyline-gt-r-r34-monster-truck": {
+      "thumbnail": "assets/cars/nissan-skyline-gt-r-r34-rally-raid-thumb.webp",
+      "detail": "assets/cars/nissan-skyline-gt-r-r34-rally-raid.webp",
+      "subject": "Nissan Skyline GT-R R34 V-Spec（市販車）",
+      "title": "1999 Nissan Skyline R34 GT-R V-Spec front.jpg",
+      "author": "DestinationFearFan",
+      "source": "https://commons.wikimedia.org/wiki/File:1999_Nissan_Skyline_R34_GT-R_V-Spec_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "note": "市販 R34 GT-R の実車写真です。ゲーム内の Monster Truck 改装とは異なります。",
+      "representative": true,
+      "representativeOf": "nissan-skyline-gt-r-r34-rally-raid"
+    },
+    "bmw-z4-m40i-motorfest-edition-street-2": {
+      "thumbnail": "assets/cars/bmw-z4-m40i-street-2-thumb.webp",
+      "detail": "assets/cars/bmw-z4-m40i-street-2.webp",
+      "subject": "BMW Z4 M40i（実車）",
+      "title": "BMW Z4 M40i.jpg",
+      "author": "多多123",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_Z4_M40i.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "representativeOf": "bmw-z4-m40i-street-2",
+      "representative": true,
+      "note": "ベースの市販 Z4 M40i。MOTORFEST Edition の外装とは異なります。"
+    },
+    "porsche-taycan-turbo-s-thunder-edition-street-2": {
+      "thumbnail": "assets/cars/porsche-taycan-turbo-s-street-2-thumb.webp",
+      "detail": "assets/cars/porsche-taycan-turbo-s-street-2.webp",
+      "subject": "Porsche Taycan Turbo S（実車）",
+      "title": "Porsche Taycan Turbo S (2020) (53332259163).jpg",
+      "author": "Charles from Port Chester, New York",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_(2020)_(53332259163).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "representativeOf": "porsche-taycan-turbo-s-street-2",
+      "representative": true,
+      "note": "ベースの市販 Taycan Turbo S。Thunder Edition の外装とは異なります。"
+    },
+    "toyota-supra-a80-ryujin-edition-street-2": {
+      "thumbnail": "assets/cars/toyota-supra-a80-street-2-thumb.webp",
+      "detail": "assets/cars/toyota-supra-a80-street-2.webp",
+      "subject": "Toyota Supra (A80)（実車）",
+      "title": "1996 Toyota Supra A80 (front).jpg",
+      "author": "User3204",
+      "source": "https://commons.wikimedia.org/wiki/File:1996_Toyota_Supra_A80_(front).jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "edits": [
+        "縮小",
+        "WebP化"
+      ],
+      "representativeOf": "toyota-supra-a80-street-2",
+      "representative": true,
+      "note": "ベースの市販 Supra (A80)。Ryūjin Edition の外装とは異なります。"
     }
   }
 }

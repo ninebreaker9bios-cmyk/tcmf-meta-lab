@@ -29,7 +29,7 @@ body{padding:var(--safe-top) env(safe-area-inset-right,0px) var(--safe-bottom) e
 .details-trigger::after{content:"";position:absolute;inset:0;border-radius:12px}
 .details-trigger:focus-visible::after{outline:2px solid var(--lime);outline-offset:2px}
 .vehicle-actions button:not(.details-trigger){position:relative;z-index:1}
-.vehicle-photo{position:relative;display:grid;place-items:center;overflow:hidden;background:#131916;border-radius:7px;height:88px;color:var(--muted)}
+.vehicle-photo{position:relative;display:grid;place-items:center;overflow:hidden;background:#131916;border-radius:7px;width:100%;aspect-ratio:16/9;color:var(--muted)}
 .vehicle-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0}
 .vehicle-photo.photo-loaded img{opacity:1}
 .vehicle-photo.photo-loaded .vehicle-icon{visibility:hidden}
@@ -40,10 +40,10 @@ body{padding:var(--safe-top) env(safe-area-inset-right,0px) var(--safe-bottom) e
 .vehicle-icon{width:48px;height:32px}
 .detail-bar{justify-content:space-between;margin:0 0 20px}
 .detail-bar [role="status"]{font-size:14px;color:var(--muted)}
-.vehicle-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,360px);align-items:start;gap:20px;margin:0 0 20px}
+.vehicle-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,min(55%,520px));align-items:start;gap:20px;margin:0 0 20px}
 .vehicle-heading h2{overflow-wrap:anywhere}
 .vehicle-heading h2:focus{outline:none}
-.detail-photo{height:clamp(150px,27vw,230px);border:1px solid var(--line)}
+.detail-photo{border:1px solid var(--line)}
 .detail-photo .vehicle-icon{width:70px;height:48px}
 .photo-actions{margin-top:8px}
 .file-label{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;margin:0;border:1px solid var(--line);border-radius:9px;background:#27312b;color:#f0f4ef;cursor:pointer}
@@ -95,7 +95,6 @@ button:disabled{cursor:default;opacity:.65}
 .compare-pair,.compare-performance{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .compare-performance{align-items:center}
 .compare-summary h3{margin-top:12px}
-.compare-summary .vehicle-photo{height:clamp(88px,17vw,170px)}
 .compare-summary .meta-details{grid-template-columns:minmax(0,max-content) minmax(0,1fr)}
 .compare-a{color:var(--lime)}.compare-b{color:var(--cyan)}
 .compare-table{width:100%;table-layout:fixed;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}

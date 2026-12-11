@@ -16,22 +16,25 @@ function sharedPhotoEntry(slot) {
   return carImages.get(slot.dataset.photoCar);
 }
 
-function photoContents(carId, personalUrl, detail) {
+function photoContents(carId, personalUrl, size) {
+  const large = size === 'large';
   const shared = carImages.get(carId);
-  const path = shared?.[detail ? 'detail' : 'thumbnail'];
+  const path = shared?.[large ? 'detail' : 'thumbnail'];
   const url = personalUrl || (path && releaseImageUrl(path));
   if (!url) return vehicleIcon;
-  const alt = detail ? (personalUrl ? '登録車両画像' : shared.subject) : '';
-  return `${vehicleIcon}<img src="${esc(url)}" alt="${esc(alt)}" decoding="async" loading="${detail ? 'eager' : 'lazy'}"
+  const alt = large ? (personalUrl ? '登録車両画像' : shared.subject) : '';
+  return `${vehicleIcon}<img src="${esc(url)}" alt="${esc(alt)}" decoding="async" loading="${large ? 'eager' : 'lazy'}"
     data-photo-kind="${personalUrl ? 'personal' : 'shared'}">
     ${!personalUrl && shared.representative ? '<span class="photo-representative">代表画像</span>' : ''}`;
 }
 
-function vehiclePhoto(id, shared, detail = false) {
+function vehiclePhoto(id, shared, context = 'list') {
   const personal = imageBlobs.get(id);
   if (personal && !photoUrls.has(id)) photoUrls.set(id, URL.createObjectURL(personal));
-  const contents = photoContents(shared?.id, personal ? photoUrls.get(id) : null, detail);
-  return `<div class="vehicle-photo${detail ? ' detail-photo' : ''}" data-photo-car="${esc(shared?.id)}">${contents}</div>`;
+  const size = context === 'list' ? 'thumb' : 'large';
+  const contents = photoContents(shared?.id, personal ? photoUrls.get(id) : null, size);
+  return `<div class="vehicle-photo${context === 'detail' ? ' detail-photo' : ''}"
+    data-photo-car="${esc(shared?.id)}" data-photo-size="${size}">${contents}</div>`;
 }
 
 function syncPhotoCredit(slot) {
@@ -44,12 +47,12 @@ function syncPhotoCredit(slot) {
   credit.innerHTML = credit.hidden ? '' :
     `${shared.note ? `<span class="photo-note">${esc(shared.note)}</span>` : ''}
     写真：${esc(shared.author)} ／ <a href="${esc(shared.source)}" title="${esc(shared.title)}" target="_blank" rel="noopener noreferrer">元画像</a> ／
-    <a href="${esc(shared.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(shared.license)}</a> ／ 縮小・WebP化${shared.cropped ? '・トリミング' : ''}`;
+    <a href="${esc(shared.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(shared.license)}</a> ／ ${esc(shared.edits.join('・'))}`;
 }
 
 function replacePhoto(slot, personalUrl) {
   slot.classList.remove('photo-loaded');
-  slot.innerHTML = photoContents(slot.dataset.photoCar, personalUrl, slot.classList.contains('detail-photo'));
+  slot.innerHTML = photoContents(slot.dataset.photoCar, personalUrl, slot.dataset.photoSize);
   syncPhotoCredit(slot);
 }
 
@@ -86,13 +89,17 @@ async function fetchCarImages() {
     const {schemaVersion, images} = await response.json();
     if (schemaVersion !== 1 || !images || typeof images !== 'object' || Array.isArray(images)) return;
 
-    const entries = Object.entries(images).filter(([id, entry]) =>
-      /^[a-z0-9-]+$/.test(id) && entry
-      && entry.thumbnail === `assets/cars/${id}-thumb.webp`
-      && entry.detail === `assets/cars/${id}.webp`
-      && hasStrings(entry, ['subject', 'title', 'author', 'license', 'source', 'licenseUrl'])
-      && sourceUrl(entry.source) && sourceUrl(entry.licenseUrl)
-      && (entry.note === undefined || typeof entry.note === 'string'));
+    const entries = Object.entries(images).filter(([id, entry]) => {
+      const fileId = entry?.representativeOf ?? id;
+      return /^[a-z0-9-]+$/.test(id) && /^[a-z0-9-]+$/.test(fileId) && entry
+        && (fileId === id || (entry.representative && images[fileId] && !images[fileId].representativeOf))
+        && entry.thumbnail === `assets/cars/${fileId}-thumb.webp`
+        && entry.detail === `assets/cars/${fileId}.webp`
+        && hasStrings(entry, ['subject', 'title', 'author', 'license', 'source', 'licenseUrl'])
+        && sourceUrl(entry.source) && sourceUrl(entry.licenseUrl)
+        && Array.isArray(entry.edits) && entry.edits.length && entry.edits.every(edit => typeof edit === 'string')
+        && (entry.note === undefined || typeof entry.note === 'string');
+    });
     carImages = new Map(entries);
 
     for (const slot of document.querySelectorAll('.vehicle-photo[data-photo-car]')) {
