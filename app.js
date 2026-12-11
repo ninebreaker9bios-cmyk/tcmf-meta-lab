@@ -579,6 +579,7 @@ async function start() {
   await loadPersonal();
   render();
   refreshCatalog();
+  fetchCarImages();
 }
 
 start();

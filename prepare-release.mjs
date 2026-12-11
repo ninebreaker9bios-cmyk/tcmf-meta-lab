@@ -17,11 +17,25 @@ await write('manifest.webmanifest', JSON.stringify(manifest, null, 2) + '\n');
 
 let html = (await read('index.html')).toString();
 html = html.replace(/(<meta name="tcmf-release" content=")[^"]+"/, (_, prefix) => prefix + version + '"');
-const catalogIntegrity = 'sha256-' + sha256(await read('meta-data.json'), 'base64');
+const catalogBytes = await read('meta-data.json');
+const catalogIntegrity = 'sha256-' + sha256(catalogBytes, 'base64');
+const registryBytes = await read('car-images.json');
+const registry = JSON.parse(registryBytes);
+if (registry.schemaVersion !== 1 || !registry.images || Array.isArray(registry.images)) throw new Error('Invalid car image registry');
+const vehicleIds = new Set(JSON.parse(catalogBytes).vehicles.map(vehicle => vehicle.id));
+const carImagePaths = Object.entries(registry.images).flatMap(([id, entry]) => {
+  if (!vehicleIds.has(id) || entry.thumbnail !== `assets/cars/${id}-thumb.webp` || entry.detail !== `assets/cars/${id}.webp`) {
+    throw new Error(`Invalid image mapping for ${id}`);
+  }
+  return [entry.thumbnail, entry.detail];
+});
+const imagesIntegrity = 'sha256-' + sha256(registryBytes, 'base64');
+html = html.replace(/(<meta name="tcmf-images-integrity" content=")[^"]*"/, (_, prefix) => prefix + imagesIntegrity + '"');
 html = html.replace(/(<meta name="tcmf-catalog-integrity" content=")[^"]*"/, (_, prefix) => prefix + catalogIntegrity + '"');
 html = html.replace(/<small>VER [\d.]+<\/small>/, `<small>VER ${version}</small>`);
 
-const assetUrls = ['index.html', `meta-data.json?v=${version}`, ...manifest.icons.map(icon => icon.src)];
+const assetUrls = ['index.html', `meta-data.json?v=${version}`, `car-images.json?v=${version}`,
+  ...manifest.icons.map(icon => icon.src), ...carImagePaths.map(path => path + '?v=' + version)];
 const tags = html.matchAll(/<(?:link|script)\b[^>]*\b(?:href|src)="[^"]+"[^>]*>/g);
 for (const [tag] of tags) {
   const [, attribute, path] = tag.match(/\b(href|src)="([^"?]+)(?:\?[^"]*)?"/);

@@ -7,23 +7,6 @@ function clearPhotoPreview() {
   previewUrl = undefined;
 }
 
-function photoMarkup(url, alt) {
-  if (url) return `<img src="${esc(url)}" alt="${esc(alt)}" decoding="async">`;
-  return `<svg class="vehicle-icon" viewBox="0 0 48 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
-    <path d="M6 25v-8l5-3 6-7h14l6 7 5 3v8H6Z M11 14h26 M12 20h5 M31 20h5 M9 25v3h6v-3 M33 25v3h6v-3"/>
-  </svg>`;
-}
-
-function vehiclePhoto(id, shared, detail = false) {
-  let url = shared?.image?.path;
-  const personal = imageBlobs.get(id);
-  if (personal) {
-    if (!photoUrls.has(id)) photoUrls.set(id, URL.createObjectURL(personal));
-    url = photoUrls.get(id);
-  }
-  return `<div class="vehicle-photo${detail ? ' detail-photo' : ''}">${photoMarkup(url, detail && url ? '車両画像' : '')}</div>`;
-}
-
 function openVehicle(choice) {
   vehicleReturnPage = page === 'mine' ? 'mine' : 'meta';
   listScroll = window.scrollY;
@@ -176,7 +159,7 @@ function renderVehicle() {
       </div>
       <div class="vehicle-media">
         ${vehiclePhoto(car?.id, shared, true)}
-        <small id="photo-credit"${!shared?.image || imageBlobs.has(car?.id) ? ' hidden' : ''}>${esc(shared?.image?.credit)}</small>
+        <small id="photo-credit" class="muted" hidden></small>
         <div class="row photo-actions">
           <label class="file-label" for="vehicle-image">画像を登録・変更</label>
           <input type="file" id="vehicle-image" accept="image/*" class="visually-hidden">
@@ -265,8 +248,7 @@ function renderVehicle() {
   function preview(blob) {
     clearPhotoPreview();
     if (blob) previewUrl = URL.createObjectURL(blob);
-    document.querySelector('.detail-photo').innerHTML = photoMarkup(previewUrl || shared?.image?.path, '車両画像');
-    $('photo-credit').hidden = Boolean(blob) || !shared?.image;
+    replacePhoto(document.querySelector('.detail-photo'), previewUrl);
     $('delete-image').hidden = !blob;
   }
 
