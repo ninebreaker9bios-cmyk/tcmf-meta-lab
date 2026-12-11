@@ -7,7 +7,18 @@ const legacyKey = 'tcmf-meta-lab-v1';
 const personalKey = 'tcmf-meta-lab-v2';
 const catalogKey = 'tcmf-meta-lab-catalog-v1';
 
-const emptyPersonal = () => ({version: 2, cars: [], runs: []});
+const emptyPersonal = () => ({version: 3, cars: [], runs: []});
+const ownershipOptions = ['未設定', '所有', '未所有'];
+const performanceFields = [
+  ['acceleration', '加速性能'], ['braking', 'ブレーキ性能'], ['cornering', '旋回性能'],
+  ['grip', 'グリップ'], ['stability', '安定性'], ['nitro', 'ニトロ効率']
+];
+const speedFields = [
+  ['solo', '単独走行時最高速'], ['nitro', 'ニトロ使用時最高速'], ['slipstream', 'スリップストリーム使用時最高速']
+];
+const transmissions = ['', 'AT', 'MT'];
+const validRating = value => Number.isInteger(value) && value >= 0 && value <= 5;
+const record = value => value && typeof value === 'object' && !Array.isArray(value);
 const emptyCatalog = () => ({schemaVersion: 2, vehicles: [], sources: {}, updatedAt: null, identities: []});
 const vehicleKey = (name, category) => JSON.stringify([
   name.normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase(), category
@@ -16,10 +27,19 @@ const hasStrings = (item, fields) => item && fields.every(field => typeof item[f
 
 function decodePersonal(value) {
   const {version, cars, runs} = value ?? {};
-  if (![undefined, 2].includes(version) || !Array.isArray(cars) || !Array.isArray(runs)
+  if (![undefined, 1, 2, 3].includes(version) || !Array.isArray(cars) || !Array.isArray(runs)
       || !cars.every(car => hasStrings(car, ['id', 'name', 'cat', 'type', 'source', 'date', 'note'])
-        && categories.includes(car.cat) && Number.isInteger(car.rating) && car.rating >= 0 && car.rating <= 5
-        && (car.catalogId === undefined || typeof car.catalogId === 'string'))) {
+        && categories.includes(car.cat) && validRating(car.rating)
+        && (car.catalogId === undefined || typeof car.catalogId === 'string')
+        && (car.ownership === undefined || ownershipOptions.includes(car.ownership))
+        && (car.performance === undefined || (record(car.performance)
+          && performanceFields.every(([key]) => validRating(car.performance[key]))))
+        && (car.speeds === undefined || (record(car.speeds) && speedFields.every(([key]) => {
+          const entry = car.speeds[key];
+          return entry === undefined || (hasStrings(entry, ['conditions', 'transmission', 'date', 'note'])
+            && (entry.kmh === null || (Number.isFinite(entry.kmh) && entry.kmh > 0))
+            && transmissions.includes(entry.transmission) && (entry.date === '' || validDate(entry.date)));
+        }))))) {
     throw new Error('Invalid personal data');
   }
 
@@ -30,18 +50,7 @@ function decodePersonal(value) {
     && Number.isInteger(run.laps) && run.laps > 0)) {
     throw new Error('Invalid personal records');
   }
-  return {version: 2, cars, runs};
-}
-
-function readPersonal() {
-  const current = localStorage.getItem(personalKey);
-  if (current !== null) return decodePersonal(JSON.parse(current));
-  const legacy = localStorage.getItem(legacyKey);
-  return legacy === null ? emptyPersonal() : decodePersonal(JSON.parse(legacy));
-}
-
-function writePersonal(data) {
-  localStorage.setItem(personalKey, JSON.stringify(data));
+  return {version: 3, cars, runs};
 }
 
 function sourceUrl(value) {
@@ -84,6 +93,8 @@ function decodeCatalog(value) {
         hasStrings(source, ['name', 'url']) && sourceUrl(source.url)
         && (source.checkedAt === null || validDate(source.checkedAt)))
       || !vehicles.every(car => [car.season, car.use, car.feature].every(optionalString)
+        && (car.image === undefined || (hasStrings(car.image, ['path', 'credit'])
+          && /^images\/[\w-]+\.(?:avif|webp|png|jpe?g)$/i.test(car.image.path) && car.image.credit.trim()))
         && Array.isArray(car.aliases) && car.aliases.every(alias => typeof alias === 'string' && alias.trim())
         && Array.isArray(car.assessments) && car.assessments.every(item =>
           hasStrings(item, ['sourceId', 'rating']) && Object.hasOwn(sources, item.sourceId)

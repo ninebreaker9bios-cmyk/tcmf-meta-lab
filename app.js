@@ -8,6 +8,10 @@ const today = () => new Date().toLocaleDateString('sv-SE');
 const tabs = [['meta', 'メタ車両'], ['mine', 'マイメタ'], ['runs', '走行記録'], ['backup', 'バックアップ']];
 
 let data = emptyPersonal();
+let imageBlobs = new Map();
+const photoUrls = new Map();
+let vehicleChoice = null;
+let listScroll = 0;
 let catalog = readCatalog();
 let page = 'meta';
 let category = 'すべて';
@@ -19,31 +23,36 @@ let catalogStatus = '';
 let loadingCatalog = false;
 let storageStatus = '';
 
-function loadPersonal(migrate = false) {
+async function loadPersonal() {
   try {
-    data = readPersonal();
+    const snapshot = await loadPersonalSnapshot();
+    data = snapshot.data;
+    setImages(snapshot.images);
     storageStatus = '';
   } catch {
-    storageStatus = '端末内データを読み込めませんでした。元のデータは保持されています。';
-    return;
-  }
-  if (migrate) {
-    try {
-      if (localStorage.getItem(personalKey) === null && localStorage.getItem(legacyKey) !== null) {
-        writePersonal(data);
-      }
-    } catch {
-      storageStatus = '旧データの移行を保存できませんでした。バックアップを書き出せます。';
-    }
+    try { data = readLegacyPersonal(); } catch {}
+    storageStatus = '端末内の保存領域を開けませんでした。保存済みのデータは保持されています。';
   }
 }
 
-function savePersonal(update, restored) {
+function setImages(images) {
+  for (const url of photoUrls.values()) URL.revokeObjectURL(url);
+  photoUrls.clear();
+  imageBlobs = images;
+}
+
+async function savePersonal(update) {
   try {
-    const next = restored ?? update(readPersonal());
-    if (!next) return false;
-    writePersonal(next);
-    data = next;
+    const changes = await updatePersonalData(update);
+    if (!changes) return false;
+    data = changes.data;
+    if (changes.photo) {
+      const {id, blob} = changes.photo;
+      if (photoUrls.has(id)) URL.revokeObjectURL(photoUrls.get(id));
+      photoUrls.delete(id);
+      if (blob) imageBlobs.set(id, blob);
+      else imageBlobs.delete(id);
+    }
     storageStatus = '';
     return true;
   } catch {
@@ -120,7 +129,6 @@ function catalogDetails(shared) {
     <dt>シーズン</dt><dd>${esc(shared.season || '—')}</dd>
     ${shared.feature ? `<dt>特徴</dt><dd>${esc(shared.feature)}</dd>` : ''}
   </dl>
-  <h4>情報源ごとの評価</h4>
   ${assessments.length ? `<ul class="assessments">${assessments.join('')}</ul>` : '<p class="muted">確認済みの評価はありません。</p>'}`;
 }
 
@@ -129,14 +137,16 @@ function renderCard(group, counts) {
   const target = profiles.length ? personalChoice(profiles[0].id) : sharedChoice(shared.id);
   const count = profiles.reduce((total, car) => total + (counts.get(car.id) || 0), 0);
   const rating = bestRating(group);
-  const feature = shared?.feature || shared?.use || '特徴の記載なし';
-  return `<article class="card vehicle-card">
+  const feature = shared?.feature || shared?.use;
+  const pictured = profiles.find(car => imageBlobs.has(car.id));
+  return `<article class="card vehicle-card" data-vehicle="${esc(target)}">
+    ${vehiclePhoto(pictured?.id, shared)}
     <div class="vehicle-labels"><span class="muted">${esc(shownCategory(group))}</span>${badge(metaClass(group))}${shared?.provisional ? '<small>暫定</small>' : ''}</div>
     <h3>${esc(shownName(group))}</h3>
-    <p class="vehicle-feature muted">${esc(feature)}</p>
+    ${feature ? `<p class="vehicle-feature muted">${esc(feature)}</p>` : ''}
     <p class="vehicle-stats">個人評価 ${rating ? `${rating}/5` : '未評価'}${profiles.length > 1 ? '（最高）' : ''} ／ 走行 ${count} 件</p>
     <div class="row vehicle-actions">
-      <button data-act="editcar" data-id="${esc(target)}">詳細・編集</button>
+      <button class="details-trigger" data-act="editcar" data-id="${esc(target)}" aria-label="${esc(shownName(group))}の詳細・編集">詳細・編集</button>
       <button data-act="addrun" data-id="${esc(target)}">＋ 走行記録</button>
     </div>
   </article>`;
@@ -170,7 +180,7 @@ function renderCatalogStatus() {
 function renderMeta() {
   $('main').innerHTML = `<h2>メタ車両</h2>
     <small>共通メタ評価はコミュニティ評価の集約です。共通分類は12月3日付の Steam ガイドを優先します。</small>
-    <div class="toolbar meta-toolbar">
+    <div class="toolbar meta-toolbar" aria-label="車両一覧の絞り込み">
       <label>カテゴリー<select id="cat">${options(['すべて', ...categories], category)}</select></label>
       <label>メタ分類<select id="classification">${options(['すべて', ...classifications], classification)}</select></label>
       <label>並べ替え<select id="sort">${options(sortOptions, sort)}</select></label>
@@ -183,7 +193,11 @@ function renderMeta() {
       <small id="catalog-status" role="status"></small>
     </div>
     <div class="cards vehicle-grid" id="cards"></div>`;
-  $('cat').onchange = event => { category = event.target.value; renderCards(); };
+  $('cat').onchange = event => {
+    category = event.target.value;
+    renderCards();
+    window.scrollTo(0, 0);
+  };
   $('classification').onchange = event => { classification = event.target.value; renderCards(); };
   $('sort').onchange = event => { sort = event.target.value; renderCards(); };
   $('search').oninput = event => { search = event.target.value; renderCards(); };
@@ -216,23 +230,27 @@ function renderMine() {
   $('course').onchange = event => { comparison = event.target.value; renderMine(); };
 }
 
+function runCards(runs) {
+  return [...runs].reverse().map(run => `<article class="card">
+    <span class="tag">${esc(run.cat)} / ${esc(run.date)}</span>
+    <h3>${esc(carForRun(run)?.name || '不明')}</h3>
+    <div class="stat">${time(run.seconds)}</div>
+    <p>${esc(run.course)} / ${run.laps}周 / ${esc(run.trans)}</p>
+    <p class="muted">${esc(run.setup)}<br>${esc(run.note)}</p>
+    <button class="danger" data-act="delrun" data-id="${esc(run.id)}">削除</button>
+  </article>`).join('') || '<div class="empty">まだ記録がありません。</div>';
+}
+
 function renderRuns() {
-  $('main').innerHTML = `<h2>走行記録</h2><small>上書きせず、走行履歴を蓄積</small>
+  $('main').innerHTML = `<h2>走行記録</h2><small>走行履歴を蓄積</small>
     <div class="toolbar"><button class="primary" data-act="addrun">＋ 記録追加</button></div>
-    <div class="cards">${[...data.runs].reverse().map(run => `<article class="card">
-      <span class="tag">${esc(run.cat)} / ${esc(run.date)}</span>
-      <h3>${esc(carForRun(run)?.name || '不明')}</h3>
-      <div class="stat">${time(run.seconds)}</div>
-      <p>${esc(run.course)} / ${run.laps}周 / ${esc(run.trans)}</p>
-      <p class="muted">${esc(run.setup)}<br>${esc(run.note)}</p>
-      <button class="danger" data-act="delrun" data-id="${esc(run.id)}">削除</button>
-    </article>`).join('') || '<div class="empty">まだ記録がありません。</div>'}</div>`;
+    <div class="cards">${runCards(data.runs)}</div>`;
 }
 
 function renderBackup() {
   $('main').innerHTML = `<h2>バックアップ</h2>
-    <p>このブラウザに保存された個人の車両情報と走行記録を JSON ファイルに書き出せます。旧バージョンで書き出したファイルも復元できます。</p>
-    <div class="card"><p>個人の車両データ ${data.cars.length} 件 / 走行記録 ${data.runs.length} 件</p>
+    <p>個人の車両情報、走行履歴、評価、最高速、車両画像を JSON ファイルに書き出せます。旧バージョンのファイルも復元できます。</p>
+    <div class="card"><p>個人の車両データ ${data.cars.length} 件 / 走行記録 ${data.runs.length} 件 / 画像 ${imageBlobs.size} 件</p>
       <div class="row">
         <button class="primary" data-act="export">書き出し</button>
         <button data-act="import">復元</button>
@@ -244,24 +262,40 @@ function renderBackup() {
     const file = event.target.files[0];
     event.target.value = '';
     if (!file) return;
-    let restored;
+    const input = event.target;
+    const buttons = [...input.parentElement.querySelectorAll('button')];
+    buttons.forEach(button => { button.disabled = true; });
     try {
-      restored = decodePersonal(JSON.parse(await file.text()));
+      let restored;
+      try {
+        restored = await decodePersonalBackup(await file.text());
+      } catch {
+        alert('有効なバックアップファイルではありません。');
+        return;
+      }
+      if (!confirm('現在の個人データと画像を、バックアップの内容で置き換えますか？')) return;
+      await restorePersonalData(restored);
+      data = restored.data;
+      setImages(restored.images);
+      storageStatus = '';
+      render();
     } catch {
-      alert('有効なバックアップファイルではありません。');
-      return;
+      alert('復元できませんでした。以前のデータは保持されています。');
+    } finally {
+      buttons.forEach(button => { button.disabled = false; });
     }
-    if (confirm('現在の個人データを置き換えて復元しますか？') && savePersonal(null, restored)) render();
   };
 }
 
 function render() {
+  clearPhotoPreview();
   $('nav').innerHTML = tabs.map(([id, label]) =>
-    `<button class="${page === id ? 'active' : ''}" data-page="${id}">${label}</button>`).join('');
+    `<button class="${page === id || (page === 'vehicle' && id === 'meta') ? 'active' : ''}" data-page="${id}">${label}</button>`).join('');
   if (page === 'meta') renderMeta();
   if (page === 'mine') renderMine();
   if (page === 'runs') renderRuns();
   if (page === 'backup') renderBackup();
+  if (page === 'vehicle') renderVehicle();
   if (storageStatus) $('main').insertAdjacentHTML('afterbegin', `<p role="alert">${esc(storageStatus)}</p>`);
 }
 
@@ -273,11 +307,19 @@ function modal(title, content, submit) {
       <button type="button" id="cancel">キャンセル</button>
     </div></form>`;
   $('cancel').onclick = () => dialog.close();
-  $('edit').onsubmit = event => {
+  $('edit').onsubmit = async event => {
     event.preventDefault();
-    if (submit(Object.fromEntries(new FormData(event.target)))) {
-      dialog.close();
-      render();
+    const form = event.target;
+    const submitButton = form.querySelector('[type="submit"]');
+    submitButton.disabled = true;
+    try {
+      if (await submit(Object.fromEntries(new FormData(form)))) {
+        dialog.close();
+        if (page === 'vehicle') refreshVehicleHistory();
+        else render();
+      }
+    } finally {
+      submitButton.disabled = false;
     }
   };
   dialog.showModal();
@@ -298,55 +340,6 @@ function resolveChoice(choice, current) {
 function profileForShared(shared, current) {
   const id = current.cars.some(car => car.id === shared.id) ? uid() : shared.id;
   return {...newProfile(shared.name, shared.category, id), catalogId: shared.id};
-}
-
-function editCar(choice) {
-  const selected = choice ? resolveChoice(choice, data) : {};
-  if (choice && !selected.car && !selected.shared) return;
-  const {shared, group} = selected;
-  const base = selected.car ?? (shared ? profileForShared(shared, data) :
-    newProfile('', category === 'すべて' ? 'Hypercar' : category));
-  const types = [...new Set(['', ...classifications, '未確認', 'その他', base.type])];
-  modal(choice ? '車両情報' : '車両登録', `
-    ${shared ? `<p>${esc(shared.name)} ／ ${esc(shared.category)}<br>共通メタ評価 ${badge(shared.classification)}</p>
-      ${catalogDetails(shared)}` : `<label>車両名<input name="name" required value="${esc(base.name)}"></label>
-      <label>カテゴリー<select name="cat">${options(categories, base.cat)}</select></label>`}
-    ${group?.profiles.length > 1 ? `<label>個人の登録を選択<select id="personal-profile">
-      ${group.profiles.map((car, index) => `<option value="${esc(personalChoice(car.id))}" ${car.id === base.id ? 'selected' : ''}>${esc(profileName(car, index, group))}</option>`).join('')}
-    </select></label>` : ''}
-    <div class="formgrid">
-      <label>個人のメタ分類<select name="type">${types.map(type => `<option value="${esc(type)}" ${type === base.type ? 'selected' : ''}>${esc(type || '未設定')}</option>`).join('')}</select></label>
-      <label>個人評価（0=未評価）<select name="rating">${options(['0', '1', '2', '3', '4', '5'], String(base.rating))}</select></label>
-    </div>
-    <label>個人の情報確認日<input name="date" type="date" value="${esc(base.date)}"></label>
-    <label>個人の出典（URLまたはメモ）<input name="source" value="${esc(base.source)}"></label>
-    <label>使用感・セッティング<textarea name="note">${esc(base.note)}</textarea></label>`, values =>
-    savePersonal(current => {
-      const latest = choice ? resolveChoice(choice, current) : {};
-      const original = latest.car ?? (shared ? profileForShared(shared, current) : base);
-      const name = values.name?.trim() ?? original.name;
-      const cat = values.cat ?? original.cat;
-      if (!name) return false;
-
-      const key = vehicleKey(name, cat);
-      const duplicateId = catalogIdentities(catalog, catalog.identities).get(key);
-      if (!shared && (!choice || key !== vehicleKey(original.name, original.cat)) &&
-          (catalog.vehicles.some(car => car.id === duplicateId)
-            || current.cars.some(car => car.id !== original.id && vehicleKey(car.name, car.cat) === key))) {
-        alert('同じカテゴリーに登録済みの車両です。既存の車両から個人データを編集してください。');
-        return false;
-      }
-      const item = {...original, ...values, name, cat, rating: Number(values.rating)};
-      if (shared) item.catalogId = shared.id;
-      else if (key !== vehicleKey(original.name, original.cat)) delete item.catalogId;
-      const cars = latest.car ? current.cars.map(car => car.id === item.id ? item : car) : [...current.cars, item];
-      return {...current, cars};
-    }));
-  const profilePicker = $('personal-profile');
-  if (profilePicker) profilePicker.onchange = event => {
-    $('dlg').close();
-    editCar(event.target.value);
-  };
 }
 
 function addRun(choice) {
@@ -387,50 +380,66 @@ function addRun(choice) {
         course: values.course.trim(), trans: values.trans, date: values.date,
         setup: values.setup.trim(), note: values.note
       };
-      return {...current, cars: car ? current.cars : [...current.cars, vehicle], runs: [...current.runs, run]};
+      const cars = car ? current.cars : [...current.cars, vehicle];
+      return {data: {...current, cars, runs: [...current.runs, run]}};
     });
   });
 }
 
-function exportBackup() {
-  const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'}));
-  const anchor = document.createElement('a');
-  anchor.href = url;
-  anchor.download = 'tcmf-meta-backup-' + today() + '.json';
-  anchor.click();
-  setTimeout(() => URL.revokeObjectURL(url), 2000);
+async function exportBackup(button) {
+  button.disabled = true;
+  try {
+    const contents = await encodePersonalBackup();
+    const url = URL.createObjectURL(new Blob([contents], {type: 'application/json'}));
+    const anchor = document.createElement('a');
+    anchor.href = url;
+    anchor.download = 'tcmf-meta-backup-' + today() + '.json';
+    anchor.click();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  } catch {
+    alert('バックアップを書き出せませんでした。保存済みのデータは保持されています。');
+  } finally {
+    button.disabled = false;
+  }
 }
 
-document.body.addEventListener('click', event => {
+document.body.addEventListener('click', async event => {
   const button = event.target.closest('button');
-  if (!button) return;
+  if (!button) {
+    const card = event.target.closest('[data-vehicle]');
+    if (card) openVehicle(card.dataset.vehicle);
+    return;
+  }
   if (button.dataset.page) {
     page = button.dataset.page;
     render();
+    window.scrollTo(0, 0);
     return;
   }
   const {id, act} = button.dataset;
   switch (act) {
-    case 'addcar': editCar(); break;
-    case 'editcar': editCar(id); break;
+    case 'addcar': openVehicle(null); break;
+    case 'editcar': openVehicle(id); break;
+    case 'back-to-cars': closeVehicle(); break;
     case 'addrun': addRun(id); break;
     case 'delrun':
       if (confirm('この走行記録を削除しますか？') &&
-          savePersonal(current => ({...current, runs: current.runs.filter(run => run.id !== id)}))) render();
+          await savePersonal(current => ({data: {...current, runs: current.runs.filter(run => run.id !== id)}}))) {
+        if (page === 'vehicle') refreshVehicleHistory();
+        else render();
+      }
       break;
-    case 'export': exportBackup(); break;
+    case 'export': exportBackup(button); break;
     case 'import': $('file').click(); break;
     case 'refresh': refreshCatalog(); break;
   }
 });
 
-window.addEventListener('storage', event => {
-  if ([null, legacyKey, personalKey].includes(event.key)) {
-    loadPersonal();
-    render();
-  }
-});
+async function start() {
+  $('main').textContent = '端末内データを読み込み中…';
+  await loadPersonal();
+  render();
+  refreshCatalog();
+}
 
-loadPersonal(true);
-render();
-refreshCatalog();
+start();
