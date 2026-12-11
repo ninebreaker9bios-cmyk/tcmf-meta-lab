@@ -146,8 +146,11 @@ async function fetchCatalog(previous) {
   const timeout = setTimeout(() => controller.abort(), 10000);
   let next;
   try {
-    const response = await fetch('./meta-data.json', {
-      cache: 'no-cache', credentials: 'omit', signal: controller.signal
+    const url = new URL('meta-data.json', document.baseURI);
+    url.searchParams.set('v', document.querySelector('meta[name="tcmf-release"]').content);
+    const response = await fetch(url, {
+      cache: 'no-cache', credentials: 'omit', signal: controller.signal,
+      integrity: document.querySelector('meta[name="tcmf-catalog-integrity"]').content
     });
     if (!response.ok) throw new Error('Shared catalog unavailable');
     next = decodeCatalog(await response.json());

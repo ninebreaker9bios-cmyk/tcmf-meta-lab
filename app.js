@@ -24,6 +24,12 @@ let loadingCatalog = false;
 let storageStatus = '';
 let vehicleDraft;
 let dialogDraft;
+let personalBusy = 0;
+let lastBackupAt;
+
+function hasOpenEdit() {
+  return personalBusy > 0 || page === 'vehicle' || $('dlg').open || Boolean(vehicleDraft?.() || dialogDraft?.());
+}
 
 function formDraft(form, hasExtraChanges = () => false) {
   const values = () => JSON.stringify([...new FormData(form)]);
@@ -49,6 +55,7 @@ async function loadPersonal() {
   try {
     const snapshot = await loadPersonalSnapshot();
     data = snapshot.data;
+    lastBackupAt = snapshot.lastBackupAt;
     setImages(snapshot.images);
     storageStatus = '';
   } catch {
@@ -64,6 +71,7 @@ function setImages(images) {
 }
 
 async function savePersonal(update) {
+  personalBusy += 1;
   try {
     const changes = await updatePersonalData(update);
     if (!changes) return false;
@@ -80,6 +88,8 @@ async function savePersonal(update) {
   } catch {
     alert('端末内データを保存できませんでした。以前のデータは保持されています。');
     return false;
+  } finally {
+    personalBusy -= 1;
   }
 }
 
@@ -251,6 +261,15 @@ function renderRuns() {
     <div class="cards">${runCards(data.runs)}</div>`;
 }
 
+function showLastBackup() {
+  const label = $('last-backup');
+  if (!label) return;
+  const message = Number.isFinite(lastBackupAt) && lastBackupAt > 0
+    ? '最終バックアップ書き出し：' + new Date(lastBackupAt).toLocaleString('ja-JP')
+    : 'この端末でバックアップを書き出した履歴はありません。';
+  label.textContent = message;
+}
+
 function renderBackup() {
   $('main').innerHTML = `<h2>バックアップ</h2>
     <p>個人の車両情報、走行履歴、評価、最高速、車両画像を JSON ファイルに書き出せます。旧バージョンのファイルも復元できます。</p>
@@ -260,8 +279,11 @@ function renderBackup() {
         <button data-act="import">復元</button>
         <input type="file" id="file" accept=".json,application/json" hidden>
       </div>
+      <p id="last-backup" class="muted"></p>
+      <small id="backup-status" role="status"></small>
       <p class="muted">復元は現在の個人データを置き換えます。バックアップは公開リポジトリに置かないでください。</p>
     </div>`;
+  showLastBackup();
   $('file').onchange = async event => {
     const file = event.target.files[0];
     event.target.value = '';
@@ -269,6 +291,7 @@ function renderBackup() {
     const input = event.target;
     const buttons = [...input.parentElement.querySelectorAll('button')];
     buttons.forEach(button => { button.disabled = true; });
+    personalBusy += 1;
     try {
       let restored;
       try {
@@ -287,6 +310,7 @@ function renderBackup() {
     } catch {
       alert('復元できませんでした。以前のデータは保持されています。');
     } finally {
+      personalBusy -= 1;
       buttons.forEach(button => { button.disabled = false; });
     }
   };
@@ -493,7 +517,9 @@ async function deleteRun(index) {
 }
 
 async function exportBackup(button) {
-  button.disabled = true;
+  const controls = [...button.parentElement.querySelectorAll('button')];
+  controls.forEach(control => { control.disabled = true; });
+  personalBusy += 1;
   try {
     const contents = await encodePersonalBackup();
     const url = URL.createObjectURL(new Blob([contents], {type: 'application/json'}));
@@ -502,10 +528,19 @@ async function exportBackup(button) {
     anchor.download = 'tcmf-meta-backup-' + today() + '.json';
     anchor.click();
     setTimeout(() => URL.revokeObjectURL(url), 2000);
+    lastBackupAt = Date.now();
+    showLastBackup();
+    try {
+      await recordBackupExport(lastBackupAt);
+      if ($('backup-status')) $('backup-status').textContent = '';
+    } catch {
+      if ($('backup-status')) $('backup-status').textContent = '書き出し日時を端末に保存できませんでした。';
+    }
   } catch {
     alert('バックアップを書き出せませんでした。保存済みのデータは保持されています。');
   } finally {
-    button.disabled = false;
+    personalBusy -= 1;
+    controls.forEach(control => { control.disabled = false; });
   }
 }
 

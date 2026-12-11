@@ -1,150 +1,20 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#101413"><title>TCMF META LAB</title><style>
-:root{color-scheme:dark;--bg:#101413;--panel:#1b2220;--line:#35413a;--lime:#c5f34a;--muted:#a5b3a9}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f0f4ef;font:16px system-ui,-apple-system,sans-serif}header{padding:24px clamp(16px,4vw,48px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}h1{font-size:clamp(22px,4vw,32px);margin:0;letter-spacing:.07em;color:var(--lime);font-weight:900}small,.muted{color:var(--muted)}.layout{display:grid;grid-template-columns:210px minmax(0,1fr);max-width:1400px;margin:auto;min-height:75vh}nav{padding:24px 16px;display:flex;flex-direction:column;gap:8px;border-right:1px solid var(--line)}button,input,select,textarea{font:inherit}button{border:1px solid var(--line);border-radius:9px;background:#27312b;color:#f0f4ef;padding:12px 16px;cursor:pointer;min-height:44px}button.active,button.primary{background:var(--lime);color:#11170e;border-color:var(--lime);font-weight:800}nav button{text-align:left}main{padding:clamp(16px,3vw,36px);min-width:0}h2{margin:0 0 8px;font-size:28px}h3{margin:0 0 12px}p{line-height:1.55}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}input,select,textarea{border:1px solid var(--line);border-radius:8px;background:#131916;color:#f0f4ef;padding:12px;min-height:44px;width:100%}textarea{min-height:95px}.toolbar input,.toolbar select{width:auto;flex:1;min-width:145px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;overflow-wrap:anywhere}.tag{display:inline-block;color:var(--lime);font-size:12px;font-weight:800;letter-spacing:.06em;margin-bottom:10px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{flex:0 1 auto}.stat{font-size:24px;font-weight:850;color:var(--lime);font-variant-numeric:tabular-nums}.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}label{display:block;font-size:13px;color:var(--muted);margin:8px 0}label input,label select,label textarea{display:block;margin-top:5px}dialog{background:var(--panel);color:#f0f4ef;border:1px solid var(--line);border-radius:14px;width:min(680px,94vw);max-height:90dvh;overflow:auto;padding:22px}dialog::backdrop{background:#000b}a{color:var(--lime)}.danger{color:#ffb5af}.empty{padding:30px 10px;color:var(--muted)}footer{padding:20px;text-align:center;color:var(--muted);font-size:12px}@media(max-width:700px){.layout{display:block}nav{flex-direction:row;overflow:auto;border-right:0;border-bottom:1px solid var(--line);padding:12px}nav button{white-space:nowrap}header{padding:18px}main{padding:16px}}
-
-.meta-details{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;color:var(--muted);font-size:14px;margin:14px 0}
-.meta-details dd{margin:0}
-.catalog-controls{margin:-8px 0 16px}.catalog-controls button:disabled{opacity:.65;cursor:default}
-.modal-actions{margin-top:18px}#file[hidden]{display:none}
-
-.meta-toolbar{align-items:end;gap:8px;margin:12px 0}.meta-toolbar label{flex:1 1 106px;min-width:0;margin:0}
-.meta-toolbar input,.meta-toolbar select{width:100%;min-width:0;padding:8px}
-.catalog-controls{margin:8px 0 16px}.catalog-controls button{font-size:14px;padding:8px 12px}
-.vehicle-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr))}
-.vehicle-card{display:flex;flex-direction:column;padding:12px;gap:6px}
-.vehicle-card h3{font-size:18px;margin:0}.vehicle-card p{margin:0;font-size:14px}
-.vehicle-labels{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:3px 8px;font-size:12px}
-.meta-badge{display:inline-block;border:1px solid currentColor;border-radius:5px;padding:2px 5px;font-size:11px;font-weight:800;white-space:nowrap}
-.tier-meta{color:var(--lime)}.tier-hunter{color:#ffb062}.tier-top{color:#8ed8ff}
-.tier-situational{color:#d4abff}.tier-unverified{color:#b6bdba}
-.vehicle-feature{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-.vehicle-actions{margin-top:auto;padding-top:2px;gap:6px}.vehicle-actions button{font-size:13px;padding:6px 8px;flex:1 0 auto}
-.assessments{list-style:none;padding:0;margin:0 0 18px}.assessments li{border-top:1px solid var(--line);padding:8px 0}
-.assessments li div{font-size:14px;margin-top:3px}dialog h4{margin:12px 0 6px}
-@media(min-width:950px){.vehicle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-
-:root{--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px);--cyan:#8ed8ff}
-body{padding:var(--safe-top) env(safe-area-inset-right,0px) var(--safe-bottom) env(safe-area-inset-left,0px)}
-[hidden]{display:none!important}
-.meta-toolbar,.detail-bar{position:sticky;top:var(--safe-top);z-index:2;background:var(--bg);padding:8px 0 10px;border-bottom:1px solid var(--line)}
-.vehicle-card{position:relative;cursor:pointer}
-.details-trigger::after{content:"";position:absolute;inset:0;border-radius:12px}
-.details-trigger:focus-visible::after{outline:2px solid var(--lime);outline-offset:2px}
-.vehicle-actions button:not(.details-trigger){position:relative;z-index:1}
-.vehicle-photo{display:grid;place-items:center;overflow:hidden;background:#131916;border-radius:7px;height:88px;color:var(--muted)}
-.vehicle-photo img{width:100%;height:100%;object-fit:contain}
-.vehicle-icon{width:48px;height:32px}
-.detail-bar{justify-content:space-between;margin:0 0 20px}
-.detail-bar [role="status"]{font-size:14px;color:var(--muted)}
-.vehicle-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,360px);align-items:start;gap:20px;margin:0 0 20px}
-.vehicle-heading h2{overflow-wrap:anywhere}
-.vehicle-heading h2:focus{outline:none}
-.detail-photo{height:clamp(150px,27vw,230px);border:1px solid var(--line)}
-.detail-photo .vehicle-icon{width:70px;height:48px}
-.photo-actions{margin-top:8px}
-.file-label{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;margin:0;border:1px solid var(--line);border-radius:9px;background:#27312b;color:#f0f4ef;cursor:pointer}
-.photo-actions:focus-within .file-label{outline:2px solid var(--lime);outline-offset:2px}
-.photo-actions button{font-size:13px;padding:8px 12px}
-.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
-.detail-section{margin:16px 0}
-.performance-layout{display:grid;grid-template-columns:minmax(245px,1fr) minmax(0,1fr);gap:16px;align-items:center}
-.radar{color:var(--muted);margin:0;text-align:center;font-size:14px}
-.radar svg{display:block;width:min(100%,360px);margin:auto;overflow:visible}
-.radar svg text{font:11px system-ui,sans-serif;fill:var(--muted)}
-.radar-guide{stroke:var(--line);stroke-width:1;fill:none}
-.radar-series polygon{fill:#c5f34a38;stroke:var(--lime);stroke-width:2;stroke-linejoin:round}
-.radar-series circle{fill:var(--lime)}
-.radar-b polygon{fill:#8ed8ff28;stroke:var(--cyan);stroke-dasharray:4 3}
-.radar-b circle{fill:var(--cyan);r:3}
-#performance-average{color:var(--lime);font-weight:700}
-.speed-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}
-.speed-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
-.speed-fields{margin:0;border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:0}
-.speed-fields legend{font-size:14px;padding:0 5px}
-.speed-fields .full-width{grid-column:1 / -1}
-.speed-fields label,.speed-fields input,.speed-fields select,.speed-fields textarea{min-inline-size:0;max-inline-size:100%}
-.speed-fields input[type="date"]{display:block;inline-size:100%}
-.speed-fields input[type="date"]::-webkit-date-and-time-value{text-align:start}
-.speed-fields textarea{min-height:66px}
-button:disabled{cursor:default;opacity:.65}
-@media(min-width:701px){
-  nav{position:sticky;top:var(--safe-top);align-self:start;max-height:calc(100dvh - var(--safe-top) - var(--safe-bottom));overflow:auto}
-}
-@media(max-width:700px){
-  .vehicle-heading,.performance-layout{grid-template-columns:minmax(0,1fr)}
-  .meta-toolbar label{flex-basis:38%}
-}
-
-.vehicle-actions .card-compare{flex-basis:100%}
-.star-field{min-inline-size:0;border:0;border-top:1px solid var(--line);margin:0;padding:3px 0 6px}
-.star-field legend{font-size:14px;padding:0 6px 0 0}
-.star-field output{color:var(--muted);font-size:13px;margin-inline-start:4px}
-.star-controls{gap:2px 8px}
-.stars{position:relative;display:flex;flex-wrap:wrap}
-.rating-star{display:inline-grid;place-items:center;min-width:44px;min-height:44px;margin:0;cursor:pointer;color:#839287;font-size:24px}
-.rating-star.star-selected{color:var(--lime)}
-.stars input:focus-visible + .rating-star{outline:2px solid var(--lime);border-radius:5px}
-.rating-reset{font-size:13px;padding:6px 8px}
-.compare-selectors label,.compare-selectors select{min-width:0}
-.compare-notes{white-space:pre-wrap}
-#compare-notice:empty{display:none}
-.compare-pair,.compare-performance{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.compare-performance{align-items:center}
-.compare-summary h3{margin-top:12px}
-.compare-summary .vehicle-photo{height:clamp(88px,17vw,170px)}
-.compare-summary .meta-details{grid-template-columns:minmax(0,max-content) minmax(0,1fr)}
-.compare-a{color:var(--lime)}.compare-b{color:var(--cyan)}
-.compare-table{width:100%;table-layout:fixed;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
-.compare-table th,.compare-table td{padding:8px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top}
-.compare-table th:first-child{width:27%}
-.compare-table thead th{color:var(--muted);font-size:14px;font-weight:600}
-.compare-table small{display:block;white-space:pre-wrap}
-@media(max-width:780px){
-  .compare-performance{grid-template-columns:minmax(0,1fr)}
-  .compare-summary .meta-details{grid-template-columns:minmax(0,1fr)}
-}
-@media(max-width:400px){
-  .compare-summary{padding:10px}
-  .compare-table th,.compare-table td{padding:5px;font-size:13px}
-}
-
-.mine-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px}
-.mine-controls label,.mine-controls select,.rank-context label,.rank-context select,#trend-condition{min-inline-size:0;max-inline-size:100%}
-.rank-context{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
-.rank-explanation{font-size:13px}
-.rank-scroll{overflow-x:auto}
-.ranking-table{width:100%;min-width:654px;border-collapse:collapse;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}
-.ranking-table th,.ranking-table td{border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:middle}
-.ranking-table thead th{color:var(--muted);font-size:12px}
-.ranking-table .rank-car{min-width:120px;overflow-wrap:anywhere}
-.ranking-table small{display:block;font-size:12px;margin-top:3px}
-.rank-car small{color:var(--muted);font-weight:400}
-.rank-place,.rank-metric{color:var(--lime);font-weight:700}
-.rank-times{margin:0;display:grid;grid-template-columns:repeat(2,minmax(72px,1fr));gap:5px 10px}
-.rank-times dt{font-size:11px;color:var(--muted)}
-.rank-times dd{margin:0;white-space:nowrap}
-.rank-actions{gap:4px}
-.rank-actions button{font-size:12px;min-height:44px;padding:6px 8px;white-space:nowrap}
-.rank-empty{padding:12px 0}
-.rank-unranked{margin-top:14px}
-.rank-unranked summary{cursor:pointer;min-height:44px;padding:10px 0;color:var(--muted)}
-.time-trend{margin:12px 0 0}
-.time-trend svg{display:block;width:100%;max-height:260px}
-.time-trend text{font:13px system-ui,sans-serif;fill:var(--muted)}
-.trend-guide line{stroke:var(--line)}
-.trend-series{fill:none;stroke:var(--lime);stroke-width:2.5}
-.trend-point{fill:var(--lime)}
-.time-trend figcaption{color:var(--muted);font-size:13px;margin-top:8px}
-@media(max-width:700px){
-  .mine-controls,.rank-context{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .rank-context label:first-child{grid-column:1 / -1}
-}
-</style></head><body><header><div><h1>▰ TCMF META LAB</h1><small>PERSONAL PERFORMANCE DATABASE</small></div><small>VER 0.5</small></header><div class="layout"><nav id="nav"></nav><main id="main"></main></div><footer>非公式ファンツール ｜ 個人データは端末内保存</footer><dialog id="dlg"></dialog>
-<script defer src="data.js?v=0.5"></script>
-<script defer src="personal.js?v=0.5"></script>
-<script defer src="analysis.js?v=0.5"></script>
-<script defer src="mine.js?v=0.5"></script>
-<script defer src="trend.js?v=0.5"></script>
-<script defer src="vehicle.js?v=0.5"></script>
-<script defer src="compare.js?v=0.5"></script>
-<script defer src="app.js?v=0.5"></script>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="manifest" href="manifest.webmanifest?v=0.6"><meta name="theme-color" content="#101413"><title>TCMF META LAB</title><meta name="tcmf-release" content="0.6"><meta name="tcmf-catalog-integrity" content="sha256-omZxPTdSDcOBy7kScQGK4M41UapJzU011M+qMgt3hL8="><link rel="stylesheet" href="app.css?v=0.6" integrity="sha256-dX3hhhsEXZmyeMWc2i/rRhhUE06G+QhDhMWU9ASe+dg="><link rel="apple-touch-icon" href="icons/meta-lab-180.png?v=0.6"></head><body><header><div><h1>▰ TCMF META LAB</h1><small>PERSONAL PERFORMANCE DATABASE</small></div><small>VER 0.6</small></header>
+<div class="layout"><aside class="app-sidebar"><nav id="nav"></nav>
+<div class="app-status">
+  <small id="connection-status" role="status" hidden></small>
+  <div id="update-panel" class="update-panel" hidden>
+    <small id="update-status" role="status"></small>
+    <button id="apply-update" type="button" hidden>更新する</button>
+  </div>
+</div>
+</aside><main id="main"></main></div><footer>非公式ファンツール ｜ 個人データは端末内保存</footer><dialog id="dlg"></dialog>
+<script defer src="data.js?v=0.6" integrity="sha256-iAWMWi+aVImHyNMNA617yreUlX9zlI/OHby52j2/CBQ="></script>
+<script defer src="personal.js?v=0.6" integrity="sha256-GfJ48cdyTei2/RJMu6yDYSpqLWKCQ9+WVjDvlcIxmFM="></script>
+<script defer src="analysis.js?v=0.6" integrity="sha256-unhsRtAmfIsl0eBexvUQE08yyKCwCaEfT0pclMX6+Do="></script>
+<script defer src="mine.js?v=0.6" integrity="sha256-jH5GA61q5HQjOocxZjx5QrUwUXbL1IhtZcJM9nXsRHU="></script>
+<script defer src="trend.js?v=0.6" integrity="sha256-NZEfGgPoEYe7Tr7NDZFtlkcmdox70jTXzhuc5ZqhV9k="></script>
+<script defer src="vehicle.js?v=0.6" integrity="sha256-iuXHKBB/QJ8NEKnm/9Q74scQh0eLXt7sOLzMyI24V/A="></script>
+<script defer src="compare.js?v=0.6" integrity="sha256-xwCCtCPLvQ7e+PGV9WnrQ8wO/NxBMjb8MnSTAutsKng="></script>
+<script defer src="app.js?v=0.6" integrity="sha256-h6leSu32vRBhb9h0W/kCmcwH6MKCnPPZvyh4ZJ7EkkU="></script>
+<script defer src="pwa.js?v=0.6" integrity="sha256-cehqkJrpsoiD7qHPS5O5XSjDjcbCrLQYWPiqjzi+OdI="></script>
 </body></html>

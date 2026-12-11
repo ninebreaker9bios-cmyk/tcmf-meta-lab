@@ -75,17 +75,23 @@ function loadPersonalSnapshot() {
       const data = saved === undefined ? readLegacyPersonal() : decodePersonal(saved);
       if (saved === undefined) state.put(data, 'current');
 
-      const images = new Map();
-      read(photos.openCursor(), cursor => {
-        if (cursor) {
-          images.set(cursor.key, cursor.value);
-          cursor.continue();
-        } else {
-          result({data, images});
-        }
+      read(state.get('lastBackupAt'), lastBackupAt => {
+        const images = new Map();
+        read(photos.openCursor(), cursor => {
+          if (cursor) {
+            images.set(cursor.key, cursor.value);
+            cursor.continue();
+          } else {
+            result({data, images, lastBackupAt});
+          }
+        });
       });
     });
   });
+}
+
+function recordBackupExport(timestamp) {
+  return personalTransaction('readwrite', state => state.put(timestamp, 'lastBackupAt'));
 }
 
 function updatePersonalData(update) {
