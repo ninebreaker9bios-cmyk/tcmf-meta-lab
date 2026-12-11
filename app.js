@@ -13,6 +13,7 @@ let page = 'meta';
 let category = 'すべて';
 let classification = 'すべて';
 let search = '';
+let sort = 'メタ分類順';
 let comparison = '';
 let catalogStatus = '';
 let loadingCatalog = false;
@@ -91,75 +92,100 @@ function profileName(car, index, group) {
   return label + car.name;
 }
 
+const metaClass = group => group.shared?.classification ?? 'UNVERIFIED';
+const bestRating = group => Math.max(0, ...group.profiles.map(car => car.rating));
+const compareNames = new Intl.Collator('ja', {numeric: true, sensitivity: 'base'}).compare;
+const tierStyle = ['meta', 'hunter', 'top', 'situational', 'unverified'];
+const sortOptions = ['メタ分類順', '車両名順', '個人評価順'];
+
+function badge(value) {
+  return `<span class="meta-badge tier-${tierStyle[classifications.indexOf(value)]}">${esc(value)}</span>`;
+}
+
 function catalogDetails(shared) {
   if (!shared) return '<p class="muted">共通データ未収録</p>';
-  const url = sourceUrl(shared.sourceUrl);
-  const rated = shared.ratedAt?.replace(/^(\d{4})-(\d{2})$/, (_, year, month) => `${year}年${Number(month)}月`);
+  const assessments = shared.assessments.map(item => {
+    const source = catalog.sources[item.sourceId];
+    const url = sourceUrl(source.url);
+    return `<li><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(source.name)}</a>
+      ${item.evaluator ? `<span> · ${esc(item.evaluator)}</span>` : ''}
+      <div><strong>${esc(item.rating)}</strong>${item.use ? ` ／ ${esc(item.use)}` : ''}</div>
+      ${item.listedName ? `<div class="muted">出典での表記：${esc(item.listedName)}</div>` : ''}
+      <small>評価日 ${esc(item.ratedAt || '不明')}${item.listedAt ? ` ／ 一覧掲載日 ${esc(item.listedAt)}` : ''}
+        ／ 確認日 ${esc(source.checkedAt || '不明')}</small>
+    </li>`;
+  });
   return `<dl class="meta-details">
     <dt>用途</dt><dd>${esc(shared.use || '—')}</dd>
     <dt>シーズン</dt><dd>${esc(shared.season || '—')}</dd>
-    <dt>出典</dt><dd>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">出典を開く</a>` : '—'}</dd>
-    <dt>評価時期</dt><dd>${esc(rated || '—')}</dd>
-    <dt>確認日</dt><dd>${esc(shared.checkedAt || '—')}</dd>
-  </dl>`;
+    ${shared.feature ? `<dt>特徴</dt><dd>${esc(shared.feature)}</dd>` : ''}
+  </dl>
+  <h4>情報源ごとの評価</h4>
+  ${assessments.length ? `<ul class="assessments">${assessments.join('')}</ul>` : '<p class="muted">確認済みの評価はありません。</p>'}`;
 }
 
-function renderCard(group) {
+function renderCard(group, counts) {
   const {shared, profiles} = group;
-  const profile = (car, index) => {
-    const target = car ? personalChoice(car.id) : sharedChoice(shared.id);
-    const runs = car ? data.runs.filter(run => run.car === car.id).length : 0;
-    return `<div class="profile">
-      ${profiles.length > 1 ? `<strong>${esc(profileName(car, index, group))}</strong>` : ''}
-      <p class="muted">個人評価：${car?.rating ? `${car.rating}/5` : '未評価'} ／ 記録：${runs} 件</p>
-      ${car?.type ? `<p class="muted">個人のメタ分類：${esc(car.type)}</p>` : ''}
-      <div class="row">
-        <button data-act="editcar" data-id="${esc(target)}">詳細・編集</button>
-        <button data-act="addrun" data-id="${esc(target)}">＋ 走行記録</button>
-      </div>
-    </div>`;
-  };
-  return `<article class="card">
-    <span class="tag">${esc(shownCategory(group))}</span>
+  const target = profiles.length ? personalChoice(profiles[0].id) : sharedChoice(shared.id);
+  const count = profiles.reduce((total, car) => total + (counts.get(car.id) || 0), 0);
+  const rating = bestRating(group);
+  const feature = shared?.feature || shared?.use || '特徴の記載なし';
+  return `<article class="card vehicle-card">
+    <div class="vehicle-labels"><span class="muted">${esc(shownCategory(group))}</span>${badge(metaClass(group))}${shared?.provisional ? '<small>暫定</small>' : ''}</div>
     <h3>${esc(shownName(group))}</h3>
-    <strong>共通メタ評価：${esc(shared?.classification || 'UNVERIFIED')}${shared?.provisional ? '（暫定候補）' : ''}</strong>
-    ${catalogDetails(shared)}
-    ${profiles.length ? profiles.map(profile).join('') : profile()}
+    <p class="vehicle-feature muted">${esc(feature)}</p>
+    <p class="vehicle-stats">個人評価 ${rating ? `${rating}/5` : '未評価'}${profiles.length > 1 ? '（最高）' : ''} ／ 走行 ${count} 件</p>
+    <div class="row vehicle-actions">
+      <button data-act="editcar" data-id="${esc(target)}">詳細・編集</button>
+      <button data-act="addrun" data-id="${esc(target)}">＋ 走行記録</button>
+    </div>
   </article>`;
 }
 
 function renderCards() {
-  const query = search.trim().normalize('NFKC').toLowerCase();
+  const query = search.trim().normalize('NFKC').replace(/\s+/g, ' ').toLowerCase();
   const list = buildFleet(catalog, data.cars).filter(group =>
     (category === 'すべて' || category === shownCategory(group))
-    && (classification === 'すべて' || classification === (group.shared?.classification ?? 'UNVERIFIED'))
-    && [shownName(group), ...group.profiles.map(car => car.name)].some(name =>
-      name.normalize('NFKC').toLowerCase().includes(query)));
-  $('cards').innerHTML = list.map(renderCard).join('') || '<div class="empty">該当車両なし</div>';
+    && (classification === 'すべて' || classification === metaClass(group))
+    && [shownName(group), ...(group.shared?.aliases ?? []), ...group.profiles.map(car => car.name)].some(name =>
+      name.normalize('NFKC').replace(/\s+/g, ' ').toLowerCase().includes(query)));
+  list.sort((a, b) => {
+    const byName = compareNames(shownName(a), shownName(b));
+    if (sort === '個人評価順') return bestRating(b) - bestRating(a) || byName;
+    if (sort === '車両名順') return byName;
+    return classifications.indexOf(metaClass(a)) - classifications.indexOf(metaClass(b)) || byName;
+  });
+  const counts = new Map();
+  for (const run of data.runs) counts.set(run.car, (counts.get(run.car) || 0) + 1);
+  $('cards').innerHTML = list.map(group => renderCard(group, counts)).join('') || '<div class="empty">該当車両なし</div>';
 }
 
 function renderCatalogStatus() {
   if (!$('catalog-status')) return;
   $('catalog-status').textContent = catalogStatus;
+  $('catalog-summary').textContent = `最終更新日 ${catalog.updatedAt || '—'} ／ 収録 ${catalog.vehicles.length} 台`;
   $('refresh-catalog').disabled = loadingCatalog;
 }
 
 function renderMeta() {
   $('main').innerHTML = `<h2>メタ車両</h2>
-    <small>共通メタ評価はコミュニティ評価の集約であり、ゲームの公式ランキングではありません。</small>
-    <div class="toolbar">
-      <select id="cat" aria-label="カテゴリー">${options(['すべて', ...categories], category)}</select>
-      <select id="classification" aria-label="共通メタ分類">${options(['すべて', ...classifications], classification)}</select>
-      <input id="search" aria-label="車両名を検索" placeholder="車両名を検索" value="${esc(search)}">
+    <small>共通メタ評価はコミュニティ評価の集約です。共通分類は12月3日付の Steam ガイドを優先します。</small>
+    <div class="toolbar meta-toolbar">
+      <label>カテゴリー<select id="cat">${options(['すべて', ...categories], category)}</select></label>
+      <label>メタ分類<select id="classification">${options(['すべて', ...classifications], classification)}</select></label>
+      <label>並べ替え<select id="sort">${options(sortOptions, sort)}</select></label>
+      <label>車両名<input id="search" placeholder="車両名を検索" value="${esc(search)}"></label>
       <button class="primary" data-act="addcar">＋ 車両登録</button>
     </div>
     <div class="catalog-controls row">
+      <small id="catalog-summary"></small>
       <button id="refresh-catalog" data-act="refresh">共通データを更新</button>
       <small id="catalog-status" role="status"></small>
     </div>
-    <div class="cards" id="cards"></div>`;
+    <div class="cards vehicle-grid" id="cards"></div>`;
   $('cat').onchange = event => { category = event.target.value; renderCards(); };
   $('classification').onchange = event => { classification = event.target.value; renderCards(); };
+  $('sort').onchange = event => { sort = event.target.value; renderCards(); };
   $('search').oninput = event => { search = event.target.value; renderCards(); };
   renderCatalogStatus();
   renderCards();
@@ -266,7 +292,7 @@ function resolveChoice(choice, current) {
   const group = buildFleet(catalog, current.cars).find(item =>
     (item.shared && sharedChoice(item.shared.id) === choice) || item.profiles.includes(personal));
   const shared = group?.shared;
-  return {shared, car: personal ?? group?.profiles[0]};
+  return {shared, group, car: personal ?? group?.profiles[0]};
 }
 
 function profileForShared(shared, current) {
@@ -277,14 +303,17 @@ function profileForShared(shared, current) {
 function editCar(choice) {
   const selected = choice ? resolveChoice(choice, data) : {};
   if (choice && !selected.car && !selected.shared) return;
-  const {shared} = selected;
+  const {shared, group} = selected;
   const base = selected.car ?? (shared ? profileForShared(shared, data) :
     newProfile('', category === 'すべて' ? 'Hypercar' : category));
   const types = [...new Set(['', ...classifications, '未確認', 'その他', base.type])];
   modal(choice ? '車両情報' : '車両登録', `
-    ${shared ? `<p>${esc(shared.name)} ／ ${esc(shared.category)}<br>共通メタ評価：${esc(shared.classification)}</p>
+    ${shared ? `<p>${esc(shared.name)} ／ ${esc(shared.category)}<br>共通メタ評価 ${badge(shared.classification)}</p>
       ${catalogDetails(shared)}` : `<label>車両名<input name="name" required value="${esc(base.name)}"></label>
       <label>カテゴリー<select name="cat">${options(categories, base.cat)}</select></label>`}
+    ${group?.profiles.length > 1 ? `<label>個人の登録を選択<select id="personal-profile">
+      ${group.profiles.map((car, index) => `<option value="${esc(personalChoice(car.id))}" ${car.id === base.id ? 'selected' : ''}>${esc(profileName(car, index, group))}</option>`).join('')}
+    </select></label>` : ''}
     <div class="formgrid">
       <label>個人のメタ分類<select name="type">${types.map(type => `<option value="${esc(type)}" ${type === base.type ? 'selected' : ''}>${esc(type || '未設定')}</option>`).join('')}</select></label>
       <label>個人評価（0=未評価）<select name="rating">${options(['0', '1', '2', '3', '4', '5'], String(base.rating))}</select></label>
@@ -300,8 +329,9 @@ function editCar(choice) {
       if (!name) return false;
 
       const key = vehicleKey(name, cat);
+      const duplicateId = catalogIdentities(catalog, catalog.identities).get(key);
       if (!shared && (!choice || key !== vehicleKey(original.name, original.cat)) &&
-          (catalog.identities.some(([identity, id]) => identity === key && catalog.vehicles.some(car => car.id === id))
+          (catalog.vehicles.some(car => car.id === duplicateId)
             || current.cars.some(car => car.id !== original.id && vehicleKey(car.name, car.cat) === key))) {
         alert('同じカテゴリーに登録済みの車両です。既存の車両から個人データを編集してください。');
         return false;
@@ -312,6 +342,11 @@ function editCar(choice) {
       const cars = latest.car ? current.cars.map(car => car.id === item.id ? item : car) : [...current.cars, item];
       return {...current, cars};
     }));
+  const profilePicker = $('personal-profile');
+  if (profilePicker) profilePicker.onchange = event => {
+    $('dlg').close();
+    editCar(event.target.value);
+  };
 }
 
 function addRun(choice) {

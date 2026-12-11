@@ -2,10 +2,26 @@
 :root{color-scheme:dark;--bg:#101413;--panel:#1b2220;--line:#35413a;--lime:#c5f34a;--muted:#a5b3a9}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f0f4ef;font:16px system-ui,-apple-system,sans-serif}header{padding:24px clamp(16px,4vw,48px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}h1{font-size:clamp(22px,4vw,32px);margin:0;letter-spacing:.07em;color:var(--lime);font-weight:900}small,.muted{color:var(--muted)}.layout{display:grid;grid-template-columns:210px minmax(0,1fr);max-width:1400px;margin:auto;min-height:75vh}nav{padding:24px 16px;display:flex;flex-direction:column;gap:8px;border-right:1px solid var(--line)}button,input,select,textarea{font:inherit}button{border:1px solid var(--line);border-radius:9px;background:#27312b;color:#f0f4ef;padding:12px 16px;cursor:pointer;min-height:44px}button.active,button.primary{background:var(--lime);color:#11170e;border-color:var(--lime);font-weight:800}nav button{text-align:left}main{padding:clamp(16px,3vw,36px);min-width:0}h2{margin:0 0 8px;font-size:28px}h3{margin:0 0 12px}p{line-height:1.55}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}input,select,textarea{border:1px solid var(--line);border-radius:8px;background:#131916;color:#f0f4ef;padding:12px;min-height:44px;width:100%}textarea{min-height:95px}.toolbar input,.toolbar select{width:auto;flex:1;min-width:145px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;overflow-wrap:anywhere}.tag{display:inline-block;color:var(--lime);font-size:12px;font-weight:800;letter-spacing:.06em;margin-bottom:10px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{flex:0 1 auto}.stat{font-size:24px;font-weight:850;color:var(--lime);font-variant-numeric:tabular-nums}.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}label{display:block;font-size:13px;color:var(--muted);margin:8px 0}label input,label select,label textarea{display:block;margin-top:5px}dialog{background:var(--panel);color:#f0f4ef;border:1px solid var(--line);border-radius:14px;width:min(680px,94vw);max-height:90dvh;overflow:auto;padding:22px}dialog::backdrop{background:#000b}a{color:var(--lime)}.danger{color:#ffb5af}.empty{padding:30px 10px;color:var(--muted)}footer{padding:20px;text-align:center;color:var(--muted);font-size:12px}@media(max-width:700px){.layout{display:block}nav{flex-direction:row;overflow:auto;border-right:0;border-bottom:1px solid var(--line);padding:12px}nav button{white-space:nowrap}header{padding:18px}main{padding:16px}}
 
 .meta-details{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;color:var(--muted);font-size:14px;margin:14px 0}
-.meta-details dd{margin:0}.profile{border-top:1px solid var(--line);padding-top:12px;margin-top:14px}
-.profile p{margin:0 0 8px}.catalog-controls{margin:-8px 0 16px}.catalog-controls button:disabled{opacity:.65;cursor:default}
+.meta-details dd{margin:0}
+.catalog-controls{margin:-8px 0 16px}.catalog-controls button:disabled{opacity:.65;cursor:default}
 .modal-actions{margin-top:18px}#file[hidden]{display:none}
-</style></head><body><header><div><h1>▰ TCMF META LAB</h1><small>PERSONAL PERFORMANCE DATABASE</small></div><small>VER 0.2</small></header><div class="layout"><nav id="nav"></nav><main id="main"></main></div><footer>非公式ファンツール ｜ 個人データは端末内保存</footer><dialog id="dlg"></dialog>
-<script defer src="data.js"></script>
-<script defer src="app.js"></script>
+
+.meta-toolbar{align-items:end;gap:8px;margin:12px 0}.meta-toolbar label{flex:1 1 106px;min-width:0;margin:0}
+.meta-toolbar input,.meta-toolbar select{width:100%;min-width:0;padding:8px}
+.catalog-controls{margin:8px 0 16px}.catalog-controls button{font-size:14px;padding:8px 12px}
+.vehicle-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr))}
+.vehicle-card{display:flex;flex-direction:column;padding:12px;gap:6px}
+.vehicle-card h3{font-size:18px;margin:0}.vehicle-card p{margin:0;font-size:14px}
+.vehicle-labels{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:3px 8px;font-size:12px}
+.meta-badge{display:inline-block;border:1px solid currentColor;border-radius:5px;padding:2px 5px;font-size:11px;font-weight:800;white-space:nowrap}
+.tier-meta{color:var(--lime)}.tier-hunter{color:#ffb062}.tier-top{color:#8ed8ff}
+.tier-situational{color:#d4abff}.tier-unverified{color:#b6bdba}
+.vehicle-feature{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.vehicle-actions{margin-top:auto;padding-top:2px;gap:6px}.vehicle-actions button{font-size:13px;padding:6px 8px;flex:1 0 auto}
+.assessments{list-style:none;padding:0;margin:0 0 18px}.assessments li{border-top:1px solid var(--line);padding:8px 0}
+.assessments li div{font-size:14px;margin-top:3px}dialog h4{margin:12px 0 6px}
+@media(min-width:950px){.vehicle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head><body><header><div><h1>▰ TCMF META LAB</h1><small>PERSONAL PERFORMANCE DATABASE</small></div><small>VER 0.2.1</small></header><div class="layout"><nav id="nav"></nav><main id="main"></main></div><footer>非公式ファンツール ｜ 個人データは端末内保存</footer><dialog id="dlg"></dialog>
+<script defer src="data.js?v=0.2.1"></script>
+<script defer src="app.js?v=0.2.1"></script>
 </body></html>

@@ -1,137 +1,2638 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-11",
+  "sources": {
+    "steam": {
+      "name": "Steam ガイド",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3720150033",
+      "checkedAt": "2026-12-11"
+    },
+    "oghub": {
+      "name": "OGHub Pro Settings",
+      "url": "https://www.oghub.fr/en/game/the-crew/motorfest/pro-settings/metas",
+      "checkedAt": "2026-12-11"
+    },
+    "scout": {
+      "name": "Game Scout 総合ガイド",
+      "url": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
+      "checkedAt": "2026-12-11"
+    },
+    "hyper": {
+      "name": "Game Scout Hypercar",
+      "url": "https://game-scout.app/articles/game-tips/the-crew-motorfest/classes/hypercar",
+      "checkedAt": "2026-12-11"
+    },
+    "street1": {
+      "name": "Game Scout Street Tier 1",
+      "url": "https://game-scout.app/articles/game-tips/the-crew-motorfest/classes/street-tier-1",
+      "checkedAt": "2026-12-11"
+    },
+    "street2": {
+      "name": "Game Scout Street Tier 2",
+      "url": "https://game-scout.app/articles/game-tips/the-crew-motorfest/classes/street-tier-2",
+      "checkedAt": "2026-12-11"
+    },
+    "racing": {
+      "name": "Game Scout Racing",
+      "url": "https://game-scout.app/articles/game-tips/the-crew-motorfest/classes/racing",
+      "checkedAt": "2026-12-11"
+    },
+    "alpha-gp": {
+      "name": "Game Scout Alpha GP",
+      "url": "https://game-scout.app/articles/game-tips/the-crew-motorfest/classes/alpha-gp",
+      "checkedAt": "2026-12-11"
+    },
+    "rally": {
+      "name": "Game Scout Rally",
+      "url": "https://game-scout.app/articles/game-tips/the-crew-motorfest/classes/rally",
+      "checkedAt": "2026-12-11"
+    },
+    "rally-raid": {
+      "name": "Game Scout Rally Raid",
+      "url": "https://game-scout.app/articles/game-tips/the-crew-motorfest/classes/rally-raid",
+      "checkedAt": "2026-12-11"
+    },
+    "monster-truck": {
+      "name": "Game Scout Monster Truck",
+      "url": "https://game-scout.app/articles/game-tips/the-crew-motorfest/classes/monster-truck",
+      "checkedAt": "2026-12-11"
+    }
+  },
   "vehicles": [
     {
-      "id": "fiat-500-f",
-      "name": "Fiat 500 F",
-      "category": "Street 1",
-      "classification": "META",
-      "use": "グランドレース中心",
+      "id": "creators-yasiddesign-x-american-petrol-alpha-gp",
+      "name": "Creators YasidDESIGN X American Petrol",
+      "category": "Alpha GP",
+      "classification": "SITUATIONAL",
+      "feature": "The Horizon Heist の用途評価：高速道路・直線",
+      "use": "高速道路・直線",
       "season": "Season 11",
-      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
-      "ratedAt": "2026-11",
-      "checkedAt": "2026-12-11",
-      "provisional": true
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "alpha-gp", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Highway / Straight Road", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "高速道路・直線"},
+        {"sourceId": "alpha-gp", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "5th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "alpha-gp", "evaluator": "Game Scout 集約", "rating": "記事内 4位", "classification": null, "ratedAt": "2026-12-04", "use": null}
+      ]
     },
     {
-      "id": "alpine-a110-r-ultime",
-      "name": "Alpine A110 R Ultime",
-      "category": "Street 2",
+      "id": "ivory-tower-ivt-agp-r-07-alpha-gp",
+      "name": "Ivory Tower IVT AGP R-07",
+      "category": "Alpha GP",
       "classification": "META",
-      "use": "グランドレース中心",
+      "feature": null,
+      "use": null,
       "season": "Season 11",
-      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
-      "ratedAt": "2026-11",
-      "checkedAt": "2026-12-11",
-      "provisional": true
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "alpha-gp", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "alpha-gp", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "8th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "alpha-gp", "evaluator": "Game Scout 集約", "rating": "記事内 3位", "classification": null, "ratedAt": "2026-12-04", "use": null}
+      ]
     },
     {
-      "id": "imola",
-      "name": "Pagani Imola",
-      "category": "Hypercar",
-      "classification": "META",
-      "use": "グランドレース中心",
-      "season": "Season 11",
-      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
-      "ratedAt": "2026-11",
-      "checkedAt": "2026-12-11",
-      "provisional": true
+      "id": "ivory-tower-ivt-agp-r-07-gp-explorer-edition-alpha-gp",
+      "name": "Ivory Tower IVT AGP R-07 GP Explorer Edition",
+      "category": "Alpha GP",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "IVORY-TOWER AGP R-07 GP EXPLORER EDITION"}
+      ]
     },
     {
-      "id": "chevrolet-camaro-ss",
-      "name": "Chevrolet Camaro SS",
-      "category": "Racing",
+      "id": "proto-concept-glow-motorsport-alpha-gp",
+      "name": "Proto Concept Glow Motorsport",
+      "category": "Alpha GP",
       "classification": "META",
-      "use": "グランドレース中心",
+      "feature": null,
+      "use": null,
       "season": "Season 11",
-      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
-      "ratedAt": "2026-11",
-      "checkedAt": "2026-12-11",
-      "provisional": true
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "alpha-gp", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "alpha-gp", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "13th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "alpha-gp", "evaluator": "Game Scout 集約", "rating": "記事内 5位", "classification": null, "ratedAt": "2026-12-04", "use": null}
+      ]
     },
     {
       "id": "red-bull-rb14",
       "name": "Red Bull RB14",
       "category": "Alpha GP",
       "classification": "META",
-      "use": "グランドレース中心",
+      "feature": "RB14・RB18・RB20の性能が近いとの評価",
+      "use": null,
       "season": "Season 11",
-      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
-      "ratedAt": "2026-11",
-      "checkedAt": "2026-12-11",
-      "provisional": true
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta (similar performance)", "classification": "META", "ratedAt": "2026-12-03", "use": "RB14・RB18・RB20の性能が近いとの評価", "listedName": "Red Bull RB14/RB18/RB20"},
+        {"sourceId": "alpha-gp", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "alpha-gp", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "alpha-gp", "evaluator": "Game Scout 集約", "rating": "記事内 1位", "classification": null, "ratedAt": "2026-12-04", "use": null},
+        {"sourceId": "scout", "evaluator": "Carique（記事に再掲）", "rating": "Meta (with the RB18 and RB20)", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
     },
     {
-      "id": "ivory-tower-ogmios-rally-spec",
-      "name": "Ivory Tower Ogmios Rally Spec",
-      "category": "Rally",
+      "id": "red-bull-rb14-disruption-ed-alpha-gp",
+      "name": "Red Bull RB14 Disruption Ed.",
+      "category": "Alpha GP",
       "classification": "META",
-      "use": "グランドレース中心",
+      "feature": "RB14 の Disruption 特別仕様",
+      "use": null,
       "season": "Season 11",
-      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
-      "ratedAt": "2026-11",
-      "checkedAt": "2026-12-11",
-      "provisional": true
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "alpha-gp", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "alpha-gp", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "2nd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "alpha-gp", "evaluator": "Game Scout 集約", "rating": "記事内 2位", "classification": null, "ratedAt": "2026-12-04", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "RED BULL RB14 DISRUPTION EDITION"}
+      ]
     },
     {
-      "id": "bmw-z4-sdrive35is",
-      "name": "BMW Z4 sDrive35is",
-      "category": "Rally Raid",
+      "id": "red-bull-rb18-alpha-gp",
+      "name": "Red Bull RB18",
+      "category": "Alpha GP",
       "classification": "META",
-      "use": "グランドレース中心",
+      "feature": "RB14・RB18・RB20の性能が近いとの評価",
+      "use": null,
       "season": "Season 11",
-      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
-      "ratedAt": "2026-11",
-      "checkedAt": "2026-12-11",
-      "provisional": true
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta (similar performance)", "classification": "META", "ratedAt": "2026-12-03", "use": "RB14・RB18・RB20の性能が近いとの評価", "listedName": "Red Bull RB14/RB18/RB20"}
+      ]
+    },
+    {
+      "id": "red-bull-rb20-alpha-gp",
+      "name": "Red Bull RB20",
+      "category": "Alpha GP",
+      "classification": "META",
+      "feature": "RB14・RB18・RB20の性能が近いとの評価",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta (similar performance)", "classification": "META", "ratedAt": "2026-12-03", "use": "RB14・RB18・RB20の性能が近いとの評価", "listedName": "Red Bull RB14/RB18/RB20"}
+      ]
+    },
+    {
+      "id": "nascar-next-gen-toyota-camry-cup-car",
+      "name": "NASCAR Next Gen Toyota Camry",
+      "category": "Cup Car",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "proto-henson-custom-cup-car",
+      "name": "Proto Henson Custom",
+      "category": "Cup Car",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "dodge-charger-r-t-hemi-demolition",
+      "name": "Dodge Charger R/T Hemi",
+      "category": "Demolition",
+      "classification": "META",
+      "feature": "OGHub META：デモリションロワイヤル・サミット",
+      "use": "デモリションロワイヤル・サミット",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "デモリションロワイヤル・サミット", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "dodge-viper-srt-10-gts-dragster",
+      "name": "Dodge Viper SRT-10 GTS",
+      "category": "Dragster",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "proto-hup-one-burning-wheels-edition-dragster",
+      "name": "Proto HuP One Burning Wheels Edition",
+      "category": "Dragster",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "PROTO PROTO HUP ONE BURNING WHEELS EDITION"}
+      ]
+    },
+    {
+      "id": "audi-s1-hoonitron-drift",
+      "name": "Audi S1 Hoonitron",
+      "category": "Drift",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Audi e-tron"}
+      ]
     },
     {
       "id": "ford-mustang-hoonicorn",
       "name": "Ford Mustang Hoonicorn",
       "category": "Drift",
       "classification": "META",
-      "use": "グランドレース中心",
+      "feature": null,
+      "use": null,
       "season": "Season 11",
-      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
-      "ratedAt": "2026-11",
-      "checkedAt": "2026-12-11",
-      "provisional": true
+      "aliases": [
+        "Mustang Hoonicorn"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "Mustang Hoonicorn"},
+        {"sourceId": "scout", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "scout", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "scout", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "ドリフト", "listedAt": "2026-04-29", "listedName": "HOONIGAN FORD HOONICORN MUSTANG"}
+      ]
     },
     {
-      "id": "yamaha-yz450f",
-      "name": "Yamaha YZ450F",
-      "category": "Motocross",
+      "id": "proto-a500-chase-edition-helicopter",
+      "name": "Proto A500 Chase Edition",
+      "category": "Helicopter",
       "classification": "META",
-      "use": "グランドレース中心",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2025-05-26"}
+      ]
+    },
+    {
+      "id": "apollo-project-evo-hypercar",
+      "name": "Apollo Project EVO",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
       "season": "Season 11",
-      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
-      "ratedAt": "2026-11",
-      "checkedAt": "2026-12-11",
-      "provisional": true
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER C", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "apollo-sport-hypercar",
+      "name": "Apollo Sport",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "6th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 7位", "classification": null, "ratedAt": "2026-11-25", "use": null}
+      ]
+    },
+    {
+      "id": "bugatti-centodieci-hypercar",
+      "name": "Bugatti Centodieci",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER D", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "bugatti-chiron-super-sport-300-hypercar",
+      "name": "Bugatti Chiron Super Sport 300+",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "bugatti-eb110-hypercar",
+      "name": "Bugatti EB110",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "bugatti-tourbillon-hypercar",
+      "name": "Bugatti Tourbillon",
+      "category": "Hypercar",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER B：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER B", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-10-11"}
+      ]
+    },
+    {
+      "id": "chevrolet-corvette-c7-zr1-hypercar",
+      "name": "Chevrolet Corvette C7 ZR1",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "delage-d12-hypercar",
+      "name": "Delage D12",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": "The Horizon Heist では City",
+      "use": "市街地",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "City", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "市街地"},
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "2nd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 3位", "classification": null, "ratedAt": "2026-11-25", "use": null}
+      ]
+    },
+    {
+      "id": "ferrari-12cilindri-hypercar",
+      "name": "Ferrari 12Cilindri",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "ferrari-488-pista-hypercar",
+      "name": "Ferrari 488 Pista",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 10位", "classification": null, "ratedAt": "2026-11-25", "use": null}
+      ]
+    },
+    {
+      "id": "ferrari-f8-spider-hypercar",
+      "name": "Ferrari F8 Spider",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Ferrari F8 spyder"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null, "listedName": "Ferrari F8 spyder"}
+      ]
+    },
+    {
+      "id": "ferrari-f80-hypercar",
+      "name": "Ferrari F80",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "ferrari-laferrari-hypercar",
+      "name": "Ferrari LaFerrari",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "genty-automobile-akylone-hypercar",
+      "name": "Genty Automobile Akylone",
+      "category": "Hypercar",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER B：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER B", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "gordon-murray-t-33-hypercar",
+      "name": "Gordon Murray T.33",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null, "listedName": "Gordon Murray T.33/T.33 Spider"}
+      ]
+    },
+    {
+      "id": "gordon-murray-t-33-spider-hypercar",
+      "name": "Gordon Murray T.33 Spider",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null, "listedName": "Gordon Murray T.33/T.33 Spider"}
+      ]
+    },
+    {
+      "id": "gordon-murray-t-50-hypercar",
+      "name": "Gordon Murray T.50",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": "The Horizon Heist では Gutter / Technical",
+      "use": "溝のある区間・テクニカルコース",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Gutter / Technical", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "溝のある区間・テクニカルコース"},
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "4th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 4位", "classification": null, "ratedAt": "2026-11-25", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "GORDON MURRAY AUTOMOTIVE T.50"}
+      ]
+    },
+    {
+      "id": "exorcist",
+      "name": "Hennessey The Exorcist",
+      "category": "Hypercar",
+      "classification": "META",
+      "feature": "The Horizon Heist の META。Steam の Camaro ZR1 表記との同一性は未確認",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Chevrolet Camaro ZL1 The Exorcist"
+      ],
+      "assessments": [
+        {"sourceId": "hyper", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null, "listedName": "Chevrolet Camaro ZL1 The Exorcist"}
+      ]
+    },
+    {
+      "id": "hennessey-venom-f5-hypercar",
+      "name": "Hennessey Venom F5",
+      "category": "Hypercar",
+      "classification": "META",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Hennesey Venom F5"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "Hennesey Venom F5"},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "3rd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 2位", "classification": null, "ratedAt": "2026-11-25", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": null, "listedAt": "2026-07-02"}
+      ]
+    },
+    {
+      "id": "koenigsegg-agera-r-hypercar",
+      "name": "Koenigsegg Agera R",
+      "category": "Hypercar",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER B：グランドレース・サミット",
+      "use": "グランドレース・サミット",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER B", "classification": null, "ratedAt": null, "use": "グランドレース・サミット", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "koenigsegg-jesko-hypercar",
+      "name": "Koenigsegg Jesko",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Koenigsegg Jesco"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Koenigsegg Jesco"},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 12位", "classification": null, "ratedAt": "2026-11-25", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "koenigsegg-one-1-hypercar",
+      "name": "Koenigsegg One:1",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "koenigsegg-regera-hypercar",
+      "name": "Koenigsegg Regera",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": "加速は弱め",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier (weak accel)", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": "加速は弱め"}
+      ]
+    },
+    {
+      "id": "lamborghini-centenario-roadster-hypercar",
+      "name": "Lamborghini Centenario Roadster",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "lamborghini-fenomeno-hypercar",
+      "name": "Lamborghini Fenomeno",
+      "category": "Hypercar",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER B：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER B", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-08-29", "listedName": "LAMBORGHINI FENOMENO."}
+      ]
+    },
+    {
+      "id": "lamborghini-temerario-hypercar",
+      "name": "Lamborghini Temerario",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "11th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 11位", "classification": null, "ratedAt": "2026-11-25", "use": null}
+      ]
+    },
+    {
+      "id": "lamborghini-temerario-alleggerita-package-hypercar",
+      "name": "Lamborghini Temerario Alleggerita Package",
+      "category": "Hypercar",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "9th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "maserati-alfieri-concept-hypercar",
+      "name": "Maserati Alfieri Concept",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Maseratti Alfieri concept"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Maseratti Alfieri concept"},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "MASERATI ALFIERI"}
+      ]
+    },
+    {
+      "id": "mclaren-12c-hypercar",
+      "name": "McLaren 12C",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "mclaren-765lt-hypercar",
+      "name": "McLaren 765LT",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "mercedes-amg-one-hypercar",
+      "name": "Mercedes-AMG One",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "AMG One"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null, "listedName": "AMG One"},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "12th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 8位", "classification": null, "ratedAt": "2026-11-25", "use": null}
+      ]
+    },
+    {
+      "id": "mercedes-amg-one-motorsport-styling-package-hypercar",
+      "name": "Mercedes-AMG One Motorsport Styling Package",
+      "category": "Hypercar",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "10th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "noble-m500-hypercar",
+      "name": "Noble M500",
+      "category": "Hypercar",
+      "classification": "SITUATIONAL",
+      "feature": "高速道路向け（限定）",
+      "use": "高速道路向け（限定）",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier (only for highways)", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": "高速道路向け（限定）"},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Top tier (only for highways)", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Highway / Straight Road", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "高速道路・直線"},
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "5th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 5位", "classification": null, "ratedAt": "2026-11-25", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "noble-m600-hypercar",
+      "name": "Noble M600",
+      "category": "Hypercar",
+      "classification": "META",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "noble-m600-lunar-edition-hypercar",
+      "name": "Noble M600 Lunar Edition",
+      "category": "Hypercar",
+      "classification": "META",
+      "feature": "OGHub META：グランドレース・直線",
+      "use": "グランドレース・直線",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "グランドレース・直線", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "imola",
+      "name": "Pagani Imola",
+      "category": "Hypercar",
+      "classification": "META",
+      "feature": "11月の集約で Hypercar の推奨車",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 1位", "classification": null, "ratedAt": "2026-11-25", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "porsche-911-gt1-strassenversion-hypercar",
+      "name": "Porsche 911 GT1 Straßenversion",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Porsche GT1 Straßenversion"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null, "listedName": "Porsche GT1 Straßenversion"},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "PORSCHE 911 GT1 STRABENVERSION (993)"}
+      ]
+    },
+    {
+      "id": "porsche-918-spyder-hypercar",
+      "name": "Porsche 918 Spyder",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "porsche-919-street-hypercar",
+      "name": "Porsche 919 Street",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "touring-superleggera-arese-rh95-hypercar",
+      "name": "Touring Superleggera Arese RH95",
+      "category": "Hypercar",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "15th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 9位", "classification": null, "ratedAt": "2026-11-25", "use": null}
+      ]
+    },
+    {
+      "id": "w-motors-fenyr-supersport-hypercar",
+      "name": "W Motors Fenyr Supersport",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": "The Horizon Heist の用途評価：溝のある区間・テクニカルコース",
+      "use": "溝のある区間・テクニカルコース",
+      "season": "Season 11",
+      "aliases": [
+        "W motors Fenyr"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "W motors Fenyr"},
+        {"sourceId": "hyper", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "hyper", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Gutter / Technical", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "溝のある区間・テクニカルコース"},
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "8th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "hyper", "evaluator": "Game Scout 集約", "rating": "記事内 6位", "classification": null, "ratedAt": "2026-11-25", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-08-29", "listedName": "W MOTORS FENYR SUPERSPORT."}
+      ]
+    },
+    {
+      "id": "w-motors-fenyr-supersport-radient-edition-hypercar",
+      "name": "W Motors Fenyr Supersport Radient Edition",
+      "category": "Hypercar",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "hyper", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "7th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "zenvo-aurora-agil-hypercar",
+      "name": "Zenvo Aurora Agil",
+      "category": "Hypercar",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "dassault-aviation-alpha-jet-jet",
+      "name": "Dassault Aviation Alpha Jet",
+      "category": "Jet",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-02-16"}
+      ]
+    },
+    {
+      "id": "dassault-aviation-alpha-jet-red-bull-ed-jet",
+      "name": "Dassault Aviation Alpha Jet Red Bull Ed.",
+      "category": "Jet",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-02-16"}
+      ]
+    },
+    {
+      "id": "abarth-500-monster-truck",
+      "name": "Abarth 500",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "8th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "chevrolet-camaro-ss-monster-truck",
+      "name": "Chevrolet Camaro SS",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "12th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
     },
     {
       "id": "chevrolet-silverado-1500-monster-truck",
       "name": "Chevrolet Silverado 1500",
       "category": "Monster Truck",
       "classification": "META",
-      "use": "グランドレース中心",
+      "feature": null,
+      "use": null,
       "season": "Season 11",
-      "sourceUrl": "https://game-scout.app/articles/game-tips/the-crew-motorfest/best-cars",
-      "ratedAt": "2026-11",
-      "checkedAt": "2026-12-11",
-      "provisional": true
+      "aliases": [
+        "Chevrolet Silverado"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "Chevrolet Silverado"},
+        {"sourceId": "monster-truck", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "monster-truck", "evaluator": "Game Scout 集約", "rating": "記事内 1位", "classification": null, "ratedAt": "2026-12-07", "use": null},
+        {"sourceId": "scout", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "グランドレース・サミット", "listedAt": "2026-04-29"}
+      ]
     },
     {
-      "id": "exorcist",
-      "name": "Hennessey The Exorcist",
-      "category": "Hypercar",
+      "id": "delorean-dmc-12-monster-truck",
+      "name": "DeLorean DMC-12",
+      "category": "Monster Truck",
       "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "2nd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "dodge-challenger-srt-8-392-monster-truck",
+      "name": "Dodge Challenger SRT-8 392",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "11th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "ford-f-150-raptor-race-truck-red-bull-ed-monster-truck",
+      "name": "Ford F-150 Raptor Race Truck Red Bull Ed.",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "情報源独自の評価は詳細を参照",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable", "classification": null, "ratedAt": "2026-11-12", "use": null}
+      ]
+    },
+    {
+      "id": "ford-f-150-svt-raptor-monster-truck",
+      "name": "Ford F-150 SVT Raptor",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "7th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "ford-mustang-gt-monster-truck",
+      "name": "Ford Mustang GT",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "10th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "hummer-h1-alpha-monster-truck",
+      "name": "Hummer H1 Alpha",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "3rd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "jeep-grand-cherokee-srt-8-monster-truck",
+      "name": "Jeep Grand Cherokee SRT-8",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "9th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "nissan-skyline-gt-r-r34-monster-truck",
+      "name": "Nissan Skyline GT-R (R34)",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "6th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "proto-hup-one-monster-truck",
+      "name": "Proto HuP One",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "5th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "volkswagen-kombi-high-school-edition-monster-truck",
+      "name": "Volkswagen Kombi High School Edition",
+      "category": "Monster Truck",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "monster-truck", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "13th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "ktm-450-exc-robbie-maddison-ed-motocross",
+      "name": "KTM 450 EXC Robbie Maddison Ed.",
+      "category": "Motocross",
+      "classification": "SITUATIONAL",
+      "feature": "川や渡河のあるコース向け",
+      "use": "川や渡河のあるコース向け",
+      "season": "Season 11",
+      "aliases": [
+        "KTM Robbie Maddison Ed."
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier (▶️if the track has rivers/water crossings)", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": "川や渡河のあるコース向け", "listedName": "KTM Robbie Maddison Ed."},
+        {"sourceId": "scout", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "scout", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Water Routes", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "水路・渡河区間"},
+        {"sourceId": "scout", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "2nd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "グランドレース", "listedAt": "2026-03-06"}
+      ]
+    },
+    {
+      "id": "yamaha-yz450f",
+      "name": "Yamaha YZ450F",
+      "category": "Motocross",
+      "classification": "META",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "scout", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "scout", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "scout", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "グランドレース・サミット", "listedAt": "2026-04-29", "listedName": "YAMAHA YAMAHA YZ450F"}
+      ]
+    },
+    {
+      "id": "north-american-p-51-mustang-plane",
+      "name": "North American P-51 Mustang",
+      "category": "Plane",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-02-16"}
+      ]
+    },
+    {
+      "id": "pilatus-pc-21-plane",
+      "name": "Pilatus PC-21",
+      "category": "Plane",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-02-16"}
+      ]
+    },
+    {
+      "id": "zivko-edge-540-v3-plane",
+      "name": "Zivko Edge 540 V3",
+      "category": "Plane",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-02-16"}
+      ]
+    },
+    {
+      "id": "proto-wr1-powerboat",
+      "name": "Proto WR1",
+      "category": "Powerboat",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-02-16"}
+      ]
+    },
+    {
+      "id": "vector-v40r-powerboat",
+      "name": "Vector V40R",
+      "category": "Powerboat",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-02-16", "listedName": "VECTOR VECTOR V40R"}
+      ]
+    },
+    {
+      "id": "alfa-romeo-8c-racing",
+      "name": "Alfa Romeo 8C",
+      "category": "Racing",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "alpine-alpenglow-hy6-racing",
+      "name": "Alpine Alpenglow Hy6",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "racing", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "10th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "racing", "evaluator": "Game Scout 集約", "rating": "記事内 8位", "classification": null, "ratedAt": "2026-11-26", "use": null}
+      ]
+    },
+    {
+      "id": "audi-s1-e-tron-quattro-hoonigan-racing",
+      "name": "Audi S1 e-tron Quattro Hoonigan",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": "加速重視",
+      "use": "スタート加速",
+      "season": "Season 11",
+      "aliases": [
+        "Hoonigan audi s1 e-tron"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier (best acceleration)", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": "加速重視", "listedName": "Hoonigan audi s1 e-tron"},
+        {"sourceId": "racing", "evaluator": "Carique（記事に再掲）", "rating": "Top tier (best acceleration)", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Launch", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "スタート加速"},
+        {"sourceId": "racing", "evaluator": "Game Scout 集約", "rating": "記事内 9位", "classification": null, "ratedAt": "2026-11-26", "use": null}
+      ]
+    },
+    {
+      "id": "bentley-continental-supersports-racing",
+      "name": "Bentley Continental Supersports",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "bmw-3-0-csl-racing",
+      "name": "BMW 3.0 CSL",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "bmw-m-hybrid-v8-no-15-racing",
+      "name": "BMW M Hybrid V8 No. 15",
+      "category": "Racing",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "racing", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "11th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "bmw-m-hybrid-v8-no-20-racing",
+      "name": "BMW M Hybrid V8 No. 20",
+      "category": "Racing",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "BMW M-Hybrid"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null, "listedName": "BMW M-Hybrid"},
+        {"sourceId": "racing", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter (listed as BMW M-Hybrid)", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "9th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "racing", "evaluator": "Game Scout 集約", "rating": "記事内 5位", "classification": null, "ratedAt": "2026-11-26", "use": null}
+      ]
+    },
+    {
+      "id": "bmw-m-performance-m4-racing-racing",
+      "name": "BMW M PERFORMANCE M4 racing",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "bmw-m6-gt3-racing",
+      "name": "BMW M6 GT3",
+      "category": "Racing",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "bmw-z4-gt3-racing",
+      "name": "BMW Z4 GT3",
+      "category": "Racing",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "bugatti-bolide-racing",
+      "name": "Bugatti Bolide",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "bugatti-vision-gt-racing",
+      "name": "Bugatti Vision GT",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "racing", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "13th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "racing", "evaluator": "Game Scout 集約", "rating": "記事内 10位", "classification": null, "ratedAt": "2026-11-26", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER C", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "BUGATTI BUGATTI VISION GT"}
+      ]
+    },
+    {
+      "id": "chevrolet-camaro-ss",
+      "name": "Chevrolet Camaro SS",
+      "category": "Racing",
+      "classification": "META",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Chevy Camaro SS"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "Chevy Camaro SS"},
+        {"sourceId": "racing", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "racing", "evaluator": "Game Scout 集約", "rating": "記事内 1位", "classification": null, "ratedAt": "2026-11-26", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "ferrari-599xx-evo-racing",
+      "name": "Ferrari 599XX EVO",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "ferrari-f40-lm-racing",
+      "name": "Ferrari F40 LM",
+      "category": "Racing",
+      "classification": "META HUNTER",
+      "feature": "The Horizon Heist の用途評価：溝のある区間・テクニカルコース",
+      "use": "溝のある区間・テクニカルコース",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "racing", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Gutter / Technical", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "溝のある区間・テクニカルコース"},
+        {"sourceId": "racing", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "5th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "racing", "evaluator": "Game Scout 集約", "rating": "記事内 3位", "classification": null, "ratedAt": "2026-11-26", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "ferrari-fxx-racing",
+      "name": "Ferrari FXX",
+      "category": "Racing",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "ford-gt-le-mans-racing",
+      "name": "Ford GT (Le Mans)",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Ford GT Le Mans"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Ford GT Le Mans"}
+      ]
+    },
+    {
+      "id": "gordon-murray-t-50s-racing",
+      "name": "Gordon Murray T.50s",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "racing", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "2nd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "racing", "evaluator": "Game Scout 集約", "rating": "記事内 2位", "classification": null, "ratedAt": "2026-11-26", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "GORDON MURRAY AUTOMOTIVE T.50S"}
+      ]
+    },
+    {
+      "id": "koenigsegg-ccgt-racing",
+      "name": "Koenigsegg CCGT",
+      "category": "Racing",
+      "classification": "UNVERIFIED",
+      "feature": "挙動の安定性",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "S tier (very stable)", "classification": null, "ratedAt": "2026-12-03", "use": "挙動の安定性"}
+      ]
+    },
+    {
+      "id": "ktm-x-bow-gt2-racing",
+      "name": "KTM X-Bow GT2",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "lamborghini-gallardo-lp-570-4-super-trofeo-racing",
+      "name": "Lamborghini Gallardo LP 570-4 Super Trofeo",
+      "category": "Racing",
+      "classification": "SITUATIONAL",
+      "feature": "高速道路向け",
+      "use": "高速道路向け",
+      "season": "Season 11",
+      "aliases": [
+        "Lambo Gallardo Trofeo"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier (best for highways)", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": "高速道路向け", "listedName": "Lambo Gallardo Trofeo"},
+        {"sourceId": "racing", "evaluator": "Carique（記事に再掲）", "rating": "Top tier (best for highways)", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Highway / Straight Road", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "高速道路・直線"},
+        {"sourceId": "racing", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "12th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "racing", "evaluator": "Game Scout 集約", "rating": "記事内 6位", "classification": null, "ratedAt": "2026-11-26", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER D", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "porsche-935-racing",
+      "name": "Porsche 935",
+      "category": "Racing",
+      "classification": "META HUNTER",
+      "feature": "The Horizon Heist では High Speed",
+      "use": "高速区間",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "racing", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "High Speed", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "高速区間"},
+        {"sourceId": "racing", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "6th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "racing", "evaluator": "Game Scout 集約", "rating": "記事内 4位", "classification": null, "ratedAt": "2026-11-26", "use": null}
+      ]
+    },
+    {
+      "id": "saleen-s7r-racing",
+      "name": "Saleen S7R",
+      "category": "Racing",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "volkswagen-electric-r-racing",
+      "name": "Volkswagen Electric R",
+      "category": "Racing",
+      "classification": "SITUATIONAL",
+      "feature": "加速重視",
+      "use": "スタート加速",
+      "season": "Season 11",
+      "aliases": [
+        "VW electric R"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "S tier (good acceleration)", "classification": null, "ratedAt": "2026-12-03", "use": "加速重視", "listedName": "VW electric R"},
+        {"sourceId": "racing", "evaluator": "Carique（記事に再掲）", "rating": "S tier (good acceleration)", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "racing", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Launch", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "スタート加速"},
+        {"sourceId": "racing", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "15th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "racing", "evaluator": "Game Scout 集約", "rating": "記事内 7位", "classification": null, "ratedAt": "2026-11-26", "use": null}
+      ]
+    },
+    {
+      "id": "audi-sport-quattro-s1-pikes-peak-rally",
+      "name": "Audi Sport Quattro S1 Pikes Peak",
+      "category": "Rally",
+      "classification": "UNVERIFIED",
+      "feature": "情報源独自の評価は詳細を参照",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "rally", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "7th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "rally", "evaluator": "Game Scout 集約", "rating": "記事内 5位", "classification": null, "ratedAt": "2026-11-23", "use": null}
+      ]
+    },
+    {
+      "id": "citroen-c3-racing-rally",
+      "name": "Citroen C3 Racing",
+      "category": "Rally",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Citroen C3"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Citroen C3"},
+        {"sourceId": "rally", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "11th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "rally", "evaluator": "Game Scout 集約", "rating": "記事内 6位", "classification": null, "ratedAt": "2026-11-23", "use": null}
+      ]
+    },
+    {
+      "id": "ivory-tower-ogmios-rally-spec",
+      "name": "Ivory Tower Ogmios Rally Spec",
+      "category": "Rally",
+      "classification": "META",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Ivory Tower OGMIOS"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "Ivory Tower OGMIOS"},
+        {"sourceId": "rally", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "3rd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "rally", "evaluator": "Game Scout 集約", "rating": "記事内 1位", "classification": null, "ratedAt": "2026-11-23", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "IVORY-TOWER OGMIOS RALLY SPEC"}
+      ]
+    },
+    {
+      "id": "lamborghini-huracan-sterrato-rally",
+      "name": "Lamborghini Huracan Sterrato",
+      "category": "Rally",
+      "classification": "META",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Lamborghini sterrato"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "Lamborghini sterrato"},
+        {"sourceId": "rally", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally", "evaluator": "Game Scout 集約", "rating": "記事内 3位", "classification": null, "ratedAt": "2026-11-23", "use": null}
+      ]
+    },
+    {
+      "id": "lancia-delta-s4-rally",
+      "name": "Lancia Delta S4",
+      "category": "Rally",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "mini-cooper-s-countryman-all4-rally",
+      "name": "Mini Cooper S Countryman All4",
+      "category": "Rally",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Mini Cooper S Countryman"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null, "listedName": "Mini Cooper S Countryman"},
+        {"sourceId": "rally", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "rally", "evaluator": "Game Scout 集約", "rating": "記事内 2位", "classification": null, "ratedAt": "2026-11-23", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "MINI COOPER S COUNTRYMAN ALL4 (R60)"}
+      ]
+    },
+    {
+      "id": "peugeot-205-t16-rally",
+      "name": "Peugeot 205 T16",
+      "category": "Rally",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "rally", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally", "evaluator": "Game Scout 集約", "rating": "記事内 4位", "classification": null, "ratedAt": "2026-11-23", "use": null}
+      ]
+    },
+    {
+      "id": "peugeot-205-t16-evo2-rally",
+      "name": "Peugeot 205 T16 Evo2",
+      "category": "Rally",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：グランドレース・サミット",
+      "use": "グランドレース・サミット",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "rally", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "2nd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "グランドレース・サミット", "listedAt": "2026-04-29", "listedName": "PEUGEOT 205 T16 EVO 2"}
+      ]
+    },
+    {
+      "id": "ariel-nomad-rally-raid",
+      "name": "Ariel Nomad",
+      "category": "Rally Raid",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "audi-rs-q-e-tron-rally-raid",
+      "name": "Audi RS Q e-tron",
+      "category": "Rally Raid",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Audi e-tron"},
+        {"sourceId": "rally-raid", "evaluator": "Carique（記事に再掲）", "rating": "Top tier (listed as Audi e-tron)", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "3rd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "Game Scout 集約", "rating": "記事内 4位", "classification": null, "ratedAt": "2026-12-02", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "bmw-z4-sdrive35is",
+      "name": "BMW Z4 sDrive35is",
+      "category": "Rally Raid",
+      "classification": "META",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "BMW Z4"},
+        {"sourceId": "rally-raid", "evaluator": "Carique（記事に再掲）", "rating": "Meta (listed as BMW Z4)", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st (listed as Z4 sDrive35i)（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "Game Scout 集約", "rating": "記事内 1位", "classification": null, "ratedAt": "2026-12-02", "use": null},
+        {"sourceId": "scout", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "scout", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "ford-focus-rs-rally-raid",
+      "name": "Ford Focus RS",
+      "category": "Rally Raid",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "nissan-skyline-gt-r-r34-rally-raid",
+      "name": "Nissan Skyline GT-R (R34)",
+      "category": "Rally Raid",
+      "classification": "META",
+      "feature": "OGHub META：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "phazr-rc-coyote-rally-raid",
+      "name": "Phazr RC Coyote",
+      "category": "Rally Raid",
+      "classification": "META",
+      "feature": "Rally Raid のRC車。Steamは渡河の多いコースにRCを推奨",
+      "use": "渡河の多いコース（RCクラス全体の評価）",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "scout", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "steam", "evaluator": "Carique（RC Rally Raid 全体への評価）", "rating": "Meta hunter（RCクラス全体）", "classification": null, "ratedAt": "2026-12-03", "use": "渡河の多いコースに限る"}
+      ]
+    },
+    {
+      "id": "porsche-959-raid-rally-raid",
+      "name": "Porsche 959 Raid",
+      "category": "Rally Raid",
+      "classification": "META",
+      "feature": "The Horizon Heist の用途評価：溝のある区間・テクニカルコース",
+      "use": "溝のある区間・テクニカルコース",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Gutter / Technical", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "溝のある区間・テクニカルコース"},
+        {"sourceId": "rally-raid", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "2nd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "Game Scout 集約", "rating": "記事内 2位", "classification": null, "ratedAt": "2026-12-02", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "suzuki-jimny-winch-edition-rally-raid",
+      "name": "Suzuki Jimny Winch Edition",
+      "category": "Rally Raid",
+      "classification": "META",
+      "feature": "Winch 特別仕様",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "Game Scout 集約", "rating": "記事内 3位", "classification": null, "ratedAt": "2026-12-02", "use": null}
+      ]
+    },
+    {
+      "id": "toyota-tacoma-rally-raid",
+      "name": "Toyota Tacoma",
+      "category": "Rally Raid",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "rally-raid", "evaluator": "Game Scout 集約", "rating": "記事内 5位", "classification": null, "ratedAt": "2026-12-02", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "TOYOTA TOYOTA TACOMA"}
+      ]
+    },
+    {
+      "id": "audi-rs-2-avant-street-1",
+      "name": "Audi RS 2 Avant",
+      "category": "Street 1",
+      "classification": "SITUATIONAL",
+      "feature": "The Horizon Heist の用途評価：溝のある区間・テクニカルコース",
+      "use": "溝のある区間・テクニカルコース",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "street1", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Gutter / Technical", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "溝のある区間・テクニカルコース"},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "6th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 8位", "classification": null, "ratedAt": "2026-11-30", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": null, "listedAt": "2026-02-16"}
+      ]
+    },
+    {
+      "id": "bmw-507-street-1",
+      "name": "BMW 507",
+      "category": "Street 1",
+      "classification": "META",
+      "feature": "Street 1 の高速向け候補",
+      "use": "高速区間",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "2nd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 2位", "classification": null, "ratedAt": "2026-11-30", "use": null}
+      ]
+    },
+    {
+      "id": "bmw-m3-2000-street-1",
+      "name": "BMW M3 (2000)",
+      "category": "Street 1",
+      "classification": "META",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "BMW M3 2000"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "BMW M3 2000"}
+      ]
+    },
+    {
+      "id": "chevrolet-corvette-1953-street-1",
+      "name": "Chevrolet Corvette (1953)",
+      "category": "Street 1",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Chevrolet Corvette 1953"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Chevrolet Corvette 1953"},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 13位", "classification": null, "ratedAt": "2026-11-30", "use": null}
+      ]
+    },
+    {
+      "id": "ferrari-250-gto-street-1",
+      "name": "Ferrari 250 GTO",
+      "category": "Street 1",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "3rd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 3位", "classification": null, "ratedAt": "2026-11-30", "use": null}
+      ]
+    },
+    {
+      "id": "fiat-500-f",
+      "name": "Fiat 500 F",
+      "category": "Street 1",
+      "classification": "META",
+      "feature": "11月の集約で Street 1 の推奨車",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Fiat 500"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "Fiat 500"},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "Meta (listed as Fiat 500)", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta (listed as Fiat F500)", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 1位", "classification": null, "ratedAt": "2026-11-30", "use": null},
+        {"sourceId": "scout", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "scout", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-09-02"}
+      ]
+    },
+    {
+      "id": "ford-focus-rs-street-1",
+      "name": "Ford Focus RS",
+      "category": "Street 1",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "14th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 12位", "classification": null, "ratedAt": "2026-11-30", "use": null}
+      ]
+    },
+    {
+      "id": "ford-mustang-mach-e-gt-street-1",
+      "name": "Ford Mustang Mach-E GT",
+      "category": "Street 1",
+      "classification": "SITUATIONAL",
+      "feature": "加速重視。The Horizon Heist の Launch 枠",
+      "use": "スタート加速",
+      "season": "Season 11",
+      "aliases": [
+        "Mustang Mach E"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "S tier (perfect acceleration)", "classification": null, "ratedAt": "2026-12-03", "use": "スタート加速に注目", "listedName": "Mustang Mach E"},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "S tier", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Launch", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "スタート加速"},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "8th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 7位", "classification": null, "ratedAt": "2026-11-30", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER B", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "honda-civic-type-r-red-panther-ed-street-1",
+      "name": "Honda Civic Type R Red Panther Ed.",
+      "category": "Street 1",
+      "classification": "META HUNTER",
+      "feature": "The Horizon Heist の用途評価：高速道路・直線",
+      "use": "高速道路・直線",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Highway / Straight Road", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "高速道路・直線"},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "7th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 5位", "classification": null, "ratedAt": "2026-11-30", "use": null}
+      ]
+    },
+    {
+      "id": "honda-integra-type-r-street-1",
+      "name": "Honda Integra Type R",
+      "category": "Street 1",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "lancia-delta-hf-integrale-street-1",
+      "name": "Lancia Delta HF Integrale",
+      "category": "Street 1",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-08-29"}
+      ]
+    },
+    {
+      "id": "mazda-mx-5-miata-na-street-1",
+      "name": "Mazda MX-5 Miata NA",
+      "category": "Street 1",
+      "classification": "META",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Mazda MX-5"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "Mazda MX-5"},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "Meta (listed as Mazda MX-5)", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "5th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 4位", "classification": null, "ratedAt": "2026-11-30", "use": null},
+        {"sourceId": "scout", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "MAZDA MX5 MIATA NA"}
+      ]
+    },
+    {
+      "id": "mazda-rx-7-turbo-10th-anniversary-street-1",
+      "name": "Mazda RX-7 Turbo 10th Anniversary",
+      "category": "Street 1",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "MAZDA RX7 TURBO 10TH ANNIVERSARY"}
+      ]
+    },
+    {
+      "id": "mini-john-cooper-works-gp-street-1",
+      "name": "Mini John Cooper Works GP",
+      "category": "Street 1",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "phazr-rc-rust-bucket-street-1",
+      "name": "Phazr RC Rust Bucket",
+      "category": "Street 1",
+      "classification": "META",
+      "feature": "Street 1 のRC車",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "street1", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "9th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 9位", "classification": null, "ratedAt": "2026-11-30", "use": null}
+      ]
+    },
+    {
+      "id": "porsche-911-carrera-rs-2-7-street-1",
+      "name": "Porsche 911 Carrera RS 2.7",
+      "category": "Street 1",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Porsche 911 2.7"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null, "listedName": "Porsche 911 2.7"},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter (listed as Porsche 911 2.7)", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "4th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 6位", "classification": null, "ratedAt": "2026-11-30", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "suzuki-jimny-street-1",
+      "name": "Suzuki Jimny",
+      "category": "Street 1",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 10位", "classification": null, "ratedAt": "2026-11-30", "use": null}
+      ]
+    },
+    {
+      "id": "volkswagen-golf-gti-1800-street-1",
+      "name": "Volkswagen Golf GTI 1800",
+      "category": "Street 1",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "VW Golf GTI 1800"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "VW Golf GTI 1800"},
+        {"sourceId": "street1", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street1", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "13th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street1", "evaluator": "Game Scout 集約", "rating": "記事内 11位", "classification": null, "ratedAt": "2026-11-30", "use": null}
+      ]
+    },
+    {
+      "id": "alfa-romeo-giulia-gtam-street-2",
+      "name": "Alfa Romeo Giulia GTAm",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Alfa romeo gulia gtam"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Alfa romeo gulia gtam"}
+      ]
+    },
+    {
+      "id": "alpine-a110-r-ultime",
+      "name": "Alpine A110 R Ultime",
+      "category": "Street 2",
+      "classification": "META",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta", "classification": "META", "ratedAt": "2026-12-03", "use": null, "listedName": "Alpine A110"},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Meta (listed as Alpine A110)", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "2nd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 1位", "classification": null, "ratedAt": "2026-11-28", "use": null},
+        {"sourceId": "scout", "evaluator": "Carique（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-08-29"}
+      ]
+    },
+    {
+      "id": "aston-martin-vantage-street-2",
+      "name": "Aston Martin Vantage",
+      "category": "Street 2",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "bmw-m2-street-2",
+      "name": "BMW M2",
+      "category": "Street 2",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2025-11-08"}
+      ]
+    },
+    {
+      "id": "bmw-m2-cs-street-2",
+      "name": "BMW M2 CS",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "BMW M2 CS / M3 CS / M4 CSL / M8"},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Top tier (one entry with the M3 CS, M4 CSL and M8)", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "15th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 14位", "classification": null, "ratedAt": "2026-11-28", "use": null}
+      ]
+    },
+    {
+      "id": "bmw-m3-cs-street-2",
+      "name": "BMW M3 CS",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": "The Horizon Heist の用途評価：市街地",
+      "use": "市街地",
+      "season": "Season 11",
+      "aliases": [
+        "M3 CS"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "BMW M2 CS / M3 CS / M4 CSL / M8"},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Top tier (one entry with the M2 CS, M4 CSL and M8)", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "City", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "市街地"},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "6th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 4位", "classification": null, "ratedAt": "2026-11-28", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "bmw-m3-street-rider-edition-street-2",
+      "name": "BMW M3 Street Rider Edition",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "BMW M3 Street Rider Ed"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "BMW M3 Street Rider Ed"}
+      ]
+    },
+    {
+      "id": "bmw-m4-csl-street-2",
+      "name": "BMW M4 CSL",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "M4 CSL"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "BMW M2 CS / M3 CS / M4 CSL / M8"}
+      ]
+    },
+    {
+      "id": "bmw-m8-street-2",
+      "name": "BMW M8",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "M8"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "BMW M2 CS / M3 CS / M4 CSL / M8"}
+      ]
+    },
+    {
+      "id": "bmw-z4-m40i-street-2",
+      "name": "BMW Z4 M40i",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "14th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 12位", "classification": null, "ratedAt": "2026-11-28", "use": null}
+      ]
+    },
+    {
+      "id": "bmw-z4-m40i-motorfest-edition-street-2",
+      "name": "BMW Z4 M40i MOTORFEST Edition",
+      "category": "Street 2",
+      "classification": "UNVERIFIED",
+      "feature": "9月ガイドに掲載・Season 11 の評価は未確認",
+      "use": null,
+      "season": "Season 10",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "13th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null}
+      ]
+    },
+    {
+      "id": "cadillac-ct5-v-blackwing-street-2",
+      "name": "Cadillac CT5-V Blackwing",
+      "category": "Street 2",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Overall", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 8位", "classification": null, "ratedAt": "2026-11-28", "use": null}
+      ]
+    },
+    {
+      "id": "chevrolet-corvette-zr1-street-2",
+      "name": "Chevrolet Corvette ZR1",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Chevrolet Corvette zr1 2009"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Chevrolet Corvette zr1 2009"},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter (listed as Corvette ZR1 2009)", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "7th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 6位", "classification": null, "ratedAt": "2026-11-28", "use": null}
+      ]
+    },
+    {
+      "id": "ferrari-f40-street-2",
+      "name": "Ferrari F40",
+      "category": "Street 2",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "ferrari-f50-street-2",
+      "name": "Ferrari F50",
+      "category": "Street 2",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Meta", "classification": "META", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "3rd（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 2位", "classification": null, "ratedAt": "2026-11-28", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "ferrari-gto-street-2",
+      "name": "Ferrari GTO",
+      "category": "Street 2",
+      "classification": "SITUATIONAL",
+      "feature": "The Horizon Heist の用途評価：溝のある区間・テクニカルコース",
+      "use": "溝のある区間・テクニカルコース",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "street2", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Gutter / Technical", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "溝のある区間・テクニカルコース"},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "5th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 5位", "classification": null, "ratedAt": "2026-11-28", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "ferrari-roma-street-2",
+      "name": "Ferrari Roma",
+      "category": "Street 2",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：グランドレース",
+      "use": "グランドレース",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "グランドレース", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "ford-shelby-gr-1-concept-street-2",
+      "name": "Ford Shelby GR-1 Concept",
+      "category": "Street 2",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "honda-nsx-liberty-walk-street-2",
+      "name": "Honda NSX Liberty Walk",
+      "category": "Street 2",
+      "classification": "UNVERIFIED",
+      "feature": "ガイドには通常版も選択肢と記載",
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "S tier (optional standard edition)", "classification": null, "ratedAt": "2026-12-03", "use": "ガイドには通常版も選択肢と記載", "listedName": "Honda NSX Liberty"}
+      ]
+    },
+    {
+      "id": "lamborghini-huracan-lp610-4-street-2",
+      "name": "Lamborghini Huracan LP610-4",
+      "category": "Street 2",
+      "classification": "SITUATIONAL",
+      "feature": "The Horizon Heist の用途評価：高速道路・直線",
+      "use": "高速道路・直線",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "street2", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Highway / Straight Road", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "高速道路・直線"},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "9th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 10位", "classification": null, "ratedAt": "2026-11-28", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "nissan-skyline-gt-r-r32-street-2",
+      "name": "Nissan Skyline GT-R (R32)",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Nissan skyline GTR r32"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Nissan skyline GTR r32"},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable (listed as 1989 Skyline GT-R)", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "11th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 11位", "classification": null, "ratedAt": "2026-11-28", "use": null}
+      ]
+    },
+    {
+      "id": "pontiac-gto-the-judge-lapmaster-se-street-2",
+      "name": "Pontiac GTO The Judge LapMaster SE",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": "The Horizon Heist の用途評価：市街地",
+      "use": "市街地",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "City", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "市街地"},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 9位", "classification": null, "ratedAt": "2026-11-28", "use": null}
+      ]
+    },
+    {
+      "id": "porsche-911-gt-993-street-2",
+      "name": "Porsche 911 GT (993)",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Porsche 911 GT 993"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null, "listedName": "Porsche 911 GT 993"},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "10th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 13位", "classification": null, "ratedAt": "2026-11-28", "use": null}
+      ]
+    },
+    {
+      "id": "porsche-911-gt3-rs-street-2",
+      "name": "Porsche 911 GT3 RS",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Viable", "classification": null, "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 15位", "classification": null, "ratedAt": "2026-11-28", "use": null}
+      ]
+    },
+    {
+      "id": "porsche-928-s4-street-2",
+      "name": "Porsche 928 S4",
+      "category": "Street 2",
+      "classification": "TOP TIER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Top tier", "classification": "TOP TIER", "ratedAt": "2026-12-03", "use": null}
+      ]
+    },
+    {
+      "id": "porsche-taycan-turbo-s-street-2",
+      "name": "Porsche Taycan Turbo S",
+      "category": "Street 2",
+      "classification": "SITUATIONAL",
+      "feature": "The Horizon Heist の用途評価：スタート加速",
+      "use": "スタート加速",
+      "season": "Season 11",
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "street2", "evaluator": "The Horizon Heist（記事に再掲）", "rating": "Launch", "classification": "SITUATIONAL", "ratedAt": "2026-11-12", "use": "スタート加速"},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 7位", "classification": null, "ratedAt": "2026-11-28", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "porsche-taycan-turbo-s-thunder-edition-street-2",
+      "name": "Porsche Taycan Turbo S Thunder Edition",
+      "category": "Street 2",
+      "classification": "UNVERIFIED",
+      "feature": "Thunder 特別仕様。9月ガイドに掲載",
       "use": null,
       "season": null,
-      "sourceUrl": null,
-      "ratedAt": null,
-      "checkedAt": null,
-      "provisional": false
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "8th（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "PORSCHE TAYCAN TURBO S - THUNDER ED."}
+      ]
+    },
+    {
+      "id": "ringbrothers-chevrolet-loadmaster-enyo-street-2",
+      "name": "Ringbrothers Chevrolet Loadmaster ENYO",
+      "category": "Street 2",
+      "classification": "META HUNTER",
+      "feature": null,
+      "use": null,
+      "season": "Season 11",
+      "aliases": [
+        "Ringbrothers Chevrolet ENYO"
+      ],
+      "assessments": [
+        {"sourceId": "steam", "evaluator": "Carique", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-12-03", "use": null, "listedName": "Ringbrothers Chevrolet ENYO"},
+        {"sourceId": "street2", "evaluator": "Carique（記事に再掲）", "rating": "Meta hunter", "classification": "META HUNTER", "ratedAt": "2026-11-12", "use": null},
+        {"sourceId": "street2", "evaluator": "Steam 9月ガイド（記事に再掲）", "rating": "1st（Season 10）", "classification": null, "ratedAt": "2026-09", "use": null},
+        {"sourceId": "street2", "evaluator": "Game Scout 集約", "rating": "記事内 3位", "classification": null, "ratedAt": "2026-11-28", "use": null},
+        {"sourceId": "oghub", "evaluator": null, "rating": "META", "classification": "META", "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-09-05", "listedName": "RINGBROTHERS CHEVROLET LOADMASTER \"ENYO\""}
+      ]
+    },
+    {
+      "id": "toyota-supra-a80-street-2",
+      "name": "Toyota Supra (A80)",
+      "category": "Street 2",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER B：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER B", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "toyota-supra-a80-ryujin-edition-street-2",
+      "name": "Toyota Supra (A80) Ryūjin Edition",
+      "category": "Street 2",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER B：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER B", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29"}
+      ]
+    },
+    {
+      "id": "triumph-rocket-3-r-street-2",
+      "name": "Triumph Rocket 3 R",
+      "category": "Street 2",
+      "classification": "UNVERIFIED",
+      "feature": "OGHub TIER A：シングルプレイ",
+      "use": "シングルプレイ",
+      "season": null,
+      "aliases": [],
+      "assessments": [
+        {"sourceId": "oghub", "evaluator": null, "rating": "TIER A", "classification": null, "ratedAt": null, "use": "シングルプレイ", "listedAt": "2026-04-29", "listedName": "TRIUMPH TRIUMPH ROCKET 3 R"}
+      ]
     }
   ]
 }
