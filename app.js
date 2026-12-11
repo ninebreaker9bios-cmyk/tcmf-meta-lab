@@ -18,7 +18,7 @@ let category = 'すべて';
 let classification = 'すべて';
 let search = '';
 let sort = 'メタ分類順';
-let comparison = '';
+let vehicleReturnPage = 'meta';
 let catalogStatus = '';
 let loadingCatalog = false;
 let storageStatus = '';
@@ -102,6 +102,7 @@ async function refreshCatalog() {
     renderCards();
   }
   if (page === 'compare') renderCompare();
+  if (page === 'mine') renderMine();
 }
 
 function options(values, current) {
@@ -229,39 +230,18 @@ function renderMeta() {
   renderCards();
 }
 
-const groupKey = run => JSON.stringify([run.course, run.cat, run.laps, run.trans, run.setup]);
-
-function renderMine() {
-  const groups = [...new Set(data.runs.map(groupKey))];
-  if (!groups.includes(comparison)) comparison = groups[0] || '';
-  const best = new Map();
-  for (const run of data.runs) {
-    if (groupKey(run) === comparison && (!best.has(run.car) || best.get(run.car).seconds > run.seconds)) {
-      best.set(run.car, run);
-    }
-  }
-  const sorted = [...best.values()].sort((a, b) => a.seconds - b.seconds);
-  $('main').innerHTML = `<h2>マイメタ</h2><small>同じコース・クラス・周回数・変速方式・条件の自己ベスト比較</small>
-    <div class="toolbar"><select id="course" aria-label="比較条件"><option value="">比較条件を選択</option>
-      ${groups.map(group => `<option value="${esc(group)}" ${group === comparison ? 'selected' : ''}>${esc(JSON.parse(group).join(' / '))}</option>`).join('')}
-    </select></div>
-    <div class="cards">${sorted.map((run, index) => `<article class="card">
-      <div class="tag">RANK ${String(index + 1).padStart(2, '0')}</div>
-      <h3>${esc(carForRun(run)?.name || '不明')}</h3>
-      <div class="stat">${time(run.seconds)}</div>
-      <p class="muted">${index ? '+' + (run.seconds - sorted[0].seconds).toFixed(3) + ' 秒' : '基準タイム'} / ${esc(run.date)}</p>
-    </article>`).join('') || '<div class="empty">走行記録を登録するとランキングが表示されます。</div>'}</div>`;
-  $('course').onchange = event => { comparison = event.target.value; renderMine(); };
-}
-
 function runCards(runs) {
+  const positions = new Map(data.runs.map((run, index) => [run, index]));
   return [...runs].reverse().map(run => `<article class="card">
     <span class="tag">${esc(run.cat)} / ${esc(run.date)}</span>
     <h3>${esc(carForRun(run)?.name || '不明')}</h3>
     <div class="stat">${time(run.seconds)}</div>
     <p>${esc(run.course)} / ${run.laps}周 / ${esc(run.trans)}</p>
     <p class="muted">${esc(run.setup)}<br>${esc(run.note)}</p>
-    <button class="danger" data-act="delrun" data-id="${esc(run.id)}">削除</button>
+    <div class="row">
+      <button data-act="editrun" data-id="${esc(run.id)}" data-run-index="${positions.get(run)}">編集</button>
+      <button class="danger" data-act="delrun" data-id="${esc(run.id)}" data-run-index="${positions.get(run)}">削除</button>
+    </div>
   </article>`).join('') || '<div class="empty">まだ記録がありません。</div>';
 }
 
@@ -317,7 +297,7 @@ function render() {
   updateUnloadWarning();
   clearPhotoPreview();
   $('nav').innerHTML = tabs.map(([id, label]) =>
-    `<button class="${page === id || (page === 'vehicle' && id === 'meta') ? 'active' : ''}" data-page="${id}">${label}</button>`).join('');
+    `<button class="${page === id || (page === 'vehicle' && id === vehicleReturnPage) ? 'active' : ''}" data-page="${id}">${label}</button>`).join('');
   if (page === 'meta') renderMeta();
   if (page === 'mine') renderMine();
   if (page === 'runs') renderRuns();
@@ -390,59 +370,126 @@ function profileForShared(shared, current) {
   return {...newProfile(shared.name, shared.category, id), catalogId: shared.id};
 }
 
-function addRun(choice) {
+function storedRunIndex(runs, original, index) {
+  const snapshot = JSON.stringify(original);
+  if (JSON.stringify(runs[index]) === snapshot) return index;
+  return runs.findIndex(run => run.id === original.id && JSON.stringify(run) === snapshot);
+}
+
+async function changeRun(original, index, update) {
+  let latest;
+  const saved = await savePersonal(current => {
+    const position = original ? storedRunIndex(current.runs, original, index) : -1;
+    if (original && position < 0) {
+      latest = current;
+      return null;
+    }
+    return update(current, position);
+  });
+  if (latest) {
+    data = latest;
+    if (page === 'vehicle') refreshVehicleHistory();
+    if (page === 'runs') renderRuns();
+    alert('この走行記録は更新されています。履歴から開き直してください。');
+  }
+  return saved;
+}
+
+function runEditor(choice, index) {
+  const editing = index !== undefined;
+  const original = editing ? data.runs[index] : null;
+  if (editing && !original) return;
   const choices = buildFleet(catalog, data.cars).flatMap(group => group.profiles.length
-    ? group.profiles.map((car, index) => [personalChoice(car.id), profileName(car, index, group), car.cat])
+    ? group.profiles.map((car, i) => [personalChoice(car.id), profileName(car, i, group), car.cat])
     : [[sharedChoice(group.shared.id), group.shared.name, group.shared.category]]);
   if (!choices.length) {
     alert('先に車両を登録してください');
     return;
   }
+
+  const selected = original ? personalChoice(original.car) : choice;
   const last = data.runs.at(-1);
-  const runTransmissions = [...new Set(['AT', 'MT', 'その他', ...(last?.trans ? [last.trans] : [])])];
-  modal('走行記録を追加', `
-    ${last ? '<button type="button" id="reuse-run">前回の走行条件を使う</button>' : ''}
+  const condition = !editing && page === 'mine' && mineMode().time && mine.condition
+    ? JSON.parse(mine.condition) : null;
+  const preset = condition && choices.some(([id, , cat]) => id === selected && cat === condition[1])
+    ? {course: condition[0], laps: condition[2], trans: condition[3], setup: condition[4]} : {};
+  const base = original ?? preset;
+  const runTransmissions = [...new Set(['AT', 'MT', 'その他', base.trans ?? 'AT', ...(last?.trans ? [last.trans] : [])])];
+  const ms = original ? Math.round(original.seconds * 1000) : 0;
+  const minutes = Math.floor(ms / 60000);
+  const secondsPart = (ms % 60000) / 1000;
+  const editCategories = original ? [...new Set([...categories, original.cat])] : [];
+
+  modal(editing ? '走行記録を編集' : '走行記録を追加', `
+    ${!editing && last ? '<button type="button" id="reuse-run">前回の走行条件を使う</button>' : ''}
     <label>車両<select name="car">${choices.map(([id, name, cat]) =>
-      `<option value="${esc(id)}" ${choice === id ? 'selected' : ''}>${esc(name)} / ${esc(cat)}</option>`).join('')}</select></label>
-    <label>コース名<input name="course" required placeholder="例：テストコース A"></label>
+      `<option value="${esc(id)}" ${selected === id ? 'selected' : ''}>${esc(name)} / ${esc(cat)}</option>`).join('')}</select></label>
+    ${editing ? `<label>記録のカテゴリー<select name="category">${options(editCategories, original.cat)}</select></label>` : ''}
+    <label>コース名<input name="course" ${!editing || original.course.trim() ? 'required' : ''} placeholder="例：テストコース A" value="${esc(base.course)}"></label>
     <div class="formgrid">
-      <label>分<input name="min" type="number" min="0" max="999" value="0" required></label>
-      <label>秒（小数可）<input name="sec" type="number" min="0" max="59.999" step="0.001" required placeholder="42.123"></label>
-      <label>周回数<input name="laps" type="number" min="1" value="1" required></label>
-      <label>変速方式<select name="trans">${options(runTransmissions, 'AT')}</select></label>
-      <label>日付<input type="date" name="date" required value="${today()}"></label>
+      <label>分<input name="min" type="number" min="0" max="${Math.max(999, minutes)}" value="${minutes}" required></label>
+      <label>秒（小数可）<input name="sec" type="number" min="0" max="59.999" step="0.001" required
+        placeholder="42.123" value="${editing ? secondsPart : ''}"></label>
+      <label>周回数<input name="laps" type="number" min="1" value="${base.laps ?? 1}" required></label>
+      <label>変速方式<select name="trans">${options(runTransmissions, base.trans ?? 'AT')}</select></label>
+      <label>日付<input type="date" name="date" ${!editing ? 'required' : ''} value="${esc(base.date ?? today())}"></label>
     </div>
-    <label>比較条件（パーツ・ニトロ・スリップなど）<input name="setup" required placeholder="例：最大強化 / スリップなし"></label>
-    <label>使用感・メモ<textarea name="note"></textarea></label>`, values => {
-    const seconds = Number(values.min) * 60 + Number(values.sec);
-    if (seconds <= 0 || !values.course.trim() || !values.setup.trim()) {
+    <label>比較条件（パーツ・ニトロ・スリップなど）<input name="setup" ${!editing || original.setup.trim() ? 'required' : ''}
+      placeholder="例：最大強化 / スリップなし" value="${esc(base.setup)}"></label>
+    <label>使用感・メモ<textarea name="note">${esc(base.note)}</textarea></label>`, values => {
+    const sameTime = original && Number(values.min) === minutes && Number(values.sec) === secondsPart;
+    const seconds = sameTime ? original.seconds : Number(values.min) * 60 + Number(values.sec);
+    const course = original && values.course === original.course ? original.course : values.course.trim();
+    const setup = original && values.setup === original.setup ? original.setup : values.setup.trim();
+    const missingCourse = !course.trim() && (!editing || original.course.trim());
+    const missingSetup = !setup.trim() && (!editing || original.setup.trim());
+    if (seconds <= 0 || missingCourse || missingSetup) {
       alert('コース名・比較条件・正のタイムを入力してください');
       return false;
     }
-    return savePersonal(current => {
+    return changeRun(original, index, (current, position) => {
       const {shared, car} = resolveChoice(values.car, current);
       if (!car && !shared) {
         alert('選択した車両を利用できません。車両を選び直してください。');
-        return false;
+        return null;
       }
       const vehicle = car ?? profileForShared(shared, current);
       const run = {
-        id: uid(), car: vehicle.id, cat: vehicle.cat, seconds, laps: Number(values.laps),
-        course: values.course.trim(), trans: values.trans, date: values.date,
-        setup: values.setup.trim(), note: values.note
+        ...original, id: original?.id ?? uid(), car: vehicle.id, cat: values.category ?? vehicle.cat,
+        seconds, laps: Number(values.laps), course, trans: values.trans, date: values.date || original?.date || today(), setup, note: values.note
       };
       const cars = car ? current.cars : [...current.cars, vehicle];
-      return {data: {...current, cars, runs: [...current.runs, run]}};
+      const runs = [...current.runs];
+      if (position < 0) runs.push(run);
+      else runs[position] = run;
+      return {data: {...current, cars, runs}};
     });
   });
-  if (last) $('reuse-run').onclick = () => {
-    const fields = $('edit').elements;
+  const fields = $('edit').elements;
+  if (editing) fields.car.onchange = () => {
+    const selectedCategory = choices.find(([id]) => id === fields.car.value)?.[2];
+    if (selectedCategory) fields.category.value = selectedCategory;
+    updateUnloadWarning();
+  };
+  if ($('reuse-run')) $('reuse-run').onclick = () => {
     fields.course.value = last.course;
     fields.laps.value = last.laps;
     if (last.trans) fields.trans.value = last.trans;
     fields.setup.value = last.setup;
     updateUnloadWarning();
   };
+}
+
+async function deleteRun(index) {
+  const original = data.runs[index];
+  if (!original || !confirm('この走行記録を削除しますか？')) return;
+  const saved = await changeRun(original, index, (current, position) => {
+    const runs = current.runs.filter((_, i) => i !== position);
+    return {data: {...current, runs}};
+  });
+  if (!saved) return;
+  if (page === 'vehicle') refreshVehicleHistory();
+  else render();
 }
 
 async function exportBackup(button) {
@@ -482,15 +529,10 @@ document.body.addEventListener('click', async event => {
     case 'addcar': openVehicle(null); break;
     case 'editcar': openVehicle(id); break;
     case 'back-to-cars': closeVehicle(); break;
-    case 'addrun': addRun(id); break;
+    case 'addrun': runEditor(id); break;
+    case 'editrun': runEditor(undefined, Number(button.dataset.runIndex)); break;
     case 'compare': addToComparison(id); break;
-    case 'delrun':
-      if (confirm('この走行記録を削除しますか？') &&
-          await savePersonal(current => ({data: {...current, runs: current.runs.filter(run => run.id !== id)}}))) {
-        if (page === 'vehicle') refreshVehicleHistory();
-        else render();
-      }
-      break;
+    case 'delrun': deleteRun(Number(button.dataset.runIndex)); break;
     case 'export': exportBackup(button); break;
     case 'import': $('file').click(); break;
     case 'refresh': refreshCatalog(); break;

@@ -60,14 +60,6 @@ function comparisonRuns(vehicles) {
   return groups;
 }
 
-function timeStats(times) {
-  if (!times.length) return null;
-  return {
-    best: times.reduce((best, seconds) => Math.min(best, seconds), Infinity),
-    average: times.reduce((total, seconds) => total + seconds, 0) / times.length
-  };
-}
-
 function timeComparison(vehicles) {
   const groups = comparisonRuns(vehicles);
   const entries = [...groups].reverse();
@@ -78,7 +70,7 @@ function timeComparison(vehicles) {
 
   const selector = `<label>比較する走行条件<select id="compare-condition">
     ${entries.map(([key, times]) => {
-      const label = [...JSON.parse(key)].map((value, index) => index === 2 ? `${value}周` : value).join(' ／ ');
+      const label = conditionLabel(key);
       return `<option value="${esc(key)}" ${key === compareCondition ? 'selected' : ''}>${esc(label)}（A ${times[0].length}件・B ${times[1].length}件）</option>`;
     }).join('')}
   </select></label>`;

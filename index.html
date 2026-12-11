@@ -106,10 +106,45 @@ button:disabled{cursor:default;opacity:.65}
   .compare-summary{padding:10px}
   .compare-table th,.compare-table td{padding:5px;font-size:13px}
 }
-</style></head><body><header><div><h1>▰ TCMF META LAB</h1><small>PERSONAL PERFORMANCE DATABASE</small></div><small>VER 0.4</small></header><div class="layout"><nav id="nav"></nav><main id="main"></main></div><footer>非公式ファンツール ｜ 個人データは端末内保存</footer><dialog id="dlg"></dialog>
-<script defer src="data.js?v=0.4"></script>
-<script defer src="personal.js?v=0.4"></script>
-<script defer src="vehicle.js?v=0.4"></script>
-<script defer src="compare.js?v=0.4"></script>
-<script defer src="app.js?v=0.4"></script>
+
+.mine-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px}
+.mine-controls label,.mine-controls select,.rank-context label,.rank-context select,#trend-condition{min-inline-size:0;max-inline-size:100%}
+.rank-context{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.rank-explanation{font-size:13px}
+.rank-scroll{overflow-x:auto}
+.ranking-table{width:100%;min-width:654px;border-collapse:collapse;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}
+.ranking-table th,.ranking-table td{border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:middle}
+.ranking-table thead th{color:var(--muted);font-size:12px}
+.ranking-table .rank-car{min-width:120px;overflow-wrap:anywhere}
+.ranking-table small{display:block;font-size:12px;margin-top:3px}
+.rank-car small{color:var(--muted);font-weight:400}
+.rank-place,.rank-metric{color:var(--lime);font-weight:700}
+.rank-times{margin:0;display:grid;grid-template-columns:repeat(2,minmax(72px,1fr));gap:5px 10px}
+.rank-times dt{font-size:11px;color:var(--muted)}
+.rank-times dd{margin:0;white-space:nowrap}
+.rank-actions{gap:4px}
+.rank-actions button{font-size:12px;min-height:44px;padding:6px 8px;white-space:nowrap}
+.rank-empty{padding:12px 0}
+.rank-unranked{margin-top:14px}
+.rank-unranked summary{cursor:pointer;min-height:44px;padding:10px 0;color:var(--muted)}
+.time-trend{margin:12px 0 0}
+.time-trend svg{display:block;width:100%;max-height:260px}
+.time-trend text{font:13px system-ui,sans-serif;fill:var(--muted)}
+.trend-guide line{stroke:var(--line)}
+.trend-series{fill:none;stroke:var(--lime);stroke-width:2.5}
+.trend-point{fill:var(--lime)}
+.time-trend figcaption{color:var(--muted);font-size:13px;margin-top:8px}
+@media(max-width:700px){
+  .mine-controls,.rank-context{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rank-context label:first-child{grid-column:1 / -1}
+}
+</style></head><body><header><div><h1>▰ TCMF META LAB</h1><small>PERSONAL PERFORMANCE DATABASE</small></div><small>VER 0.5</small></header><div class="layout"><nav id="nav"></nav><main id="main"></main></div><footer>非公式ファンツール ｜ 個人データは端末内保存</footer><dialog id="dlg"></dialog>
+<script defer src="data.js?v=0.5"></script>
+<script defer src="personal.js?v=0.5"></script>
+<script defer src="analysis.js?v=0.5"></script>
+<script defer src="mine.js?v=0.5"></script>
+<script defer src="trend.js?v=0.5"></script>
+<script defer src="vehicle.js?v=0.5"></script>
+<script defer src="compare.js?v=0.5"></script>
+<script defer src="app.js?v=0.5"></script>
 </body></html>

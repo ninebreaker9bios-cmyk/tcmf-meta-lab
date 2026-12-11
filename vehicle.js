@@ -25,6 +25,7 @@ function vehiclePhoto(id, shared, detail = false) {
 }
 
 function openVehicle(choice) {
+  vehicleReturnPage = page === 'mine' ? 'mine' : 'meta';
   listScroll = window.scrollY;
   vehicleChoice = choice;
   page = 'vehicle';
@@ -36,9 +37,9 @@ function openVehicle(choice) {
 function closeVehicle() {
   if (!confirmLeaving(vehicleDraft)) return;
   const selected = vehicleChoice;
-  page = 'meta';
+  page = vehicleReturnPage;
   render();
-  const trigger = [...document.querySelectorAll('.details-trigger')].find(button => button.dataset.id === selected);
+  const trigger = [...document.querySelectorAll('[data-act="editcar"]')].find(button => button.dataset.id === selected);
   trigger?.focus({preventScroll: true});
   window.scrollTo(0, listScroll);
 }
@@ -88,13 +89,11 @@ function chartMarkup() {
 
 function updateRadar(form) {
   const values = performanceFields.map(([key]) => Number(form.elements['perf-' + key].value));
-  const evaluated = values.filter(Boolean);
+  const average = performanceAverage(Object.fromEntries(performanceFields.map(([key], index) => [key, values[index]])));
   $('radar-data').innerHTML = radarSeries(values);
   $('radar-chart').setAttribute('aria-label', '個人性能評価 ' + performanceFields
     .map(([, label], index) => label + ' ' + (values[index] || '未評価')).join('、'));
-  $('performance-average').textContent = evaluated.length
-    ? (evaluated.reduce((sum, value) => sum + value, 0) / evaluated.length).toFixed(2) + ' / 5'
-    : '未評価';
+  $('performance-average').textContent = average === null ? '未評価' : average.toFixed(2) + ' / 5';
 
   for (const [index, [key]] of performanceFields.entries()) {
     const value = values[index];
@@ -151,6 +150,7 @@ function refreshVehicleHistory() {
   const {group, car, shared} = vehicleChoice ? resolveChoice(vehicleChoice, data) : {};
   if (!$('vehicle-history')) return;
   $('vehicle-history').innerHTML = vehicleHistory(group);
+  renderVehicleTrend(car);
   if ($('vehicle-add-run') && (car || shared)) {
     $('vehicle-add-run').dataset.id = car ? personalChoice(car.id) : sharedChoice(shared.id);
   }
@@ -164,7 +164,7 @@ function renderVehicle() {
   const types = [...new Set(['', ...classifications, '未確認', 'その他', base.type])];
   const title = shared?.name || car?.name || '車両登録';
   $('main').innerHTML = `<div class="detail-bar row">
-      <button type="button" data-act="back-to-cars">‹ 車両一覧</button>
+      <button type="button" data-act="back-to-cars">‹ ${vehicleReturnPage === 'mine' ? 'マイメタ' : '車両一覧'}</button>
       <span id="vehicle-save-status" role="status"></span>
       <button class="primary" type="submit" form="vehicle-form" id="save-vehicle">保存</button>
     </div>
@@ -220,11 +220,13 @@ function renderVehicle() {
       <h3>情報源ごとの評価</h3>
       ${catalogDetails(shared)}
     </section>
+    ${choice ? '<section class="card detail-section" id="vehicle-trend"></section>' : ''}
     <section class="detail-section">
       <h3>走行履歴</h3>
       <div class="cards" id="vehicle-history">${vehicleHistory(group)}</div>
     </section>`;
 
+  renderVehicleTrend(car);
   const picker = $('personal-profile');
   if (picker) picker.onchange = event => {
     if (!confirmLeaving(vehicleDraft)) {
