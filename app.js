@@ -5,7 +5,7 @@ const esc = value => String(value ?? '').replace(/[&<>"']/g, char =>
   ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[char]));
 const uid = () => crypto.randomUUID?.() || Date.now().toString(36) + Math.random().toString(36).slice(2);
 const today = () => new Date().toLocaleDateString('sv-SE');
-const tabs = [['meta', 'メタ車両'], ['mine', 'マイメタ'], ['runs', '走行記録'], ['backup', 'バックアップ']];
+const tabs = [['meta', 'メタ車両'], ['compare', '車両比較'], ['mine', 'マイメタ'], ['runs', '走行記録'], ['backup', 'バックアップ']];
 
 let data = emptyPersonal();
 let imageBlobs = new Map();
@@ -22,6 +22,28 @@ let comparison = '';
 let catalogStatus = '';
 let loadingCatalog = false;
 let storageStatus = '';
+let vehicleDraft;
+let dialogDraft;
+
+function formDraft(form, hasExtraChanges = () => false) {
+  const values = () => JSON.stringify([...new FormData(form)]);
+  const original = values();
+  return () => form.isConnected && (hasExtraChanges() || values() !== original);
+}
+
+function beforeLeaving(event) {
+  event.preventDefault();
+  event.returnValue = true;
+}
+
+function updateUnloadWarning() {
+  if (vehicleDraft?.() || dialogDraft?.()) window.addEventListener('beforeunload', beforeLeaving);
+  else window.removeEventListener('beforeunload', beforeLeaving);
+}
+
+function confirmLeaving(draft) {
+  return !draft?.() || confirm('未保存の変更があります。変更を破棄して移動しますか？');
+}
 
 async function loadPersonal() {
   try {
@@ -79,6 +101,7 @@ async function refreshCatalog() {
     renderCatalogStatus();
     renderCards();
   }
+  if (page === 'compare') renderCompare();
 }
 
 function options(values, current) {
@@ -148,6 +171,7 @@ function renderCard(group, counts) {
     <div class="row vehicle-actions">
       <button class="details-trigger" data-act="editcar" data-id="${esc(target)}" aria-label="${esc(shownName(group))}の詳細・編集">詳細・編集</button>
       <button data-act="addrun" data-id="${esc(target)}">＋ 走行記録</button>
+      <button class="card-compare" data-act="compare" data-id="${esc(target)}" aria-label="${esc(shownName(group))}を比較に追加">比較に追加</button>
     </div>
   </article>`;
 }
@@ -278,7 +302,8 @@ function renderBackup() {
       data = restored.data;
       setImages(restored.images);
       storageStatus = '';
-      render();
+      if (page === 'vehicle' && vehicleDraft?.()) refreshVehicleHistory();
+      else render();
     } catch {
       alert('復元できませんでした。以前のデータは保持されています。');
     } finally {
@@ -288,6 +313,8 @@ function renderBackup() {
 }
 
 function render() {
+  vehicleDraft = undefined;
+  updateUnloadWarning();
   clearPhotoPreview();
   $('nav').innerHTML = tabs.map(([id, label]) =>
     `<button class="${page === id || (page === 'vehicle' && id === 'meta') ? 'active' : ''}" data-page="${id}">${label}</button>`).join('');
@@ -296,6 +323,7 @@ function render() {
   if (page === 'runs') renderRuns();
   if (page === 'backup') renderBackup();
   if (page === 'vehicle') renderVehicle();
+  if (page === 'compare') renderCompare();
   if (storageStatus) $('main').insertAdjacentHTML('afterbegin', `<p role="alert">${esc(storageStatus)}</p>`);
 }
 
@@ -306,19 +334,39 @@ function modal(title, content, submit) {
       <button type="submit" class="primary">保存</button>
       <button type="button" id="cancel">キャンセル</button>
     </div></form>`;
-  $('cancel').onclick = () => dialog.close();
-  $('edit').onsubmit = async event => {
+
+  const form = $('edit');
+  const submitButton = form.querySelector('[type="submit"]');
+  dialogDraft = formDraft(form);
+  form.addEventListener('input', updateUnloadWarning);
+  form.addEventListener('change', updateUnloadWarning);
+  const resetDraft = () => {
+    dialogDraft = undefined;
+    updateUnloadWarning();
+  };
+  const close = () => {
+    if (submitButton.disabled || !confirmLeaving(dialogDraft)) return;
+    resetDraft();
+    dialog.close();
+  };
+  $('cancel').onclick = close;
+  dialog.oncancel = event => {
     event.preventDefault();
-    const form = event.target;
-    const submitButton = form.querySelector('[type="submit"]');
+    close();
+  };
+  form.onsubmit = async event => {
+    event.preventDefault();
     submitButton.disabled = true;
+    form.inert = true;
     try {
       if (await submit(Object.fromEntries(new FormData(form)))) {
+        resetDraft();
         dialog.close();
         if (page === 'vehicle') refreshVehicleHistory();
         else render();
       }
     } finally {
+      form.inert = false;
       submitButton.disabled = false;
     }
   };
@@ -350,7 +398,10 @@ function addRun(choice) {
     alert('先に車両を登録してください');
     return;
   }
+  const last = data.runs.at(-1);
+  const runTransmissions = [...new Set(['AT', 'MT', 'その他', ...(last?.trans ? [last.trans] : [])])];
   modal('走行記録を追加', `
+    ${last ? '<button type="button" id="reuse-run">前回の走行条件を使う</button>' : ''}
     <label>車両<select name="car">${choices.map(([id, name, cat]) =>
       `<option value="${esc(id)}" ${choice === id ? 'selected' : ''}>${esc(name)} / ${esc(cat)}</option>`).join('')}</select></label>
     <label>コース名<input name="course" required placeholder="例：テストコース A"></label>
@@ -358,7 +409,7 @@ function addRun(choice) {
       <label>分<input name="min" type="number" min="0" max="999" value="0" required></label>
       <label>秒（小数可）<input name="sec" type="number" min="0" max="59.999" step="0.001" required placeholder="42.123"></label>
       <label>周回数<input name="laps" type="number" min="1" value="1" required></label>
-      <label>変速方式<select name="trans">${options(['AT', 'MT', 'その他'], 'AT')}</select></label>
+      <label>変速方式<select name="trans">${options(runTransmissions, 'AT')}</select></label>
       <label>日付<input type="date" name="date" required value="${today()}"></label>
     </div>
     <label>比較条件（パーツ・ニトロ・スリップなど）<input name="setup" required placeholder="例：最大強化 / スリップなし"></label>
@@ -384,6 +435,14 @@ function addRun(choice) {
       return {data: {...current, cars, runs: [...current.runs, run]}};
     });
   });
+  if (last) $('reuse-run').onclick = () => {
+    const fields = $('edit').elements;
+    fields.course.value = last.course;
+    fields.laps.value = last.laps;
+    if (last.trans) fields.trans.value = last.trans;
+    fields.setup.value = last.setup;
+    updateUnloadWarning();
+  };
 }
 
 async function exportBackup(button) {
@@ -411,7 +470,9 @@ document.body.addEventListener('click', async event => {
     return;
   }
   if (button.dataset.page) {
+    if (!confirmLeaving(vehicleDraft)) return;
     page = button.dataset.page;
+    if (page === 'compare' && !compareCategory && category !== 'すべて') compareCategory = category;
     render();
     window.scrollTo(0, 0);
     return;
@@ -422,6 +483,7 @@ document.body.addEventListener('click', async event => {
     case 'editcar': openVehicle(id); break;
     case 'back-to-cars': closeVehicle(); break;
     case 'addrun': addRun(id); break;
+    case 'compare': addToComparison(id); break;
     case 'delrun':
       if (confirm('この走行記録を削除しますか？') &&
           await savePersonal(current => ({data: {...current, runs: current.runs.filter(run => run.id !== id)}}))) {

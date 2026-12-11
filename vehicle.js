@@ -34,6 +34,7 @@ function openVehicle(choice) {
 }
 
 function closeVehicle() {
+  if (!confirmLeaving(vehicleDraft)) return;
   const selected = vehicleChoice;
   page = 'meta';
   render();
@@ -52,7 +53,7 @@ function axisPoint(axis, radius) {
   return [150 + Math.sin(angle) * radius, 101 - Math.cos(angle) * radius].map(value => value.toFixed(2));
 }
 
-function chartMarkup() {
+function radarAxes() {
   const rings = [1, 2, 3, 4, 5].map(level => {
     const points = performanceFields.map((_, i) => axisPoint(i, 13 * level).join(',')).join(' ');
     return `<polygon class="radar-guide" points="${points}"/>`;
@@ -64,10 +65,22 @@ function chartMarkup() {
     return `<line class="radar-guide" x1="150" y1="101" x2="${x}" y2="${y}"/>
       <text x="${lx}" y="${ly}" text-anchor="${anchor}" dominant-baseline="middle">${label}</text>`;
   }).join('');
+  return rings + axes;
+}
+
+function radarSeries(values, extraClass = '') {
+  if (!values.some(Boolean)) return '';
+  const positions = values.map((rating, index) => axisPoint(index, rating * 13));
+  const points = positions.map(point => point.join(',')).join(' ');
+  const dots = positions.map(([x, y], index) =>
+    values[index] ? `<circle cx="${x}" cy="${y}" r="3.7"/>` : '').join('');
+  return `<g class="radar-series ${extraClass}"><polygon points="${points}"/>${dots}</g>`;
+}
+
+function chartMarkup() {
   return `<figure class="radar">
     <svg viewBox="0 0 300 202" role="img" aria-label="個人性能評価のレーダーチャート" id="radar-chart">
-      ${rings}${axes}<polygon id="radar-values" class="radar-values"/>
-      <g id="radar-points"></g>
+      ${radarAxes()}<g id="radar-data"></g>
     </svg>
     <figcaption>性能評価の平均 <output id="performance-average" aria-live="polite"></output></figcaption>
   </figure>`;
@@ -75,16 +88,42 @@ function chartMarkup() {
 
 function updateRadar(form) {
   const values = performanceFields.map(([key]) => Number(form.elements['perf-' + key].value));
-  const positions = values.map((rating, index) => axisPoint(index, rating * 13));
   const evaluated = values.filter(Boolean);
-  $('radar-values').setAttribute('points', positions.map(point => point.join(',')).join(' '));
-  $('radar-points').innerHTML = positions.map(([x, y], index) =>
-    values[index] ? `<circle cx="${x}" cy="${y}" r="3.7"/>` : '').join('');
+  $('radar-data').innerHTML = radarSeries(values);
   $('radar-chart').setAttribute('aria-label', '個人性能評価 ' + performanceFields
     .map(([, label], index) => label + ' ' + (values[index] || '未評価')).join('、'));
   $('performance-average').textContent = evaluated.length
     ? (evaluated.reduce((sum, value) => sum + value, 0) / evaluated.length).toFixed(2) + ' / 5'
     : '未評価';
+
+  for (const [index, [key]] of performanceFields.entries()) {
+    const value = values[index];
+    const row = $('stars-' + key);
+    for (const star of row.querySelectorAll('.rating-star')) {
+      star.classList.toggle('star-selected', Number(star.dataset.value) <= value);
+    }
+    $('reset-' + key).disabled = value === 0;
+    $('rating-' + key).textContent = value ? `${value} / 5` : '未評価';
+  }
+}
+
+function starRating(key, label, value = 0) {
+  const name = 'perf-' + key;
+  const stars = [1, 2, 3, 4, 5].map(star => {
+    const id = name + '-' + star;
+    return `<input id="${id}" class="visually-hidden" type="radio" name="${name}" value="${star}" aria-label="${star}点" data-performance ${value === star ? 'checked' : ''}>
+      <label for="${id}" class="rating-star" data-value="${star}" aria-hidden="true">★</label>`;
+  }).join('');
+  return `<fieldset class="star-field">
+    <legend>${label} <output id="rating-${key}"></output></legend>
+    <div class="row star-controls">
+      <div id="stars-${key}" class="stars">
+        <input type="radio" id="${name}-0" name="${name}" value="0" data-performance hidden ${value === 0 ? 'checked' : ''}>
+        ${stars}
+      </div>
+      <button id="reset-${key}" class="rating-reset" type="button" data-reset-rating="${key}" aria-label="${label}を未評価に戻す">リセット</button>
+    </div>
+  </fieldset>`;
 }
 
 function speedInputs(car) {
@@ -96,8 +135,8 @@ function speedInputs(car) {
       <label>変速方式<select name="${key}-transmission">
         <option value="">未設定</option>${options(transmissions.slice(1), entry?.transmission)}
       </select></label>
-      <label>計測日<input name="${key}-date" type="date" value="${esc(entry?.date)}"></label>
-      <label>計測条件<input name="${key}-conditions" value="${esc(entry?.conditions)}"></label>
+      <label class="full-width">計測日<input name="${key}-date" type="date" value="${esc(entry?.date)}"></label>
+      <label class="full-width">計測条件<input name="${key}-conditions" value="${esc(entry?.conditions)}"></label>
       <label class="full-width">メモ<textarea name="${key}-note" rows="2">${esc(entry?.note)}</textarea></label>
     </fieldset>`;
   }).join('');
@@ -168,8 +207,7 @@ function renderVehicle() {
         <div class="performance-layout">
           ${chartMarkup()}
           <div class="performance-controls">
-            ${performanceFields.map(([key, label]) => `<label>${label}
-              <select name="perf-${key}" data-performance>${ratingOptions(base.performance?.[key])}</select></label>`).join('')}
+            ${performanceFields.map(([key, label]) => starRating(key, label, base.performance?.[key])).join('')}
           </div>
         </div>
       </section>
@@ -189,6 +227,10 @@ function renderVehicle() {
 
   const picker = $('personal-profile');
   if (picker) picker.onchange = event => {
+    if (!confirmLeaving(vehicleDraft)) {
+      picker.value = personalChoice(base.id);
+      return;
+    }
     vehicleChoice = event.target.value;
     render();
   };
@@ -198,9 +240,23 @@ function renderVehicle() {
   let photoChange;
   let processing = false;
   let saving = false;
+  vehicleDraft = formDraft(form, () => processing || photoChange !== undefined);
+  function updateDraft() {
+    $('vehicle-save-status').textContent = vehicleDraft() ? '未保存' : '';
+    updateUnloadWarning();
+  }
   form.addEventListener('input', event => {
-    $('vehicle-save-status').textContent = '未保存';
+    updateDraft();
     if (event.target.hasAttribute('data-performance')) updateRadar(form);
+  });
+  form.addEventListener('change', updateDraft);
+  form.addEventListener('click', event => {
+    const key = event.target.closest('[data-reset-rating]')?.dataset.resetRating;
+    if (!key) return;
+    const unset = $('perf-' + key + '-0');
+    unset.checked = true;
+    unset.dispatchEvent(new Event('input', {bubbles: true}));
+    $('perf-' + key + '-1').focus({preventScroll: true});
   });
   updateRadar(form);
 
@@ -219,6 +275,7 @@ function renderVehicle() {
     if (!file || processing || saving) return;
     const status = $('photo-status');
     processing = true;
+    updateDraft();
     input.disabled = true;
     $('delete-image').disabled = true;
     save.disabled = true;
@@ -228,24 +285,26 @@ function renderVehicle() {
       if (!form.isConnected) return;
       photoChange = blob;
       preview(blob);
-      $('vehicle-save-status').textContent = '未保存';
       status.textContent = '画像を保存するには「保存」を押してください。';
     } catch {
       status.textContent = '写真を読み込めませんでした。端末で開ける40 MB以下の画像を選択してください。';
     } finally {
       processing = false;
       input.disabled = false;
-      if (form.isConnected) $('delete-image').disabled = false;
+      if (form.isConnected) {
+        $('delete-image').disabled = false;
+        updateDraft();
+      }
       save.disabled = false;
     }
   };
 
   $('delete-image').onclick = () => {
     if (processing || saving) return;
-    photoChange = null;
+    photoChange = imageBlobs.has(car?.id) ? null : undefined;
     preview(null);
-    $('vehicle-save-status').textContent = '未保存';
-    $('photo-status').textContent = '「保存」を押すと個人画像を削除します。';
+    updateDraft();
+    $('photo-status').textContent = photoChange === null ? '「保存」を押すと個人画像を削除します。' : '';
   };
 
   form.onsubmit = async event => {
@@ -263,6 +322,7 @@ function renderVehicle() {
     }
 
     saving = true;
+    form.inert = true;
     save.disabled = true;
     let id;
     const saved = await savePersonal(current => {
@@ -298,6 +358,7 @@ function renderVehicle() {
       };
     });
     saving = false;
+    form.inert = false;
     save.disabled = false;
     if (saved && form.isConnected) {
       vehicleChoice = personalChoice(id);
